@@ -1,0 +1,50 @@
+#EXTM3U
+#PLAYLIST:我的电台合集
+#EXTINF:-1 tvg-name="CJJR 93.7 JR Country",CJJR 93.7 JR Country 温哥华乡村
+https://stream.jpbgdigital.com/CJJR/HEAAC/48k/playlist.m3u8
+#EXTINF:-1 tvg-name="CKZZ Z95.3",CKZZ Z95.3 温哥华流行金曲
+http://newcap.leanstream.co/CKZZFM
+#EXTINF:-1 tvg-name="CHKG-FM 96.1 Fairchild Radio",CHKG-FM 96.1 Fairchild Radio 温哥华中文
+https://5b2959fe11444.streamlock.net/radio/fm961.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CBC Radio 1 Vancouver",CBC Radio 1 Vancouver 88.1FM 新闻谈话
+https://26373.live.streamtheworld.com/CBU2FM_CBC_SC
+#EXTINF:-1 tvg-name="CFOX 99.3",CFOX 99.3 温哥华现代摇滚
+https://corus.leanstream.co/CFOXFM
+#EXTINF:-1 tvg-name="CHLG 104.3 LG104",CHLG 104.3 LG104 温哥华轻柔老歌
+http://newcap.leanstream.co/CHLGFM
+#EXTINF:-1 tvg-name="CBC Music Pacific",CBC Music Pacific 温哥华 105.7FM 古典爵士
+https://17813.live.streamtheworld.com/CBUFM_CBC_SC
+#EXTINF:-1 tvg-name="CFMI Rock 101.1",CFMI Rock 101.1 温哥华经典摇滚
+http://live.leanstream.co/CFMIFM-MP3
+#EXTINF:-1 tvg-name="CKPK 102.7",CKPK 102.7FM 温哥华现代摇滚独立音乐
+http://stream.jpbgdigital.com/CKPK.m3u8
+#EXTINF:-1 tvg-name="CIWV-FM Wave 98.3",CIWV-FM Wave 98.3 温哥华 Smooth Jazz
+https://stream2.statsradio.com:8152/stream
+#EXTINF:-1 tvg-name="CJAX Jack 96.9",CJAX Jack 96.9 温哥华什么都放
+https://rogers-hls.leanstream.co/rogers/van969.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CKSR Star 98.3",CKSR Star 98.3 Chilliwack 流行
+https://rogers-hls.leanstream.co/rogers/chi983.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CHNV-FM 103.5 The Bridge",CHNV-FM 103.5 The Bridge Nelson 另类摇滚
+https://vistaradio.streamb.live/SB00086
+#EXTINF:-1 tvg-name="CKCK Jack FM 94.5",CKCK Jack FM 94.5 Regina 成人金曲
+https://rawlco.leanstream.co/CKCKFM-MP3?args=web_02
+#EXTINF:-1 tvg-name="CBC Radio 1 Toronto",CBC Radio 1 Toronto 99.1FM 全国联播网旗舰信号 全国新闻
+https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
+#EXTINF:-1 tvg-name="CKNW 730",730 CKNW 温哥华新闻谈话体育
+https://corus.leanstream.co/CKNWAM-MP3?type=.mp3&playertype=dplayer
+#EXTINF:-1 tvg-name="AM1320 CHMB",AM1320 匯聲廣播 温哥华中文新闻
+https://stream.radiojar.com/60sqadqu97zuv.mp3
+#EXTINF:-1 tvg-name="CFRO 100.5 Co-op Radio",CFRO 100.5 温哥华社区新闻谈话
+https://listen-coopradio.sharp-stream.com/coopradio.mp3
+#EXTINF:-1 tvg-name="BBC World Service",BBC World Service 英国国际新闻
+https://stream.live.vc.bbcmedia.co.uk/bbc_world_service
+#EXTINF:-1 tvg-name="Sky News",Sky News 英国天空新闻
+https://video.news.sky.com/snr/news/snrnews.mp3
+#EXTINF:-1 tvg-name="CNN International",CNN International 美国国际新闻
+https://tunein.cdnstream1.com/3519_96.aac
+#EXTINF:-1 tvg-name="NPR News WOSU 89.7",NPR News 美国公共广播 WOSU 89.7
+https://wosu.streamguys1.com/NPR_128
+#EXTINF:-1 tvg-name="Al Jazeera English Audio",Al Jazeera English 半岛电视台英语音频
+https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8
+#EXTINF:-1 tvg-name="ABC NewsRadio",ABC NewsRadio 澳大利亚全国新闻
+https://streaming.abc-cdn.net.au/audio/hls/newsradio.m3u8?source=web
