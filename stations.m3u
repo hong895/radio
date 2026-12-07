@@ -48,3 +48,107 @@ https://wosu.streamguys1.com/NPR_128
 https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8
 #EXTINF:-1 tvg-name="ABC NewsRadio",ABC NewsRadio 澳大利亚全国新闻
 https://streaming.abc-cdn.net.au/audio/hls/newsradio.m3u8?source=web
+#EXTINF:-1 tvg-name="CHWK-FM 89.5 JR Country",CHWK-FM 89.5 JR Country Chilliwack 乡村
+https://stream.jpbgdigital.com/CHWK.m3u8
+#EXTINF:-1 tvg-name="CJNY-FM 106.3 The Journey",CJNY-FM 106.3 The Journey 温哥华经典金曲
+https://torres-media.streamb.live/SB00168
+#EXTINF:-1 tvg-name="106.5 The Breeze",106.5 The Breeze 温哥华轻柔音乐
+https://stream.zeno.fm/c3xavmkfgg8uv
+#EXTINF:-1 tvg-name="CKKS 107.5 KISS Radio",CKKS 107.5 KISS Radio Chilliwack 流行
+https://rogers-hls.leanstream.co/rogers/van1049.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Kiss 107.7",Kiss 107.7 流行金曲
+https://rogers.leanstream.co/rogers/let1077.stream/icy?environment=tunein
+#EXTINF:-1 tvg-name="Calm Radio - Solo Piano",Calm Radio - Solo Piano 纯钢琴轻音乐
+http://streams.calmradio.com:1228/
+#EXTINF:-1 tvg-name="#1 RdMix Love Songs",#1 RdMix Love Songs 情歌老歌
+http://maggie.torontocast.com:8022/stream
+#EXTINF:-1 tvg-name="La Bonita X101",La Bonita X101 拉丁音乐
+https://listen.labonita.torontocast.stream/
+#EXTINF:-1 tvg-name="Radio Bellissima Christmas",Radio Bellissima Christmas 圣诞音乐
+https://puma.streemlion.com:1340/stream
+#EXTINF:-1 tvg-name="Happy Christmas Radio",Happy Christmas Radio 圣诞音乐
+http://radio1.streamserver.link/radio/8070/hcr-aac
+#EXTINF:-1 tvg-name="Magia Latina Radio",Magia Latina Radio 拉丁音乐
+https://a7.asurahosting.com/listen/magia_latina_radio/radio.mp3
+#EXTINF:-1 tvg-name="Tropical FM Canada",Tropical FM Canada 拉丁热带
+https://usest-sp1.golivestream.net/8004/stream
+#EXTINF:-1 tvg-name="REGGAE CHILL CAFE",REGGAE CHILL CAFE 雷鬼
+https://maggie.torontocast.com:2020/stream/reggaechillcafe
+#EXTINF:-1 tvg-name="SMOOTH JAZZ DELUXE",SMOOTH JAZZ DELUXE 顺滑爵士
+https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758
+#EXTINF:-1 tvg-name="630 CHED",630 CHED Edmonton 新闻谈话体育
+https://corus.leanstream.co/CHEDAM-MP3
+#EXTINF:-1 tvg-name="Classic Hits 109 - 70s Hits!",Classic Hits 109 - 70s Hits! 70年代金曲
+https://broadcast.classichits109.com/70s-90s
+#EXTINF:-1 tvg-name="93 Radio - Learn: Business & Money",93 Radio - Learn: Business & Money 商业财经学习
+https://93problems.com/api/radio/learn-business/stream.aac
+#EXTINF:-1 tvg-name="CHSJ-FM 94.1 Country 94",CHSJ-FM 94.1 Country 94 Saint John 乡村
+https://ais-sa1.streamon.fm/7230_128k.aac/playlist.m3u8
+#EXTINF:-1 tvg-name="DanceRadio.ca Radio ONE",DanceRadio.ca Radio ONE 舞曲电子
+https://danceradio.ca/danceradio.mp3
+#EXTINF:-1 tvg-name="Pure Pop Radio",Pure Pop Radio 流行
+https://cheetah.streemlion.com:3900/stream
+#EXTINF:-1 tvg-name="RadioSky Music Jazz",RadioSky Music Jazz 爵士
+http://jazz.radioskymusic.com:7006/live
+#EXTINF:-1 tvg-name="Christmas Songs Radio",Christmas Songs Radio 圣诞音乐
+http://cheetah.streemlion.com:1050/stream
+#EXTINF:-1 tvg-name="厦门综合广播",厦门综合广播 厦门新闻综合
+http://lhttp.qingting.fm/live/1737/64k.mp3
+#EXTINF:-1 tvg-name="CNR-1 中国之声",CNR-1 中国之声 中央人民广播电台新闻
+https://lhttp.qtfm.cn/live/15318317/64k.mp3
+#EXTINF:-1 tvg-name="国际新闻",国际新闻 国际新闻
+https://lhttp.qtfm.cn/live/20500172/64k.mp3
+#EXTINF:-1 tvg-name="CCTV-4 中文国际伴音",CCTV-4 中文国际伴音 央视中文国际伴音
+https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
+#EXTINF:-1 tvg-name="CCTV-4 中文国际美洲伴音",CCTV-4 中文国际美洲伴音 央视中文国际美洲伴音
+https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
+#EXTINF:-1 tvg-name="CRI中文环球广播",CRI中文环球广播 中国国际广播电台中文
+http://sk.cri.cn/hyhq.m3u8
+#EXTINF:-1 tvg-name="飞碟联播网 飞碟电台",飞碟联播网 飞碟电台 台湾飞碟电台
+https://n10.rcs.revma.com/em90w4aeewzuv
+#EXTINF:-1 tvg-name="中广新闻网",中广新闻网 台湾中广新闻
+https://n03.rcs.revma.com/78fm9wyy2tzuv
+#EXTINF:-1 tvg-name="中广音乐网",中广音乐网 台湾中广音乐
+https://n03.rcs.revma.com/ndk05tyy2tzuv
+#EXTINF:-1 tvg-name="太阳电台",太阳电台 台湾太阳电台
+http://211.20.119.102:8081/
+#EXTINF:-1 tvg-name="香港电台第一台",香港电台第一台 香港电台新闻资讯
+https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/master.m3u8
+#EXTINF:-1 tvg-name="中央广播电台",中央广播电台 台湾中央广播电台
+http://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/playlist.m3u8
+#EXTINF:-1 tvg-name="RTI 台湾之音",RTI 台湾之音 台湾中央广播电台国际
+https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8
+#EXTINF:-1 tvg-name="M Radio 全国广播",M Radio 全国广播 台湾全国广播
+https://n03.rcs.revma.com/044q61ha7a0uv
+#EXTINF:-1 tvg-name="桃园 GO GO104.3",桃园 GO GO104.3 桃园音乐谈话
+https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/playlist.m3u8
+#EXTINF:-1 tvg-name="Needs Radio 全球华语广播网",Needs Radio 全球华语广播网 台湾华语公共广播
+https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/needs/chunklist.m3u8
+#EXTINF:-1 tvg-name="台湾广播 台北一台",台湾广播 台北一台 台湾广播台北一台
+http://test.taiwan-radio.tw:8000/TP.AM1323
+#EXTINF:-1 tvg-name="台湾广播 台北二台",台湾广播 台北二台 台湾广播台北二台
+http://test.taiwan-radio.tw:8000/TP.AM1188
+#EXTINF:-1 tvg-name="台湾广播 台中台",台湾广播 台中台 台湾广播台中台
+http://test.taiwan-radio.tw:8000/TC.AM774
+#EXTINF:-1 tvg-name="新竹好听广播电台",新竹好听广播电台 新竹音乐
+http://202.39.43.67:1935/live/RA000124/chunklist.m3u8
+#EXTINF:-1 tvg-name="飞碟联播网 南台湾之声",飞碟联播网 南台湾之声 台湾飞碟南台湾之声
+http://cast.uforadio.com.tw:8000/kao-stream
+#EXTINF:-1 tvg-name="台中广播",台中广播 台中广播 FM100.7
+http://211.20.119.101:8081/
+#EXTINF:-1 tvg-name="CNR-2 经济之声",CNR-2 经济之声 中央人民广播电台经济
+https://ngcdn002.cnr.cn/live/jjzs/index.m3u8
+#EXTINF:-1 tvg-name="厦门经济交通广播",厦门经济交通广播 厦门经济交通
+http://lhttp.qingting.fm/live/1738/64k.mp3
+#EXTINF:-1 tvg-name="厦门音乐广播",厦门音乐广播 厦门音乐 FM90.9
+https://rscdn.ajmide.com/r_1275/nglive_1275.m3u8
+#EXTINF:-1 tvg-name="CCTV-13 新闻（伴音）",CCTV-13 新闻（伴音） 央视新闻伴音
+https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8
+#EXTINF:-1 tvg-name="天籁之音 - 经典正流行",天籁之音 - 经典正流行 老歌流行
+http://play-radio-stream3.hndt.com/now/WUBA5hW2/chunklist.m3u8
+#EXTINF:-1 tvg-name="AsiaFM 亚洲音乐台",AsiaFM 亚洲音乐台 台湾亚洲音乐台
+https://live.xmcdn.com/live/764/64.m3u8
+#EXTINF:-1 tvg-name="新闻听天下",新闻听天下 新闻
+https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8
+#EXTINF:-1 tvg-name="AsiaFM 亚洲天空台",AsiaFM 亚洲天空台 台湾亚洲天空台
+http://funradio.cn:8000/funradio
