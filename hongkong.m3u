@@ -3,14 +3,8 @@
 https://hrtv.118138.xyz/hr/Tk9X5Y2O5Ymn.m3u8
 #EXTINF:-1,TVB 功夫粤
 https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
-#EXTINF:-1,TVB娱乐新闻
-https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 #EXTINF:-1,凤凰中文
 https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
-#EXTINF:-1,凤凰资讯
-https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
-#EXTINF:-1,NOW新闻
-https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 #EXTINF:-1,NOW爆谷粤
 https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
 #EXTINF:-1,VIUTV
@@ -39,10 +33,6 @@ http://fn.122020.xyz:4000/rtp/239.253.93.81:6247
 https://fast.hidns.vip/163189/rthk31
 #EXTINF:-1,RTHK32
 https://fast.hidns.vip/163189/rthk32
-#EXTINF:-1,无线新闻
-http://cc.123.rr.kg/163189/wxxwt
-#EXTINF:-1,娱乐新闻
-http://cc.123.rr.kg/163189/ylxw
 #EXTINF:-1,美食星球
 http://167.88.62.43:64017/0.ts
 #EXTINF:-1,重温经典
@@ -51,8 +41,6 @@ https://168.sryze.cc/163189/cwjd
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1,HOY TV
 https://cdn.qd.je/163189/hoy
-#EXTINF:-1,HOY资讯台
-https://cdn.qd.je/163189/hoy78
 #EXTINF:-1,凤凰香港
 https://cdn.qd.je/163189/fhhk
 #EXTINF:-1,TVB1
@@ -61,8 +49,6 @@ https://cdn.qd.je/163189/tvb1
 https://cdn.qd.je/163189/j1
 #EXTINF:-1,翡翠剧集台
 https://cdn.qd.je/163189/tvbd
-#EXTINF:-1,无线新闻台
-https://cdn.qd.je/163189/wxxw
 #EXTINF:-1,亚洲武侠
 https://cdn.qd.je/163189/yzwx
 #EXTINF:-1,华丽翡翠台
@@ -99,8 +85,6 @@ http://caonima.898757.xyz/l/nX28UkEzUaK22whMTv5bL53C4KBn7o4t1JgVAWM0BsxmZGZuqm1e
 http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
 #EXTINF:-1,无线卫星亚洲台
 http://caonima.898757.xyz/l/KnRbwpl_n_I87AvbIYHliS6lrQA2HbIb3P3M6yViZdrk27keXhrzR8RrYqECSAQc/index.m3u8
-#EXTINF:-1,France 24
-http://caonima.898757.xyz/l/AFc8VOTRtujS5o2YIm0HhRbrISuef3I966RMx_5-BRi_Pn62uettszmDlR9c2Tek/index.m3u8
 #EXTINF:-1,myTV SUPER 直播足球3台
 http://caonima.898757.xyz/l/d_hpnA-RxBTZq68X9mf1xLhVQGCMzzuuA0Jy7-FQvtS9gX7rIzNokqB5Z8vt9UPf/index.m3u8
 #EXTINF:-1,myTV SUPER 直播足球5台
@@ -143,20 +127,10 @@ http://caonima.898757.xyz/l/mzj_g7rnC1GgCQRSRm4CsWCrocHR5-Sbt8G7sRLxlwDQqIN3j9oc
 http://caonima.898757.xyz/l/Fbrnirt7HtM16pICtsIrP2idrKDXCp2kSzv-ekrJqQ_wWdEdQrQ9RA6OSNhpCiVA/index.m3u8
 #EXTINF:-1,ABC Australia 澳洲公广频道
 http://caonima.898757.xyz/l/ZaG98bPEexsuJuZRX3aNteaylWNP6rOdseyckOpl_TGnhMHdYPyspPlHnaGM3NtT/index.m3u8
-#EXTINF:-1,Bloomberg TV
-http://caonima.898757.xyz/l/QWF30PKU8Hft5ZK5GQKM6QNKHHVxn51_mwmpotiRwS2icIR8DqVqzysrHKswSpmD/index.m3u8
-#EXTINF:-1,CNBC Asia 财经台
-http://caonima.898757.xyz/l/Vau19tpeQrHoSXnum0DjIcfP1mu-zQcDhwHXZOSxjPqAv1zCrnI1jr6BORhxaJJE/index.m3u8
 #EXTINF:-1,DW德国之声
 http://caonima.898757.xyz/l/FBAPs0LZ8aBGRPQAEbrifcP_h9UqElORkoEkceZio5w7sdbH9WY-eJVBaqluCjIb/index.m3u8
-#EXTINF:-1,FRANCE24 英文台
-http://caonima.898757.xyz/l/S6ez_xejMQfS9j--SQsElWLnBimyVS_AvVGpnI3p6_GTEyxzRfbUDfgNI6py6M78/index.m3u8
-#EXTINF:-1,NHK WORLD-JAPAN
-http://caonima.898757.xyz/l/QPdBAD0mtSsygkaAqP5MUMlWjWqGyW-BXRdXw-Lmqnyr8plwZSzH7dmtlptG5v70/index.m3u8
 #EXTINF:-1,SBN全球财经台
 http://caonima.898757.xyz/l/cZ_TCyT5wqts7ngte4BUTQCR-w-EArS1P3mjde7rZL2IrpzvyWVUvWj8xphaK2Co/index.m3u8
-#EXTINF:-1,半岛国际新闻台
-http://caonima.898757.xyz/l/DPIrL9LRgB81b1UPAOdFz8UZ42Fd6xSgq7059Piv8BRA0AOKFN5NE6rIUmVA3TG9/index.m3u8
 #EXTINF:-1,getwin sport运动台
 http://caonima.898757.xyz/l/rMjd1zL0riYse3o2i1p5T1HzFgbi8XLRLCXtweP02qDtPDM80e4Rmbo2utVXoQr7/index.m3u8
 #EXTINF:-1,GINX Esports TV
@@ -213,8 +187,6 @@ http://cdn3.123.rr.kg/stream/live/iqiyi/
 https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
 #EXTINF:-1,TVB少儿
 https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
-#EXTINF:-1,亚洲新闻台
-http://caonima.898757.xyz/l/JK8tzvVIyyLdQtZUC3R5ah5u5_T88cPtmce7r4n4PsYrb7Luku_qJumx4ThAk4Ik/index.m3u8
 #EXTINF:-1,千禧经典台
 http://cdn3.123.rr.kg/stream/live/tvbc/
 #EXTINF:-1,TVB星河1
@@ -223,10 +195,6 @@ http://cdn3.123.rr.kg/stream/live/tvbxh/
 http://cdn6.123.rr.kg/163189/tvbxh
 #EXTINF:-1,华丽翡翠台1
 http://cdn6.123.rr.kg/163189/hlfct
-#EXTINF:-1,无线新闻台1
-http://cdn6.123.rr.kg/163189/wxxw
-#EXTINF:-1,无线新闻台2
-http://cdn6.123.rr.kg/163189/wxxwt
 #EXTINF:-1,TVB亚洲武侠
 http://cdn6.123.rr.kg/163189/yzwx
 #EXTINF:-1,明珠台(字幕)
