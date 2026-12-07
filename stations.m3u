@@ -3,7 +3,7 @@
 https://stream.jpbgdigital.com/CJJR/HEAAC/48k/playlist.m3u8
 #EXTINF:-1 tvg-name="CKZZ Z95.3",CKZZ Z95.3
 http://newcap.leanstream.co/CKZZFM
-#EXTINF:-1 tvg-name="CHKG-FM 96.1 Fairchild Radio",CHKG-FM 96.1 Fairchild Radio
+#EXTINF:-1 tvg-name="CHKG-FM 96.1 Fairchild Radio 温哥华中文",CHKG-FM 96.1 Fairchild Radio 温哥华中文
 https://5b2959fe11444.streamlock.net/radio/fm961.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="CBC Radio One Vancouver 88.1 FM",CBC Radio One Vancouver 88.1 FM
 https://26373.live.streamtheworld.com/CBU2FM_CBC_SC
@@ -25,7 +25,7 @@ https://rogers-hls.leanstream.co/rogers/van969.stream/playlist.m3u8
 https://rogers-hls.leanstream.co/rogers/chi983.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="730 CKNW",730 CKNW
 https://corus.leanstream.co/CKNWAM-MP3?type=.mp3&playertype=dplayer
-#EXTINF:-1 tvg-name="AM1320 CHMB",AM1320 CHMB
+#EXTINF:-1 tvg-name="AM1320 匯聲廣播 温哥华中文新闻",AM1320 匯聲廣播 温哥华中文新闻
 https://stream.radiojar.com/60sqadqu97zuv.mp3
 #EXTINF:-1 tvg-name="CFRO 100.5 Co-op Radio",CFRO 100.5 Co-op Radio
 https://listen-coopradio.sharp-stream.com/coopradio.mp3
@@ -91,93 +91,93 @@ https://cheetah.streemlion.com:3900/stream
 http://jazz.radioskymusic.com:7006/live
 #EXTINF:-1 tvg-name="Christmas Songs Radio",Christmas Songs Radio
 http://cheetah.streemlion.com:1050/stream
-#EXTINF:-1 tvg-name="UFO Radio Network",UFO Radio Network
+#EXTINF:-1 tvg-name="飞碟联播网 飞碟电台 台湾飞碟电台",飞碟联播网 飞碟电台 台湾飞碟电台
 https://n10.rcs.revma.com/em90w4aeewzuv
-#EXTINF:-1 tvg-name="BCC News Network",BCC News Network
+#EXTINF:-1 tvg-name="中广新闻网 台湾中广新闻",中广新闻网 台湾中广新闻
 https://n03.rcs.revma.com/78fm9wyy2tzuv
-#EXTINF:-1 tvg-name="BCC Music Network",BCC Music Network
+#EXTINF:-1 tvg-name="中广音乐网 台湾中广音乐",中广音乐网 台湾中广音乐
 https://n03.rcs.revma.com/ndk05tyy2tzuv
-#EXTINF:-1 tvg-name="Sun Radio Taiwan",Sun Radio Taiwan
+#EXTINF:-1 tvg-name="太阳电台 台湾太阳电台",太阳电台 台湾太阳电台
 http://211.20.119.102:8081/
-#EXTINF:-1 tvg-name="Central Broadcasting System",Central Broadcasting System
+#EXTINF:-1 tvg-name="中央广播电台 台湾中央广播电台",中央广播电台 台湾中央广播电台
 http://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Taiwan International",Radio Taiwan International
+#EXTINF:-1 tvg-name="RTI 台湾之音 台湾中央广播电台国际",RTI 台湾之音 台湾中央广播电台国际
 https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8
-#EXTINF:-1 tvg-name="M Radio Taiwan",M Radio Taiwan
+#EXTINF:-1 tvg-name="M Radio 全国广播 台湾全国广播",M Radio 全国广播 台湾全国广播
 https://n03.rcs.revma.com/044q61ha7a0uv
-#EXTINF:-1 tvg-name="Taoyuan GO GO 104.3",Taoyuan GO GO 104.3
+#EXTINF:-1 tvg-name="桃园 GO GO104.3 桃园音乐谈话",桃园 GO GO104.3 桃园音乐谈话
 https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/playlist.m3u8
-#EXTINF:-1 tvg-name="Needs Radio",Needs Radio
+#EXTINF:-1 tvg-name="Needs Radio 全球华语广播网 台湾华语公共广播",Needs Radio 全球华语广播网 台湾华语公共广播
 https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/needs/chunklist.m3u8
-#EXTINF:-1 tvg-name="Taiwan Radio Taipei 1",Taiwan Radio Taipei 1
+#EXTINF:-1 tvg-name="台湾广播 台北一台 台湾广播台北一台",台湾广播 台北一台 台湾广播台北一台
 http://test.taiwan-radio.tw:8000/TP.AM1323
-#EXTINF:-1 tvg-name="Taiwan Radio Taipei 2",Taiwan Radio Taipei 2
+#EXTINF:-1 tvg-name="台湾广播 台北二台 台湾广播台北二台",台湾广播 台北二台 台湾广播台北二台
 http://test.taiwan-radio.tw:8000/TP.AM1188
-#EXTINF:-1 tvg-name="Taiwan Radio Taichung",Taiwan Radio Taichung
+#EXTINF:-1 tvg-name="台湾广播 台中台 台湾广播台中台",台湾广播 台中台 台湾广播台中台
 http://test.taiwan-radio.tw:8000/TC.AM774
-#EXTINF:-1 tvg-name="Hsinchu Good Listening Radio",Hsinchu Good Listening Radio
+#EXTINF:-1 tvg-name="新竹好听广播电台 新竹音乐",新竹好听广播电台 新竹音乐
 http://202.39.43.67:1935/live/RA000124/chunklist.m3u8
-#EXTINF:-1 tvg-name="UFO Radio Network - South Taiwan Voice",UFO Radio Network - South Taiwan Voice
+#EXTINF:-1 tvg-name="飞碟联播网 南台湾之声 台湾飞碟南台湾之声",飞碟联播网 南台湾之声 台湾飞碟南台湾之声
 http://cast.uforadio.com.tw:8000/kao-stream
-#EXTINF:-1 tvg-name="Taichung Radio FM100.7",Taichung Radio FM100.7
+#EXTINF:-1 tvg-name="台中广播 台中广播 FM100.7",台中广播 台中广播 FM100.7
 http://211.20.119.101:8081/
-#EXTINF:-1 tvg-name="Asia FM",Asia FM
+#EXTINF:-1 tvg-name="AsiaFM 亚洲音乐台 台湾亚洲音乐台",AsiaFM 亚洲音乐台 台湾亚洲音乐台
 https://live.xmcdn.com/live/764/64.m3u8
-#EXTINF:-1 tvg-name="Asia FM Sky",Asia FM Sky
+#EXTINF:-1 tvg-name="AsiaFM 亚洲天空台 台湾亚洲天空台",AsiaFM 亚洲天空台 台湾亚洲天空台
 http://funradio.cn:8000/funradio
-#EXTINF:-1 tvg-name="POP Radio Network FM91.7",POP Radio Network FM91.7
+#EXTINF:-1 tvg-name="POP Radio 联播网 FM91.7 台北流行音乐",POP Radio 联播网 FM91.7 台北流行音乐
 http://202.39.43.67:1935/live/RA000080/chunklist.m3u8
-#EXTINF:-1 tvg-name="Best Radio Network FM98.9",Best Radio Network FM98.9
+#EXTINF:-1 tvg-name="好事联播网 FM98.9 台北好事989流行金曲",好事联播网 FM98.9 台北好事989流行金曲
 http://202.39.43.67:1935/live/RA000013/chunklist.m3u8
-#EXTINF:-1 tvg-name="BCC Pop Network FM103.3",BCC Pop Network FM103.3
+#EXTINF:-1 tvg-name="中广流行网 FM103.3 i like radio流行谈话",中广流行网 FM103.3 i like radio流行谈话
 https://n03.rcs.revma.com/aw9uqyxy2tzuv
-#EXTINF:-1 tvg-name="City FM Network FM90.1",City FM Network FM90.1
+#EXTINF:-1 tvg-name="城市广播网 FM90.1 台北城市广播生活资讯",城市广播网 FM90.1 台北城市广播生活资讯
 http://fm901.cityfm.tw:8080/901.mp3
-#EXTINF:-1 tvg-name="Fly FM 89.5",Fly FM 89.5
+#EXTINF:-1 tvg-name="飞扬调频 FM89.5 北部经典老歌",飞扬调频 FM89.5 北部经典老歌
 https://n13.rcs.revma.com/e0tdah74hv8uv
-#EXTINF:-1 tvg-name="News98 FM98.1",News98 FM98.1
+#EXTINF:-1 tvg-name="News98 九八新闻台 FM98.1 台湾全民广播新闻财经",News98 九八新闻台 FM98.1 台湾全民广播新闻财经
 https://n17a-eu.rcs.revma.com/pntx1639ntzuv
-#EXTINF:-1 tvg-name="Formosa Radio Network FM98.5",Formosa Radio Network FM98.5
+#EXTINF:-1 tvg-name="宝岛联播网 FM98.5 宝岛新声本土时事",宝岛联播网 FM98.5 宝岛新声本土时事
 http://125.227.87.206:8000/FM98.5
-#EXTINF:-1 tvg-name="IC Voice FM97.5",IC Voice FM97.5
+#EXTINF:-1 tvg-name="IC之音 FM97.5 竹科广播科技财经",IC之音 FM97.5 竹科广播科技财经
 http://n01a-eu.rcs.revma.com/7mnq8rt7k5zuv
-#EXTINF:-1 tvg-name="ICRT FM100.7",ICRT FM100.7
+#EXTINF:-1 tvg-name="ICRT FM100.7 台北国际社区英语流行",ICRT FM100.7 台北国际社区英语流行
 https://stream.rcs.revma.com/nkdfurztxp3vv
-#EXTINF:-1 tvg-name="Bravo FM91.3",Bravo FM91.3
+#EXTINF:-1 tvg-name="好家庭联播网 Bravo FM91.3 台北古典爵士艺文",好家庭联播网 Bravo FM91.3 台北古典爵士艺文
 https://onair.bravo913.com.tw:9130/live.mp3
-#EXTINF:-1 tvg-name="Hakka Radio FM105.9",Hakka Radio FM105.9
+#EXTINF:-1 tvg-name="讲客广播电台 FM105.9 客语文化音乐",讲客广播电台 FM105.9 客语文化音乐
 https://n08.rcs.revma.com/akqrbx94gbkvv
-#EXTINF:-1 tvg-name="Alian 96.3 Indigenous Radio",Alian 96.3 Indigenous Radio
+#EXTINF:-1 tvg-name="Alian 96.3 原住民族广播电台 FM96.3 原住民音乐文化",Alian 96.3 原住民族广播电台 FM96.3 原住民音乐文化
 https://streamipcfapp.akamaized.net/live2/_definst_/fm963/playlist.m3u8
-#EXTINF:-1 tvg-name="Police Radio FM104.9",Police Radio FM104.9
+#EXTINF:-1 tvg-name="警察广播电台 全国治安交通网 FM104.9 路况交通",警察广播电台 全国治安交通网 FM104.9 路况交通
 https://stream.pbs.gov.tw/live/PBS/playlist.m3u8
-#EXTINF:-1 tvg-name="Taipei Radio FM93.1",Taipei Radio FM93.1
+#EXTINF:-1 tvg-name="台北广播电台 FM93.1 市政资讯怀旧音乐",台北广播电台 FM93.1 市政资讯怀旧音乐
 https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8
-#EXTINF:-1 tvg-name="Voice of Han FM106.5",Voice of Han FM106.5
+#EXTINF:-1 tvg-name="汉声广播电台 FM106.5 综合文艺乡土",汉声广播电台 FM106.5 综合文艺乡土
 http://202.39.43.67:1935/live/RA000076/chunklist.m3u8
-#EXTINF:-1 tvg-name="RTHK Radio 1",RTHK Radio 1
+#EXTINF:-1 tvg-name="香港电台第一台 香港电台新闻资讯",香港电台第一台 香港电台新闻资讯
 https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/master.m3u8
-#EXTINF:-1 tvg-name="Xiamen General Radio",Xiamen General Radio
+#EXTINF:-1 tvg-name="厦门综合广播 厦门新闻综合",厦门综合广播 厦门新闻综合
 http://lhttp.qingting.fm/live/1737/64k.mp3
-#EXTINF:-1 tvg-name="CNR-1 Voice of China",CNR-1 Voice of China
+#EXTINF:-1 tvg-name="CNR-1 中国之声 中央人民广播电台新闻",CNR-1 中国之声 中央人民广播电台新闻
 https://lhttp.qtfm.cn/live/15318317/64k.mp3
-#EXTINF:-1 tvg-name="International News",International News
+#EXTINF:-1 tvg-name="国际新闻 国际新闻",国际新闻 国际新闻
 https://lhttp.qtfm.cn/live/20500172/64k.mp3
-#EXTINF:-1 tvg-name="CCTV-4 Chinese International",CCTV-4 Chinese International
+#EXTINF:-1 tvg-name="CCTV-4 中文国际伴音 央视中文国际伴音",CCTV-4 中文国际伴音 央视中文国际伴音
 https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
-#EXTINF:-1 tvg-name="CCTV-4 Chinese International Americas",CCTV-4 Chinese International Americas
+#EXTINF:-1 tvg-name="CCTV-4 中文国际美洲伴音 央视中文国际美洲伴音",CCTV-4 中文国际美洲伴音 央视中文国际美洲伴音
 https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
-#EXTINF:-1 tvg-name="CRI Chinese Global Radio",CRI Chinese Global Radio
+#EXTINF:-1 tvg-name="CRI中文环球广播 中国国际广播电台中文",CRI中文环球广播 中国国际广播电台中文
 http://sk.cri.cn/hyhq.m3u8
-#EXTINF:-1 tvg-name="CNR-2 Business Radio",CNR-2 Business Radio
+#EXTINF:-1 tvg-name="CNR-2 经济之声 中央人民广播电台经济",CNR-2 经济之声 中央人民广播电台经济
 https://ngcdn002.cnr.cn/live/jjzs/index.m3u8
-#EXTINF:-1 tvg-name="Xiamen Business & Traffic Radio",Xiamen Business & Traffic Radio
+#EXTINF:-1 tvg-name="厦门经济交通广播 厦门经济交通",厦门经济交通广播 厦门经济交通
 http://lhttp.qingting.fm/live/1738/64k.mp3
-#EXTINF:-1 tvg-name="Xiamen Music Radio FM90.9",Xiamen Music Radio FM90.9
+#EXTINF:-1 tvg-name="厦门音乐广播 厦门音乐 FM90.9",厦门音乐广播 厦门音乐 FM90.9
 https://rscdn.ajmide.com/r_1275/nglive_1275.m3u8
-#EXTINF:-1 tvg-name="CCTV-13 News",CCTV-13 News
+#EXTINF:-1 tvg-name="CCTV-13 新闻（伴音） 央视新闻伴音",CCTV-13 新闻（伴音） 央视新闻伴音
 https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8
-#EXTINF:-1 tvg-name="Tianlai Radio - Classic Pop",Tianlai Radio - Classic Pop
+#EXTINF:-1 tvg-name="天籁之音 - 经典正流行 老歌流行",天籁之音 - 经典正流行 老歌流行
 http://play-radio-stream3.hndt.com/now/WUBA5hW2/chunklist.m3u8
-#EXTINF:-1 tvg-name="News World Radio",News World Radio
+#EXTINF:-1 tvg-name="新闻听天下 新闻",新闻听天下 新闻
 https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8
