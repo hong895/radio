@@ -1,16 +1,8 @@
 #EXTM3U
 #EXTINF:-1,TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1,民视新闻 HD
-http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
-#EXTINF:-1,台视新闻 HD
-http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
-#EXTINF:-1,中视新闻
-http://38.64.72.148/hls/modn/list/4010/playlist.m3u8
 #EXTINF:-1,东森超视
 http://38.64.72.148:80/hls/modn/list/2013/playlist.m3u8
-#EXTINF:-1,东森新闻美洲
-http://38.64.72.148/hls/modn/list/2003/playlist.m3u8
 #EXTINF:-1,东森美洲
 http://38.64.72.148/hls/modn/list/2016/playlist.m3u8
 #EXTINF:-1,台视美洲
@@ -35,26 +27,12 @@ https://live.streamingfast.net/osmflivech2.m3u8
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1,TVBS
 http://caonima.898757.xyz/l/LKfz1Z10xupyOIRLeCwk9qZBNj0u2QrRZgHsQwhCgqIMlYXSGVOm88HMcAj75gKh/index.m3u8
-#EXTINF:-1,TVBS新闻
-http://caonima.898757.xyz/l/Jr3pJ_F1NvrV7ms3f_i01xZFpSh9bORBcVlWb0OohLcQx79ejL0SKgW08IYjV2mJ/index.m3u8
 #EXTINF:-1,TVBS欢乐台
 http://caonima.898757.xyz/l/owcxzrIICovlCU5ci3u7DF7gSXDSpN5-7HIbPZ4PJIVRNguBwzWXOg1mgzCGkRId/index.m3u8
 #EXTINF:-1,TVBS精彩台
 http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
-#EXTINF:-1,三立新闻iNEWS
-http://caonima.898757.xyz/l/AywmrsrtoWTYK9xaKB44_-u18jE9HrFmo_o5tX4XjUEBKeU6Qb0Q9PZI9Glm9_v6/index.m3u8
 #EXTINF:-1,三立综合台
 http://caonima.898757.xyz/l/NJMyGS1MgpmDcy2Suz5jvgu0bEpqeAXFFxt2mJpgKQhPEtNQZwSR1krhw3EUedN3/index.m3u8
-#EXTINF:-1,东森新闻台
-http://caonima.898757.xyz/l/n1BAvnACjLLyHMoUhT3tsh1K58sKkofFIipR06UQGFRHcEojRCK2_PGwnPUjhL_L/index.m3u8
-#EXTINF:-1,东森财经新闻台
-http://caonima.898757.xyz/l/W3iVw_P6SkGx-kIa-Avx8239v2GQhEpTf4plzVHV4sL0yFk9fLaTrhUoXmKwWG9J/index.m3u8
-#EXTINF:-1,寰宇新闻台湾台
-http://caonima.898757.xyz/l/ag4mWLZGOUYPN3EM_kwALOqfoacE-Hk0p6qiJi8lrVzImCmbRVjr2JfgFvFPheAR/index.m3u8
-#EXTINF:-1,年代新闻
-https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
-#EXTINF:-1,非凡新闻
-http://167.88.62.43:64018/0.ts
 #EXTINF:-1,民视台湾台
 http://caonima.898757.xyz/l/7wQlwd_Yrcf9gXSY8ocectx7W2EVn5m76A6wb2NEDtvncRFHcQuKwsdkO6_5jrW8/index.m3u8
 #EXTINF:-1,公视戏剧
@@ -115,8 +93,6 @@ http://caonima.898757.xyz/l/j-qMjrn6rFPW6neYFnf0Cf9t0qtnes8Nxn0bjMlMp9Rix5O5NISV
 http://caonima.898757.xyz/l/xNg-nI1rjN-5pOuI5dqrIT2X-awWvAdc_y_kDCPw8--2zTyTjTykuFPk9dnHTNcf/index.m3u8
 #EXTINF:-1,好消息综合
 https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
-#EXTINF:-1,寰宇新闻台
-http://caonima.898757.xyz/l/wMjf2JuDXbCtoAIfb_pxtFeyIt-_hEzuLFHv5JIsTC0JgFY461iVmLHXOVyzKpaF/index.m3u8
 #EXTINF:-1,寰宇财经台
 http://caonima.898757.xyz/l/Bd9_EyHpV8zdY4XFuinz98TQ8MRA5JqMIGkzEKmVpa5wJzUBFOslaXjanMWFObAO/index.m3u8
 #EXTINF:-1,尼克儿童频道
@@ -145,16 +121,12 @@ http://caonima.898757.xyz/l/gQ5bvHY4PC8uBF_w3jro8-wCo8vxdax10BsOm6B56xB8qd5-SaoX
 http://caonima.898757.xyz/l/SAob9mcN4ItGseKmCb5qbteKhJ7S2BmmUxX4fM97FKhbrQE9S1mH5Gg8vllCSRnI/index.m3u8
 #EXTINF:-1,华视
 http://caonima.898757.xyz/l/S5umkuhozwoukwCmWim3FExQ2c-cGTVREfgYtdZF6n1iap7Jaoh6M44LD3yUDnYI/index.m3u8
-#EXTINF:-1,华视新闻
-http://caonima.898757.xyz/l/T0IKtlL3XfKfY_KhsjMMS6OWCIjdjCphOvBADVOx9_PZXszdVbXrCKmQIw27T6Ur/index.m3u8
 #EXTINF:-1,猪哥亮歌厅秀
 http://caonima.898757.xyz/l/fKium5i380uGYHBaTCh_d1ql7pjAFQGjI1p2yQIYM2gbnv-bzV6dsSr_sOX_-2-W/index.m3u8
 #EXTINF:-1,采昌影剧台
 http://caonima.898757.xyz/l/EJVzyybpr8SKlzgfSAuCGJVrdOE32UBfwpWtw7MQwm358VwpkG8lUvFQyumcJNEv/index.m3u8
 #EXTINF:-1,金光布袋戏
 http://caonima.898757.xyz/l/LUZfpD5XkbREN620cwPu9yYLQXTq0iJy6PDy7RV3d_uUbK1UkS_ajJsLNJEEhAhq/index.m3u8
-#EXTINF:-1,镜电视新闻台
-http://caonima.898757.xyz/l/ag3lMl9bkdz0M5KjCMEabcyNsB13MCWKt4Foere9LZHuYHJsYV2Xi_WY1k671SBs/index.m3u8
 #EXTINF:-1,靖天卡通台
 http://caonima.898757.xyz/l/sO8E8Szn8z1gkJf27FkBCTyEgCIQ55ERC1JiE1CjEHB34rdnKI6-5EYm02rmWxd6/index.m3u8
 #EXTINF:-1,靖天戏剧台
@@ -167,8 +139,6 @@ http://caonima.898757.xyz/l/i0W8gAd2Z4ynDomJliHVTQoRJL2dkZnGZedhjDF8NjhclfV7zq0l
 http://caonima.898757.xyz/l/yhRtosk8apvevQF21FUlFISJ6mr3zZFmnuITiX3xfVaUWq6f2RA5qPVr7szM9CWE/index.m3u8
 #EXTINF:-1,靖天育乐台
 http://caonima.898757.xyz/l/2kzmbNBQU4ouCdr9-QwKMfZakqJ_f7oS-xxSUS4viQ33UxfuV-xQUSzcrK0r3Vh_/index.m3u8
-#EXTINF:-1,靖天资讯台
-http://caonima.898757.xyz/l/ZqSmEeFd45q43HsTUinjOPf4UxEj49_9_LXPmyKfhBrUZfslvLYbHiMgqjlmbjHX/index.m3u8
 #EXTINF:-1,靖天电影台
 http://caonima.898757.xyz/l/OzFmaZkffuvJRUWTu8wttjMVCc2oQDJDRtaeRzOsXnVD9IPxAXbAtXQQ7JYxkIBc/index.m3u8
 #EXTINF:-1,靖洋卡通Nice Bingo
@@ -193,8 +163,6 @@ https://8.fast.hidns.vip/163189/lhxj
 https://8.fast.hidns.vip/163189/lhyp
 #EXTINF:-1,民视
 http://caonima.898757.xyz/l/0meI0lS5VcfH5JUDWSd34ri9sUQlBnl8xx24NieYKWc6LQGrlGb805NaEC_gTq1R/index.m3u8
-#EXTINF:-1,壹新闻
-http://caonima.898757.xyz/l/Eu5WGFTvnBk22U3LJvrtmp_i3AYnhMNM0azjijp_GhuefOhoSydVjyEs9ZlzjPAn/index.m3u8
 #EXTINF:-1,大爱电视
 http://caonima.898757.xyz/l/5a-A8KRrPA0cV5ibObhiP5C_L8Ergm4XF5D-I1KfS-miABWhT2c3GM5jlSk_hMKm/index.m3u8
 #EXTINF:-1,纬来育乐
@@ -207,7 +175,5 @@ http://caonima.898757.xyz/l/_uy8ohRJOnvcNMk-VlBVtTo-SSLamGyWk2jdrD_bOS3kvkMoO3ZQ
 http://caonima.898757.xyz/l/EvcLPaa76TLtTmjQFSro5KOXhn3oGZBvPZmYUbWdt4X8wHgUf3q5s3xVmv2imPen/index.m3u8
 #EXTINF:-1,中天综合 CTI Metro
 http://caonima.898757.xyz/l/0PNREsgtfvOtTPKOVsLADKYxH2QN30Q4TNBvVAgHAPzqBHsiRaiJtOAvR2n2YqUg/index.m3u8
-#EXTINF:-1,台视新闻
-http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1,环球电视
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
