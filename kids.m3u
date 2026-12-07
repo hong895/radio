@@ -77,3 +77,9 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
 http://192.187.124.34:81/live/hssedm.m3u8
 #EXTINF:-1,睛彩青少
 http://192.187.124.34:81/live/jcqs.m3u8
+#EXTINF:-1,Animax Asia India
+https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
+#EXTINF:-1,Aniplus Asia
+https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
+#EXTINF:-1,Fujian Children's Channel
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
