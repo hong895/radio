@@ -1,5 +1,4 @@
 #EXTM3U
-#PLAYLIST:我的电台合集
 #EXTINF:-1 tvg-name="CJJR 93.7 JR Country",CJJR 93.7 JR Country 温哥华乡村
 https://stream.jpbgdigital.com/CJJR/HEAAC/48k/playlist.m3u8
 #EXTINF:-1 tvg-name="CKZZ Z95.3",CKZZ Z95.3 温哥华流行金曲
@@ -24,18 +23,30 @@ https://stream2.statsradio.com:8152/stream
 https://rogers-hls.leanstream.co/rogers/van969.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="CKSR Star 98.3",CKSR Star 98.3 Chilliwack 流行
 https://rogers-hls.leanstream.co/rogers/chi983.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="CHNV-FM 103.5 The Bridge",CHNV-FM 103.5 The Bridge Nelson 另类摇滚
-https://vistaradio.streamb.live/SB00086
-#EXTINF:-1 tvg-name="CKCK Jack FM 94.5",CKCK Jack FM 94.5 Regina 成人金曲
-https://rawlco.leanstream.co/CKCKFM-MP3?args=web_02
-#EXTINF:-1 tvg-name="CBC Radio 1 Toronto",CBC Radio 1 Toronto 99.1FM 全国联播网旗舰信号 全国新闻
-https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
 #EXTINF:-1 tvg-name="CKNW 730",730 CKNW 温哥华新闻谈话体育
 https://corus.leanstream.co/CKNWAM-MP3?type=.mp3&playertype=dplayer
 #EXTINF:-1 tvg-name="AM1320 CHMB",AM1320 匯聲廣播 温哥华中文新闻
 https://stream.radiojar.com/60sqadqu97zuv.mp3
 #EXTINF:-1 tvg-name="CFRO 100.5 Co-op Radio",CFRO 100.5 温哥华社区新闻谈话
 https://listen-coopradio.sharp-stream.com/coopradio.mp3
+#EXTINF:-1 tvg-name="CHWK-FM 89.5 JR Country",CHWK-FM 89.5 JR Country Chilliwack 乡村
+https://stream.jpbgdigital.com/CHWK.m3u8
+#EXTINF:-1 tvg-name="CJNY-FM 106.3 The Journey",CJNY-FM 106.3 The Journey 温哥华经典金曲
+https://torres-media.streamb.live/SB00168
+#EXTINF:-1 tvg-name="106.5 The Breeze",106.5 The Breeze 温哥华轻柔音乐
+https://stream.zeno.fm/c3xavmkfgg8uv
+#EXTINF:-1 tvg-name="CKKS 107.5 KISS Radio",CKKS 107.5 KISS Radio Chilliwack 流行
+https://rogers-hls.leanstream.co/rogers/van1049.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="MOVE 103.5",MOVE 103.5 温哥华流行音乐
+https://playerservices.streamtheworld.com/api/livestream-redirect/CHQMFMAAC_SC
+#EXTINF:-1 tvg-name="Virgin Radio 94.5",Virgin Radio 94.5 温哥华流行音乐
+https://playerservices.streamtheworld.com/api/livestream-redirect/CFBTFMAAC_SC
+#EXTINF:-1 tvg-name="CHNV-FM 103.5 The Bridge",CHNV-FM 103.5 The Bridge Nelson 另类摇滚
+https://vistaradio.streamb.live/SB00086
+#EXTINF:-1 tvg-name="CKCK Jack FM 94.5",CKCK Jack FM 94.5 Regina 成人金曲
+https://rawlco.leanstream.co/CKCKFM-MP3?args=web_02
+#EXTINF:-1 tvg-name="CBC Radio 1 Toronto",CBC Radio 1 Toronto 99.1FM 全国联播网旗舰信号 全国新闻
+https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
 #EXTINF:-1 tvg-name="BBC World Service",BBC World Service 英国国际新闻
 https://stream.live.vc.bbcmedia.co.uk/bbc_world_service
 #EXTINF:-1 tvg-name="Sky News",Sky News 英国天空新闻
@@ -48,14 +59,6 @@ https://wosu.streamguys1.com/NPR_128
 https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8
 #EXTINF:-1 tvg-name="ABC NewsRadio",ABC NewsRadio 澳大利亚全国新闻
 https://streaming.abc-cdn.net.au/audio/hls/newsradio.m3u8?source=web
-#EXTINF:-1 tvg-name="CHWK-FM 89.5 JR Country",CHWK-FM 89.5 JR Country Chilliwack 乡村
-https://stream.jpbgdigital.com/CHWK.m3u8
-#EXTINF:-1 tvg-name="CJNY-FM 106.3 The Journey",CJNY-FM 106.3 The Journey 温哥华经典金曲
-https://torres-media.streamb.live/SB00168
-#EXTINF:-1 tvg-name="106.5 The Breeze",106.5 The Breeze 温哥华轻柔音乐
-https://stream.zeno.fm/c3xavmkfgg8uv
-#EXTINF:-1 tvg-name="CKKS 107.5 KISS Radio",CKKS 107.5 KISS Radio Chilliwack 流行
-https://rogers-hls.leanstream.co/rogers/van1049.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Kiss 107.7",Kiss 107.7 流行金曲
 https://rogers.leanstream.co/rogers/let1077.stream/icy?environment=tunein
 #EXTINF:-1 tvg-name="Calm Radio - Solo Piano",Calm Radio - Solo Piano 纯钢琴轻音乐
@@ -92,18 +95,6 @@ https://cheetah.streemlion.com:3900/stream
 http://jazz.radioskymusic.com:7006/live
 #EXTINF:-1 tvg-name="Christmas Songs Radio",Christmas Songs Radio 圣诞音乐
 http://cheetah.streemlion.com:1050/stream
-#EXTINF:-1 tvg-name="厦门综合广播",厦门综合广播 厦门新闻综合
-http://lhttp.qingting.fm/live/1737/64k.mp3
-#EXTINF:-1 tvg-name="CNR-1 中国之声",CNR-1 中国之声 中央人民广播电台新闻
-https://lhttp.qtfm.cn/live/15318317/64k.mp3
-#EXTINF:-1 tvg-name="国际新闻",国际新闻 国际新闻
-https://lhttp.qtfm.cn/live/20500172/64k.mp3
-#EXTINF:-1 tvg-name="CCTV-4 中文国际伴音",CCTV-4 中文国际伴音 央视中文国际伴音
-https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
-#EXTINF:-1 tvg-name="CCTV-4 中文国际美洲伴音",CCTV-4 中文国际美洲伴音 央视中文国际美洲伴音
-https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
-#EXTINF:-1 tvg-name="CRI中文环球广播",CRI中文环球广播 中国国际广播电台中文
-http://sk.cri.cn/hyhq.m3u8
 #EXTINF:-1 tvg-name="飞碟联播网 飞碟电台",飞碟联播网 飞碟电台 台湾飞碟电台
 https://n10.rcs.revma.com/em90w4aeewzuv
 #EXTINF:-1 tvg-name="中广新闻网",中广新闻网 台湾中广新闻
@@ -112,8 +103,6 @@ https://n03.rcs.revma.com/78fm9wyy2tzuv
 https://n03.rcs.revma.com/ndk05tyy2tzuv
 #EXTINF:-1 tvg-name="太阳电台",太阳电台 台湾太阳电台
 http://211.20.119.102:8081/
-#EXTINF:-1 tvg-name="香港电台第一台",香港电台第一台 香港电台新闻资讯
-https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/master.m3u8
 #EXTINF:-1 tvg-name="中央广播电台",中央广播电台 台湾中央广播电台
 http://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/playlist.m3u8
 #EXTINF:-1 tvg-name="RTI 台湾之音",RTI 台湾之音 台湾中央广播电台国际
@@ -136,20 +125,8 @@ http://202.39.43.67:1935/live/RA000124/chunklist.m3u8
 http://cast.uforadio.com.tw:8000/kao-stream
 #EXTINF:-1 tvg-name="台中广播",台中广播 台中广播 FM100.7
 http://211.20.119.101:8081/
-#EXTINF:-1 tvg-name="CNR-2 经济之声",CNR-2 经济之声 中央人民广播电台经济
-https://ngcdn002.cnr.cn/live/jjzs/index.m3u8
-#EXTINF:-1 tvg-name="厦门经济交通广播",厦门经济交通广播 厦门经济交通
-http://lhttp.qingting.fm/live/1738/64k.mp3
-#EXTINF:-1 tvg-name="厦门音乐广播",厦门音乐广播 厦门音乐 FM90.9
-https://rscdn.ajmide.com/r_1275/nglive_1275.m3u8
-#EXTINF:-1 tvg-name="CCTV-13 新闻（伴音）",CCTV-13 新闻（伴音） 央视新闻伴音
-https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8
-#EXTINF:-1 tvg-name="天籁之音 - 经典正流行",天籁之音 - 经典正流行 老歌流行
-http://play-radio-stream3.hndt.com/now/WUBA5hW2/chunklist.m3u8
 #EXTINF:-1 tvg-name="AsiaFM 亚洲音乐台",AsiaFM 亚洲音乐台 台湾亚洲音乐台
 https://live.xmcdn.com/live/764/64.m3u8
-#EXTINF:-1 tvg-name="新闻听天下",新闻听天下 新闻
-https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8
 #EXTINF:-1 tvg-name="AsiaFM 亚洲天空台",AsiaFM 亚洲天空台 台湾亚洲天空台
 http://funradio.cn:8000/funradio
 #EXTINF:-1 tvg-name="POP Radio 联播网 FM91.7",POP Radio 联播网 FM91.7 台北流行音乐
@@ -182,7 +159,29 @@ https://stream.pbs.gov.tw/live/PBS/playlist.m3u8
 https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8
 #EXTINF:-1 tvg-name="汉声广播电台 FM106.5",汉声广播电台 FM106.5 综合文艺乡土
 http://202.39.43.67:1935/live/RA000076/chunklist.m3u8
-#EXTINF:-1 tvg-name="MOVE 103.5",MOVE 103.5 温哥华流行音乐
-https://playerservices.streamtheworld.com/api/livestream-redirect/CHQMFMAAC_SC
-#EXTINF:-1 tvg-name="Virgin Radio 94.5",Virgin Radio 94.5 温哥华流行音乐
-https://playerservices.streamtheworld.com/api/livestream-redirect/CFBTFMAAC_SC
+#EXTINF:-1 tvg-name="香港电台第一台",香港电台第一台 香港电台新闻资讯
+https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/master.m3u8
+#EXTINF:-1 tvg-name="厦门综合广播",厦门综合广播 厦门新闻综合
+http://lhttp.qingting.fm/live/1737/64k.mp3
+#EXTINF:-1 tvg-name="CNR-1 中国之声",CNR-1 中国之声 中央人民广播电台新闻
+https://lhttp.qtfm.cn/live/15318317/64k.mp3
+#EXTINF:-1 tvg-name="国际新闻",国际新闻 国际新闻
+https://lhttp.qtfm.cn/live/20500172/64k.mp3
+#EXTINF:-1 tvg-name="CCTV-4 中文国际伴音",CCTV-4 中文国际伴音 央视中文国际伴音
+https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
+#EXTINF:-1 tvg-name="CCTV-4 中文国际美洲伴音",CCTV-4 中文国际美洲伴音 央视中文国际美洲伴音
+https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
+#EXTINF:-1 tvg-name="CRI中文环球广播",CRI中文环球广播 中国国际广播电台中文
+http://sk.cri.cn/hyhq.m3u8
+#EXTINF:-1 tvg-name="CNR-2 经济之声",CNR-2 经济之声 中央人民广播电台经济
+https://ngcdn002.cnr.cn/live/jjzs/index.m3u8
+#EXTINF:-1 tvg-name="厦门经济交通广播",厦门经济交通广播 厦门经济交通
+http://lhttp.qingting.fm/live/1738/64k.mp3
+#EXTINF:-1 tvg-name="厦门音乐广播",厦门音乐广播 厦门音乐 FM90.9
+https://rscdn.ajmide.com/r_1275/nglive_1275.m3u8
+#EXTINF:-1 tvg-name="CCTV-13 新闻（伴音）",CCTV-13 新闻（伴音） 央视新闻伴音
+https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8
+#EXTINF:-1 tvg-name="天籁之音 - 经典正流行",天籁之音 - 经典正流行 老歌流行
+http://play-radio-stream3.hndt.com/now/WUBA5hW2/chunklist.m3u8
+#EXTINF:-1 tvg-name="新闻听天下",新闻听天下 新闻
+https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8
