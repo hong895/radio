@@ -77,3 +77,17 @@ http://192.187.124.34:81/live/hsjpjc.m3u8
 http://192.187.124.34:81/live/hsomyy.m3u8
 #EXTINF:-1,亚洲影院
 http://192.187.124.34:81/live/hsyzyy.m3u8
+#EXTINF:-1,AXN Asia Vietnam
+http://antm.dynu.net:14285/rtp/232.84.1.14:8058
+#EXTINF:-1,Cinemax Asia Vietnam
+http://antm.dynu.net:14285/rtp/232.84.1.20:8094
+#EXTINF:-1,Harbin Movie Channel
+https://stream.hrbtv.net/yspd/playlist.m3u8
+#EXTINF:-1,HBO Asia
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
+#EXTINF:-1,KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
+#EXTINF:-1,KCM India
+https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
+#EXTINF:-1,Maah TV
+https://hls.maahtv.live/hls/stream.m3u8
