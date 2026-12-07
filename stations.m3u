@@ -152,3 +152,33 @@ https://live.xmcdn.com/live/764/64.m3u8
 https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8
 #EXTINF:-1 tvg-name="AsiaFM 亚洲天空台",AsiaFM 亚洲天空台 台湾亚洲天空台
 http://funradio.cn:8000/funradio
+#EXTINF:-1 tvg-name="POP Radio 联播网 FM91.7",POP Radio 联播网 FM91.7 台北流行音乐
+http://202.39.43.67:1935/live/RA000080/chunklist.m3u8
+#EXTINF:-1 tvg-name="好事联播网 FM98.9",好事联播网 FM98.9 台北好事989流行金曲
+http://202.39.43.67:1935/live/RA000013/chunklist.m3u8
+#EXTINF:-1 tvg-name="中广流行网 FM103.3",中广流行网 FM103.3 i like radio流行谈话
+https://n03.rcs.revma.com/aw9uqyxy2tzuv
+#EXTINF:-1 tvg-name="城市广播网 FM90.1",城市广播网 FM90.1 台北城市广播生活资讯
+http://fm901.cityfm.tw:8080/901.mp3
+#EXTINF:-1 tvg-name="飞扬调频 FM89.5",飞扬调频 FM89.5 北部经典老歌
+https://n13.rcs.revma.com/e0tdah74hv8uv
+#EXTINF:-1 tvg-name="News98 九八新闻台 FM98.1",News98 九八新闻台 FM98.1 台湾全民广播新闻财经
+https://n17a-eu.rcs.revma.com/pntx1639ntzuv
+#EXTINF:-1 tvg-name="宝岛联播网 FM98.5",宝岛联播网 FM98.5 宝岛新声本土时事
+http://125.227.87.206:8000/FM98.5
+#EXTINF:-1 tvg-name="IC之音 FM97.5",IC之音 FM97.5 竹科广播科技财经
+http://n01a-eu.rcs.revma.com/7mnq8rt7k5zuv
+#EXTINF:-1 tvg-name="ICRT FM100.7",ICRT FM100.7 台北国际社区英语流行
+https://stream.rcs.revma.com/nkdfurztxp3vv
+#EXTINF:-1 tvg-name="好家庭联播网 Bravo FM91.3",好家庭联播网 Bravo FM91.3 台北古典爵士艺文
+https://onair.bravo913.com.tw:9130/live.mp3
+#EXTINF:-1 tvg-name="讲客广播电台 FM105.9",讲客广播电台 FM105.9 客语文化音乐
+https://n08.rcs.revma.com/akqrbx94gbkvv
+#EXTINF:-1 tvg-name="Alian 96.3 原住民族广播电台 FM96.3",Alian 96.3 原住民族广播电台 FM96.3 原住民音乐文化
+https://streamipcfapp.akamaized.net/live2/_definst_/fm963/playlist.m3u8
+#EXTINF:-1 tvg-name="警察广播电台 全国治安交通网 FM104.9",警察广播电台 全国治安交通网 FM104.9 路况交通
+https://stream.pbs.gov.tw/live/PBS/playlist.m3u8
+#EXTINF:-1 tvg-name="台北广播电台 FM93.1",台北广播电台 FM93.1 市政资讯怀旧音乐
+https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8
+#EXTINF:-1 tvg-name="汉声广播电台 FM106.5",汉声广播电台 FM106.5 综合文艺乡土
+http://202.39.43.67:1935/live/RA000076/chunklist.m3u8
