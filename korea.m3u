@@ -93,3 +93,21 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
 #EXTINF:-1,한국영화3
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=742
+#EXTINF:-1,FGTV
+https://fgtvlive.fgtv.com/smil:fgtv.smil/chunklist_b1128000.m3u8
+#EXTINF:-1,KBS World
+https://stream8.cinerama.uz/1448/tracks-v1a1/mono.m3u8
+#EXTINF:-1,GCN24 Korean (720p)
+http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
+#EXTINF:-1,MBC Chuncheon (춘천 MBC) (480p) [Not 24/7]
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1,MBC Yeosu (여수 MBC)[Not 24/7]
+https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
+#EXTINF:-1,KTV
+https://hlive.ktv.go.kr/live/klive_h.stream/chunklist_w287072402.m3u8
+#EXTINF:-1,OUN
+https://live.knou.ac.kr/knou1/live1/chunklist.m3u8?solsessionid=d4e904754b681f621f11bccc9eee43c5
+#EXTINF:-1,EBSe
+http://ebsonairios.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1,Korean Central Television
+https://live.koryocdn.org/kctv/index.m3u8

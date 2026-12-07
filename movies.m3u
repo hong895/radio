@@ -69,3 +69,11 @@ http://173.208.234.146/live/vlshz.m3u8
 http://173.208.234.146/live/lbchuangguandong.m3u8
 #EXTINF:-1,美亚C+
 http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
+#EXTINF:-1,Moviesphere
+https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1,精品剧场
+http://192.187.124.34:81/live/hsjpjc.m3u8
+#EXTINF:-1,欧美影院
+http://192.187.124.34:81/live/hsomyy.m3u8
+#EXTINF:-1,亚洲影院
+http://192.187.124.34:81/live/hsyzyy.m3u8
