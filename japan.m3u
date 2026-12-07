@@ -3,8 +3,6 @@
 http://167.88.62.43:64001/0.ts
 #EXTINF:-1,ウェザーニュースLiVE (ニュース／报道)
 https://jp.ssai.gumgum.com/gs/stream/master/rchannel/hls?stream_url=https%3A%2F%2Frch01e-alive-hls.akamaized.net%2F38fb45b25cdb05a1%2Fout%2Fv1%2F4e907bfabc684a1dae10df8431a84d21%2Findex.m3u8
-#EXTINF:-1,NewsWorld (ニュース／报道)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8
 #EXTINF:-1,[英语]ユーロニュース (ニュース／报道)
 https://cdn-apne1.tsv2.amagi.tv/linear/amg00882-euronewssa-euronewsengjp-rakutenjp/playlist.m3u8
 #EXTINF:-1,[英语]Reuters 60 (ニュース／报道)
