@@ -93,8 +93,6 @@ http://cdn6.123.rr.kg/163189/wxxwt
 https://globallive.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 #EXTINF:-1,CGTN
 https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1,CCTV13
-http://101.35.240.114:88/live.php?id=CCTV13
 #EXTINF:-1,CCTV+ 2
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1,CCTV+ 1
@@ -243,8 +241,6 @@ http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
 #EXTINF:-1,Bharat24
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
-#EXTINF:-1,Bharat Express
-https://stream.ottlive.co.in/bharatexpress/index.m3u8
 #EXTINF:-1,Bharat AtoZ
 https://live.ekamraott.com/4tv/bharata2z/index.m3u8
 #EXTINF:-1,BHI Channel
@@ -373,8 +369,6 @@ https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
 https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
 #EXTINF:-1,Kairali News
 https://cdn.pishow.tv/ott/live/1469/master.m3u8
-#EXTINF:-1,Kalaignar Seithigal
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
 #EXTINF:-1,Kanak News
 https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
 #EXTINF:-1,Kannur Vision
@@ -553,3 +547,15 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/KF-p6Xugz0xfJ4oMyN7LWJN2ZLnJJiJXc5
 https://tgbot-sub.sharewithyou.dpdns.org/live/4tOuR2LtGyAx0d0pMKC3RYwUDhdfqVO6Tzi5SztZYSJNsUKttxaFYzlMK4tIBUANRcHZknzWA6USvlTWl35JOVTTqnBT-MO7ik2hK3vFWs8zCZj7wh4AJ-iG7WBgFkPM4Vb93lJFBwlU0MSBuyYb_13NT_eW_jv8S8HlxlSwiB41YytGKAomyrKkDofVH-f_pbfoHcCk3YealJYsnn6qzzaj8DDICyQG7JHmT6KpwhA-HFQcGo_F-ctMaa6CzSenz8ghzviydeEiOSNld-hsy6BD4WMi7bE.m3u8?u=6147550084
 #EXTINF:-1,CPAC CA
 https://tgbot-sub.sharewithyou.dpdns.org/live/mLOFZaACWnXjJX72YOJjriNcXWSCSRKQ7A2KUlDbg7XLeitkaMRz4kocKLjEdopJNVcESUfYUK7rZKfcxcLul7mm_21BO14z9UW7SwWQTUC00tbbhsNvg1BGhy5_8YzlUa8s6Vi2WCAroxYi_sJI24ZCFT5h9j8QmmpxiEv_OznCfgHz6Eq7YcJcaF0VmaQ8aFpJKiRvlDKXyH7AplnhNbd1AqRfClGSK71u4ItKL5eC3QpjoJ_yCR1-RC5W4QfwPn30AknutzUuge3dNsefNemlvWDry8oXUpEjaoaLkOcjlAMF1z-_8idlPpg?u=6147550084
+#EXTINF:-1,Bharat Express
+https://stream.ottlive.co.in/bharatexpress/index.m3u8
+#EXTINF:-1,Kalaignar Seithigal
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
+#EXTINF:-1,CCTV13
+http://live.enai1.cn/playlist/818.m3u8
+#EXTINF:-1,Republic TV
+https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
+#EXTINF:-1,DD News
+https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
+#EXTINF:-1,Cheddar News
+https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
