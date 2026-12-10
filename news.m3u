@@ -33,16 +33,12 @@ https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.
 https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
 #EXTINF:-1,CNN
 https://tvsen6.aynaott.com/cnn/index.m3u8
-#EXTINF:-1,CNN en Espanol
-https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1,CNN International
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1,CNN International North America
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 #EXTINF:-1,CNN Headlines
 https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8
-#EXTINF:-1,Estrella News
-https://estrella-news-oando.amagi.tv/playlist.m3u8
 #EXTINF:-1,Fox News Radio
 https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 #EXTINF:-1,Fox Sports News
@@ -65,8 +61,6 @@ https://live.nowtelly.com/now_usa/live_usa/playlist.m3u8
 https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8
 #EXTINF:-1,Newsmax TV
 https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
-#EXTINF:-1,Newsmax Spanish
-https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8
 #EXTINF:-1,Newsy
 https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
 #EXTINF:-1,One America News Network
@@ -97,24 +91,10 @@ https://0472.org/hls/cgtn.m3u8
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1,CCTV+ 1
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
-#EXTINF:-1,CGTN Russian
-https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#EXTINF:-1,CGTN Arabic
-https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
-#EXTINF:-1,CGTN French
-https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
-#EXTINF:-1,CGTN Spanish
-https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 #EXTINF:-1,CGTN Global Biz
 https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
-#EXTINF:-1,CGTN阿语
-https://0472.org/hls/cgtna.m3u8?3.24.160:5140
-#EXTINF:-1,CGTN西语
-https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1,CGTN英语
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-#EXTINF:-1,CGTN法语
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1,CGTN1
 https://live-stream.cgtn.com/event-live/CGTN_1_1PVvR6ZBAZ2/index.m3u8
 #EXTINF:-1,民视新闻 HD
@@ -151,8 +131,6 @@ http://caonima.898757.xyz/l/ZqSmEeFd45q43HsTUinjOPf4UxEj49_9_LXPmyKfhBrUZfslvLYb
 http://caonima.898757.xyz/l/Eu5WGFTvnBk22U3LJvrtmp_i3AYnhMNM0azjijp_GhuefOhoSydVjyEs9ZlzjPAn/index.m3u8
 #EXTINF:-1,台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-#EXTINF:-1,France 24
-http://caonima.898757.xyz/l/AFc8VOTRtujS5o2YIm0HhRbrISuef3I966RMx_5-BRi_Pn62uettszmDlR9c2Tek/index.m3u8
 #EXTINF:-1,Bloomberg TV
 http://caonima.898757.xyz/l/QWF30PKU8Hft5ZK5GQKM6QNKHHVxn51_mwmpotiRwS2icIR8DqVqzysrHKswSpmD/index.m3u8
 #EXTINF:-1,CNBC Asia 财经台
@@ -161,12 +139,8 @@ http://caonima.898757.xyz/l/Vau19tpeQrHoSXnum0DjIcfP1mu-zQcDhwHXZOSxjPqAv1zCrnI1
 http://caonima.898757.xyz/l/S6ez_xejMQfS9j--SQsElWLnBimyVS_AvVGpnI3p6_GTEyxzRfbUDfgNI6py6M78/index.m3u8
 #EXTINF:-1,NHK WORLD-JAPAN
 http://caonima.898757.xyz/l/QPdBAD0mtSsygkaAqP5MUMlWjWqGyW-BXRdXw-Lmqnyr8plwZSzH7dmtlptG5v70/index.m3u8
-#EXTINF:-1,半岛国际新闻台
-http://caonima.898757.xyz/l/DPIrL9LRgB81b1UPAOdFz8UZ42Fd6xSgq7059Piv8BRA0AOKFN5NE6rIUmVA3TG9/index.m3u8
 #EXTINF:-1,亚洲新闻台
 http://caonima.898757.xyz/l/JK8tzvVIyyLdQtZUC3R5ah5u5_T88cPtmce7r4n4PsYrb7Luku_qJumx4ThAk4Ik/index.m3u8
-#EXTINF:-1,NewsWorld (ニュース／报道)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8
 #EXTINF:-1,CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 #EXTINF:-1,WionNews
@@ -185,62 +159,16 @@ https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://wurlrainbowmedia.global.transmit.live/hls/68c49fa109574e8405506cb6/v1/amcnetworks_bbcnews_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1655&wurl_name=BBCNews&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
 #EXTINF:-1,Bloomberg TV+
 https://def7942b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfQmxvb21iZXJnVFZQbHVzU2FmZUNBX0hMUw/playlist.m3u8
-#EXTINF:-1,YTN News
-https://amg01614-amg01614c1-amgplt0024.playout.now3.amagi.tv/playlist/amg01614-amg01614c1-amgplt0024/playlist.m3u8?ads.donotsell=[DNS]&ads.targetad=[TARGETAD_ALLOWED]&ads.appname=[APP_NAME]&ads.ifa=[IFA]&ads.ip=[IP]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.country=[COUNTRY]&ads.devicemake=[DEVICE_MAKE]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.ua=[UA]&ads.bundleid=[APP_BUNDLE]&ads.deviceid=[DEVICE_ID]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.appversion=[APP_VERSION]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&fck=[FCK]&viewsize=[VIEWSIZE]
-#EXTINF:-1,4TV News
-https://cdn.pishow.tv/ott/live/1007/master.m3u8
-#EXTINF:-1,Aaj Tak
-https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8
-#EXTINF:-1,Aaj Ki Khabar
-https://stream.ottlive.co.in/aajkikhabar/index.m3u8
-#EXTINF:-1,Aaj Tak HD
-https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
-#EXTINF:-1,99TV
-https://cdn.pishow.tv/ott/live/1211/master.m3u8
 #EXTINF:-1,ABC News (Australia)
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
-#EXTINF:-1,ABP Ananda
-https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
-#EXTINF:-1,ABP Ganga
-https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
-#EXTINF:-1,ABP Asmita
-https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
-#EXTINF:-1,ABP Majha
-https://cdn.pishow.tv/ott/live/471/master.m3u8
-#EXTINF:-1,ABP News
-https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
-#EXTINF:-1,Afghanistan International
-https://hls.afintl.com/hls/stream.m3u8
 #EXTINF:-1,AJ Net News
 http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8
-#EXTINF:-1,Amu TV
-https://jmc-live.ercdn.net/amutv/amutv.m3u8
-#EXTINF:-1,Ananda Barta
-https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
-#EXTINF:-1,APN
-https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
-#EXTINF:-1,Argus News
-https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8
 #EXTINF:-1,Asian News
 https://stream.ottlive.co.in/asiannews/index.m3u8
-#EXTINF:-1,Asianet Suvarna News
-https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8
-#EXTINF:-1,Asianet News
-https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8
-#EXTINF:-1,Assam Talks
-https://cdn.pishow.tv/ott/live/258/master.m3u8
-#EXTINF:-1,Awaaz India TV
-https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
-#EXTINF:-1,Bangla Jago
-https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
-#EXTINF:-1,Bansal News
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f8d92312b9a4783bbd706cf7ed86085/index.m3u8
 #EXTINF:-1,BBC News North America
 http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 #EXTINF:-1,BEK News
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
-#EXTINF:-1,Bharat24
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
 #EXTINF:-1,Bharat AtoZ
 https://live.ekamraott.com/4tv/bharata2z/index.m3u8
 #EXTINF:-1,BHI Channel
@@ -267,24 +195,14 @@ https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
 https://feeds.intoday.in/bttv/itgd.m3u8
 #EXTINF:-1,C-10
 https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
-#EXTINF:-1,Chardikla Gurbaani TV
-https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8
-#EXTINF:-1,Chardikla Time TV North America
-https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8
-#EXTINF:-1,Chardikla Time TV
-https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8
 #EXTINF:-1,CNA (Singapore)
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 #EXTINF:-1,CNBC TV18
 https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
-#EXTINF:-1,CNBC Awaaz
-https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
 #EXTINF:-1,CNN International Latin America
 http://168.228.44.241:9997/play/a073/index.m3u8
 #EXTINF:-1,CNBC UK
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1,CNBC Bajar
-https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/master.m3u8
 #EXTINF:-1,CNBC TV18 Prime HD
 https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
 #EXTINF:-1,CNBC Europe
@@ -295,204 +213,66 @@ https://freem3u.xyz/api/live/play.m3u8?vid=112
 https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
 #EXTINF:-1,CVR English
 https://cdn.pishow.tv/ott/live/425/master.m3u8
-#EXTINF:-1,Didgah TV
-https://media.streambrothers.com:1936/8276/8276/playlist.m3u8
-#EXTINF:-1,Dunya News UK
-https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
-#EXTINF:-1,ETV Andhra Pradesh
-https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8
-#EXTINF:-1,ETV News
-https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
-#EXTINF:-1,ETV Telangana
-https://d2iclbsmm559pr.cloudfront.net/7dda7e8e5e4a49ff9ac6e6e78a5e6ae0/etv0NXKE.m3u8
 #EXTINF:-1,GB News
 https://amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv/playlist/amg01076-lightningintern-gbnewsau-samsungau/playlist.m3u8
 #EXTINF:-1,Gem TV
 https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
-#EXTINF:-1,Global Punjab
-https://server.livelegitpro.in/globalpunjab/globalpunjab/index.m3u8
-#EXTINF:-1,Good News Today
-https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8
 #EXTINF:-1,GoodNews TV
 https://bpgdlwwar3ze-hls-live.wmncdn.net/goodnews/live.stream/playlist.m3u8
-#EXTINF:-1,GS TV
-https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8
 #EXTINF:-1,GTC News
 https://gtc.ottlive.co.in/gtcnews/index.m3u8
 #EXTINF:-1,Guarantee News
 https://guaranteenews.in:8443/live/gnews/index.m3u8
-#EXTINF:-1,Gulistan News
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8
-#EXTINF:-1,Hamdard TV
-https://tv.hamdardtv.com/hamdard/index.m3u8
-#EXTINF:-1,Har Khabar
-https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
 #EXTINF:-1,High News
 https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
-#EXTINF:-1,Hindi Khabar
-https://livingindiaottlive.akamaized.net/hindikhabar/index.m3u8
-#EXTINF:-1,HMTV (India)
-https://cdn.pishow.tv/ott/live/280/master.m3u8
 #EXTINF:-1,HNN 24x7
 https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8
-#EXTINF:-1,IBC 24
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8
-#EXTINF:-1,IN 24 News
-https://stream.ottlive.co.in/in24news/index.m3u8
 #EXTINF:-1,India Today
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8
 #EXTINF:-1,India Daily Live
 https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
 #EXTINF:-1,India Ahead
 https://cdn.pishow.tv/ott/live/269/master.m3u8
-#EXTINF:-1,India News Gujarati
-https://cdn.pishow.tv/ott/live/339/master.m3u8
 #EXTINF:-1,India Voice
 https://d1msejlow1t3l4.cloudfront.net/fta/indiavoice/playlist.m3u8
-#EXTINF:-1,India TV
-https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8
-#EXTINF:-1,India TV Speed News
-https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
 #EXTINF:-1,INews
 https://cdn.pishow.tv/ott/live/411/master.m3u8
-#EXTINF:-1,Iran International
-https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
-#EXTINF:-1,IraneFarda TV
-https://iranefardalive.com/stream/live.m3u8
-#EXTINF:-1,Jai Maharashtra
-https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8
-#EXTINF:-1,Jantantra TV
-https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8
 #EXTINF:-1,JK 24x7 News
 https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
 #EXTINF:-1,Kadak
 https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,Kairali News
-https://cdn.pishow.tv/ott/live/1469/master.m3u8
-#EXTINF:-1,Kanak News
-https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
-#EXTINF:-1,Kannur Vision
-https://stream.logichost.in/kannurvision/live/playlist.m3u8
-#EXTINF:-1,Kashish News
-https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
 #EXTINF:-1,KBC News
 https://stream.ottlive.co.in/kbcnews/index.m3u8
-#EXTINF:-1,Karnataka News Beat
-https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8
 #EXTINF:-1,KBP Times
 https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
-#EXTINF:-1,Khabar Fast
-https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1,Kolkata TV
-https://cdn.ottlive.co.in/kolkatatv/index.m3u8
-#EXTINF:-1,Living India News
-https://livingindia.ottlive.co.in/livingindia/index.m3u8
-#EXTINF:-1,M Nadu TV
-https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
-#EXTINF:-1,Mahua Khabar
-https://cdn.ottlive.co.in/mahuakhabar/index.m3u8
-#EXTINF:-1,Manorama News
-https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8
-#EXTINF:-1,Mantavya News
-https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8
-#EXTINF:-1,Mathrubhumi News
-https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8
 #EXTINF:-1,Media Vision Live TV
 https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8
-#EXTINF:-1,Media One
-https://cdn.pishow.tv/ott/live/1481/master.m3u8
 #EXTINF:-1,Moon TV
 https://cdn.pishow.tv/ott/live/1121/master.m3u8
-#EXTINF:-1,Munsif TV
-https://stream.ottlive.co.in/munsiftv/index.m3u8
-#EXTINF:-1,National Iranian Congress TV
-https://tv.iraniancongress.com/stream/tv.m3u8
-#EXTINF:-1,Naxatra News Hindi
-https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1,NDTV
 https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8
-#EXTINF:-1,NDTV India
-https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
-#EXTINF:-1,NDTV Madhya Pradesh Chhattisgarh
-https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
-#EXTINF:-1,NDTV Rajasthan
-https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8
 #EXTINF:-1,News 1st
 https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
 #EXTINF:-1,News9Live
 https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8
-#EXTINF:-1,News 7 Tamil
-https://cdn.pishow.tv/ott/live/1498/master.m3u8
-#EXTINF:-1,News18 Assam North-East
-https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,News18 Gujarati
-https://n18syndication.akamaized.net/bpk-tv/News18_Gujarati_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,News18 Delhi NCR JK
-https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,News18 India
-https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,News18 Bangla
-https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
-#EXTINF:-1,News18 Bihar Jharkhand
-https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,News18 Madhya Pradesh/Chhattisgarh
-https://n18syndication.akamaized.net/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,News18 Kerala
-https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,News24 Weather
-https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
-#EXTINF:-1,News24 World
-https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8
-#EXTINF:-1,News24
-https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
-#EXTINF:-1,News18 Uttar Pradesh Uttarakhand
-https://n18syndication.akamaized.net/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/master.m3u8
 #EXTINF:-1,News India 24x7
 https://cdn.pishow.tv/ott/live/273/master.m3u8
-#EXTINF:-1,News J
-https://cdn.pishow.tv/ott/live/1279/master.m3u8
 #EXTINF:-1,News Leader
 https://stream.ottlive.co.in/newsleader/index.m3u8
-#EXTINF:-1,News Live
-https://mumt01.tangotv.in/O5aw8Zn3NEWSLIVE24X7/index.m3u8
-#EXTINF:-1,News Marathi 24x7
-https://stream.ottlive.co.in/newsmarathi/index.m3u8
-#EXTINF:-1,News Live Bangla
-https://cdn.pishow.tv/ott/live/10003/master.m3u8
-#EXTINF:-1,News Malayalam 24x7
-https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8
-#EXTINF:-1,News of the World Spanish
-https://live.nowtelly.com/now_spanish/live/playlist.m3u8
-#EXTINF:-1,News of the World Arabic
-https://live.nowtelly.com/now_arabic/live/playlist.m3u8
 #EXTINF:-1,News Only
 https://newsonly.kableone.com/newsonly/master.m3u8
-#EXTINF:-1,News TV India
-https://streamlive.livebox.co.in/NewsTVIndiahls/live.m3u8
-#EXTINF:-1,News State Maharashtra Goa
-https://prasarbharti-nn.vidgyor.com/nntv/nnbrjh/index.m3u8
-#EXTINF:-1,News Tamil 24x7
-https://stream.ottlive.co.in/newstamil/index.m3u8
 #EXTINF:-1,NewsX World
 https://cdn.pishow.tv/ott/live/1049/master.m3u8
 #EXTINF:-1,NewsX
 https://cdn.pishow.tv/ott/live/1765/master.m3u8
 #EXTINF:-1,NewsWorld
 https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
-#EXTINF:-1,Probashi TV News
-http://158.69.24.53:8080/probashi_tv/index.m3u8
 #EXTINF:-1,UP NOW
 http://45.122.122.61:8080/UPNOW/video.m3u8
 #EXTINF:-1,ATN Samachar
 https://newsliveindia.com:4433/atn/index.m3u8
 #EXTINF:-1,Ashwaveega News 24x7
 https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8
-#EXTINF:-1,Pradesh24 Gujarati
-https://stream2.livebox.co.in/pradesh24hls/live.m3u8
-#EXTINF:-1,Sadhna Plus News
-https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8
-#EXTINF:-1,VR Live
-https://channel.vrlivegujarat.com/hls/vrchannel.m3u8
 #EXTINF:-1,Euronews LIVE
 https://euronews-live-eng-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6503-restreaming/bitok/eyJzdGlkIjoiNzEwZGE5OGUtNWJmZS00ZGQ4LTkxMzItNjRmNzNhNjYzMjg5IiwibWt0IjoidWsiLCJjaCI6NjUwMywicHRmIjoyfQ==/live/eds/euronews-en/26031/euronews-en.m3u8?ads.app_bundle=&ads.app_name=LG%20Channel%20Plus&ads.app_store_url=&ads.app_version=&ads.brand_name=&ads.content_livestream=1&ads.device_lmt=&ads.device_model=&ads.did=&ads.fck=&ads.gdpr_consent=&ads.givn=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.market=uk&ads.platform=lg_channelplus&ads.pod_type=playerpage_midroll&ads.rating=12&ads.rtv_channel_name=euronews-live-eng_uk&ads.rtv_content_id=6503&ads.rtv_language=en&ads.viewsize=&channel_id=6503&disable_subtitles=true&publishing_platform_id=2&tenant_identifier=rtv
 #EXTINF:-1,BBC News International
@@ -527,8 +307,6 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/aHx5KJUh9FMrsuXK0Y2GG3WaKRIfcRyK30
 https://tgbot-sub.sharewithyou.dpdns.org/live/ElM1D8Tp69VSndsMCOOMXvg0QAzksgwCDChmPphUjaEJGZkTdd5wqLwaYG02idv-AVYv4q_3IC6a0a9WaI5yNVC17x4qPdqYvlQ5eFiwQHZ_dbmIAG48kBN8ZuBEiyqwRSR7XZlqt0rGJxwc5N1RJCBryIQc_7dI2a7jPhFBwOO3II12945MuSN-CzgFb_YFcVtsZyyi56UDEMpRKcUE0IktS70u6Imon47wL2ddXzFr0W8p37mM-tcdZlu2vlhzwIOlmiwRFgy4qhjZpfQJlW_Q4Kg4.m3u8?u=6147550084
 #EXTINF:-1,ABC News AU
 https://tgbot-sub.sharewithyou.dpdns.org/live/VVUZdef9HOTkJsYlw5ywmEEuQzcN09C5PwP4kleLFGnqNYFNmiAtJb_U2aDPthxtUUQSA6p2nlJ00fcrqnUc4f2lM99Ln_SPbyTTqVhbJAiSB3gMHcnWo18QG0a8K_ggZ7tbU6qHAgvXuOrLphL2QfaRNSIs7pke8ZLCgTLFyASaDXtyIAMkKElxGLZykqSuYc03mpr5qNCXPXDMyRu8lO_LpyIfsZXNqnFYQxnJD8nI31yEuMsBXlyeuA.m3u8?u=6147550084
-#EXTINF:-1,Al Jazeera QA
-https://tgbot-sub.sharewithyou.dpdns.org/live/E_IYe7eZHkHtGuF-x4lQfKsj-CG2j8VPl9eMuEGkfD_j9WvTDyTazL36r22e2mUkXcFf3SlCiiHkSAxVZ4K5BWjk7jJ_ac9AkpTMSRnSJTMny5CQifhFRuCquKixl9-dKd6gUpD8vIONcWsxv5_tzgpJekrbLj5fuuv1FunShSKgGhZVG-OvrHAsHL94rXTQHGAVKTmvsea_gamezInC-rMv1KaUDtdB39cghKOensUwXUXeW6JIzbg5aUQCFMKPpig3Pf2FsZKrmmyaKBj-z72CCv65gdpBkYOYXbOVuuAg-KAmMpubxq2z8flJTiWzQwmEQbinBLMSzOvIPx3-uu85ZzLSoSA.m3u8?u=6147550084
 #EXTINF:-1,CNA SG
 https://tgbot-sub.sharewithyou.dpdns.org/live/fuvvleHfCTbIjuIaA76KUgsH3zwy_DZjd2hi-hPWSB0Gh2ovrB2fv_ubYQSL2-JslagIMDduRjqsUCWuH8nMZbo63xd_26FaRWC_3h8fb6vf3JOev5Sn9hHssr0w9QHKNFH6rVWUeKIdvGazwlmZ1AbXSAUqfm7kJL278pykEyIVTJJ1DZHWM46OtOWxQPNBV_5Mn8KE3bgL5aeNhXVnIfGmvAUxIiM6033DRN5AtFEPismsS8cPWtjj8e61atl7lIH-24M6.m3u8?u=6147550084
 #EXTINF:-1,NDTV 24x7 IN
@@ -547,10 +325,6 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/KF-p6Xugz0xfJ4oMyN7LWJN2ZLnJJiJXc5
 https://tgbot-sub.sharewithyou.dpdns.org/live/4tOuR2LtGyAx0d0pMKC3RYwUDhdfqVO6Tzi5SztZYSJNsUKttxaFYzlMK4tIBUANRcHZknzWA6USvlTWl35JOVTTqnBT-MO7ik2hK3vFWs8zCZj7wh4AJ-iG7WBgFkPM4Vb93lJFBwlU0MSBuyYb_13NT_eW_jv8S8HlxlSwiB41YytGKAomyrKkDofVH-f_pbfoHcCk3YealJYsnn6qzzaj8DDICyQG7JHmT6KpwhA-HFQcGo_F-ctMaa6CzSenz8ghzviydeEiOSNld-hsy6BD4WMi7bE.m3u8?u=6147550084
 #EXTINF:-1,CPAC CA
 https://tgbot-sub.sharewithyou.dpdns.org/live/mLOFZaACWnXjJX72YOJjriNcXWSCSRKQ7A2KUlDbg7XLeitkaMRz4kocKLjEdopJNVcESUfYUK7rZKfcxcLul7mm_21BO14z9UW7SwWQTUC00tbbhsNvg1BGhy5_8YzlUa8s6Vi2WCAroxYi_sJI24ZCFT5h9j8QmmpxiEv_OznCfgHz6Eq7YcJcaF0VmaQ8aFpJKiRvlDKXyH7AplnhNbd1AqRfClGSK71u4ItKL5eC3QpjoJ_yCR1-RC5W4QfwPn30AknutzUuge3dNsefNemlvWDry8oXUpEjaoaLkOcjlAMF1z-_8idlPpg?u=6147550084
-#EXTINF:-1,Bharat Express
-https://stream.ottlive.co.in/bharatexpress/index.m3u8
-#EXTINF:-1,Kalaignar Seithigal
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
 #EXTINF:-1,CCTV13
 http://live.enai1.cn/playlist/818.m3u8
 #EXTINF:-1,Republic TV
@@ -559,3 +333,7 @@ https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-sa
 https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
 #EXTINF:-1,Cheddar News
 https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
+#EXTINF:-1,[英语]ユーロニュース (ニュース／报道)
+https://cdn-apne1.tsv2.amagi.tv/linear/amg00882-euronewssa-euronewsengjp-rakutenjp/playlist.m3u8
+#EXTINF:-1,[英语]Reuters 60 (ニュース／报道)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
