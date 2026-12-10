@@ -5775,8 +5775,6 @@ https://0472.org/hls/cgtn.m3u8
 https://0472.org/hls/cgtna.m3u8?3.24.160:5140
 #EXTINF:-1,CGTN西语
 https://0472.org/hls/cgtnx.m3u8
-#EXTINF:-1,CCTV13
-http://101.35.240.114:88/live.php?id=CCTV13
 #EXTINF:-1,CGTN英语
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1,浙江新闻
@@ -5869,6 +5867,8 @@ https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 https://tgbot-sub.sharewithyou.dpdns.org/live/HLzdgfK2BtNL6rajRtexpFRoDKkP42cWXg5jFTzWnGO1BmUrqtbp4EcR_kH70nodwtsKwQSe3w24O_JAdSsQII3HFciuMl0T6KtapxDv01wXgZI9is6XWoTqlrsydxuPAMMnz4Ze2HOA8GAal0Z4xoGQF0wgYjQrIO2trs0ATCoEceQC-RxYZ1UW9cCvxbC-Qrblvw8TCamhlaMdlVYVd3I9xG2dRRvJr143vrBrYJzyx3tKnMGe3kTpPI8dw9dJ8Z4?u=6147550084
 #EXTINF:-1,CCTV10 CN
 https://tgbot-sub.sharewithyou.dpdns.org/live/UvaETx3hMgDwQSMZuG1lFsQtR9YYTn2ildp2PxOl734cMmSMJrFPl1GSgYQPnC5Hfm9mQXbdiqmaNjRVSlI6oFlh552hsEhPHEgN-Qc5oXBGK5jOGou_F6Rw3UvZnaZ5Lf-XIiPRmbuT5rPLMZvKlgGqa1juy6UyEKwUWaVPxL6aO_ZUfRevWM4WiEaeD45D7w1QF-tGyVMCOtr6gcxQGVGTMLAyZMAp_Pj3GUihFmQOPOJ1KXO_WxHWOjSCSh81FJMD?u=6147550084
+#EXTINF:-1,CCTV13
+http://live.enai1.cn/playlist/818.m3u8
 #EXTINF:-1,CBC News
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276
 #EXTINF:-1,CityNews Edmonton
@@ -5963,8 +5963,6 @@ http://cdn6.123.rr.kg/163189/wxxwt
 https://globallive.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 #EXTINF:-1,CGTN
 https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1,CCTV13
-http://101.35.240.114:88/live.php?id=CCTV13
 #EXTINF:-1,CCTV+ 2
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 #EXTINF:-1,CCTV+ 1
@@ -6113,8 +6111,6 @@ http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
 #EXTINF:-1,Bharat24
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
-#EXTINF:-1,Bharat Express
-https://stream.ottlive.co.in/bharatexpress/index.m3u8
 #EXTINF:-1,Bharat AtoZ
 https://live.ekamraott.com/4tv/bharata2z/index.m3u8
 #EXTINF:-1,BHI Channel
@@ -6243,8 +6239,6 @@ https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
 https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
 #EXTINF:-1,Kairali News
 https://cdn.pishow.tv/ott/live/1469/master.m3u8
-#EXTINF:-1,Kalaignar Seithigal
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
 #EXTINF:-1,Kanak News
 https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
 #EXTINF:-1,Kannur Vision
@@ -6423,17 +6417,27 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/KF-p6Xugz0xfJ4oMyN7LWJN2ZLnJJiJXc5
 https://tgbot-sub.sharewithyou.dpdns.org/live/4tOuR2LtGyAx0d0pMKC3RYwUDhdfqVO6Tzi5SztZYSJNsUKttxaFYzlMK4tIBUANRcHZknzWA6USvlTWl35JOVTTqnBT-MO7ik2hK3vFWs8zCZj7wh4AJ-iG7WBgFkPM4Vb93lJFBwlU0MSBuyYb_13NT_eW_jv8S8HlxlSwiB41YytGKAomyrKkDofVH-f_pbfoHcCk3YealJYsnn6qzzaj8DDICyQG7JHmT6KpwhA-HFQcGo_F-ctMaa6CzSenz8ghzviydeEiOSNld-hsy6BD4WMi7bE.m3u8?u=6147550084
 #EXTINF:-1,CPAC CA
 https://tgbot-sub.sharewithyou.dpdns.org/live/mLOFZaACWnXjJX72YOJjriNcXWSCSRKQ7A2KUlDbg7XLeitkaMRz4kocKLjEdopJNVcESUfYUK7rZKfcxcLul7mm_21BO14z9UW7SwWQTUC00tbbhsNvg1BGhy5_8YzlUa8s6Vi2WCAroxYi_sJI24ZCFT5h9j8QmmpxiEv_OznCfgHz6Eq7YcJcaF0VmaQ8aFpJKiRvlDKXyH7AplnhNbd1AqRfClGSK71u4ItKL5eC3QpjoJ_yCR1-RC5W4QfwPn30AknutzUuge3dNsefNemlvWDry8oXUpEjaoaLkOcjlAMF1z-_8idlPpg?u=6147550084
+#EXTINF:-1,Bharat Express
+https://stream.ottlive.co.in/bharatexpress/index.m3u8
+#EXTINF:-1,Kalaignar Seithigal
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
+#EXTINF:-1,CCTV13
+http://live.enai1.cn/playlist/818.m3u8
+#EXTINF:-1,Republic TV
+https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
+#EXTINF:-1,DD News
+https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
+#EXTINF:-1,Cheddar News
+https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
 #EXTINF:-1,30A Golf Kingdom
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1,GOLFPASS
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993009/hls/master.m3u8?ads.xumo_channelId=99993009&ads.xumo_streamId=99993009&ads.channelId=99993009&ads.asnw=535279&ads.afid=440667964&ads.sfid=23817285&ads.csid=lgchannels_us_versantgolfpass_ssai_cro&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_language=en&ads._fw_content_rating=TV-14&ads.xumo_contentId=4292&ads.xumo_contentName=VersantGOLFPASS&ads.xumo_providerId=4292&ads.xumo_providerName=VersantGOLFPASS&ads.appName=lgchannels&ads._fw_deviceType=3-Connected_TV&ads._fw_vcid2=512116:[IFA]&ads._fw_is_lat=[LMT]&ads._fw_us_privacy=[US_PRIVACY]&ads._fw_ifa_type=dpid&ads._fw_did=[IFA]&ads.givn=[NONCE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads._fw_deviceMake=[DEVICE_MAKE]&ads._fw_device_model=[DEVICE_MODEL]&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[APP_BUNDLE]&ads._fw_app_store_url=[APP_STOREURL]
-#EXTINF:-1,高尔夫网球
-http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 #EXTINF:-1,Golf Channel (Czech Republic)
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 #EXTINF:-1,PGA Tour
 https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
-#EXTINF:-1,Golf Channel (United States)
-https://tvsen6.aynaott.com/golfchannel/index.m3u8
 #EXTINF:-1,Sky Sports Golf UK
 https://tgbot-sub.sharewithyou.dpdns.org/live/29nFniEY5HTymqqo7FZ2PWK9CAPUJjYTKHiKCkkwwJCno4Dm2JNLIJRkpnXJKbPqmy1xLUjxg05ZhhzEJ_Yxa7wqyPI51F8jAHD7gObVMc40tjcn2oJjbe8nXHb-CoQnxsIYVFt7D6GazrB8zTin5006ZMVH4Ybu1o5HirtkVrAgF6ylLenG2P_fUMAU2gwBTANjmx6U0ZSJGZ3cXAwIGHMhP56qXpIQ-8beuYb5TnUZtWqZXvKK_iL_1aOjxwtU4tGMN6y1hBz_G8IEr4Qgo0VagQ?u=6147550084
+#EXTINF:-1,高尔夫网球
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
