@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Hong 的 RSS 订阅源</title>
+    <dateCreated>Sat, 12 Dec 2026 15:49:00 +0800</dateCreated>
+  </head>
+  <body>
+    <outline text="加拿大温哥华" title="加拿大温哥华">
+      <outline type="rss" text="CBC British Columbia" title="CBC British Columbia" xmlUrl="https://www.cbc.ca/webfeed/rss/rss-canada-britishcolumbia" htmlUrl="https://www.cbc.ca/news/canada/british-columbia"/>
+      <outline type="rss" text="CBC Top Stories" title="CBC Top Stories" xmlUrl="https://www.cbc.ca/webfeed/rss/rss-topstories" htmlUrl="https://www.cbc.ca/news"/>
+      <outline type="rss" text="Vancouver Sun" title="Vancouver Sun" xmlUrl="https://vancouversun.com/feed" htmlUrl="https://vancouversun.com"/>
+    </outline>
+    <outline text="中文国际" title="中文国际">
+      <outline type="rss" text="BBC中文（简体）" title="BBC中文（简体）" xmlUrl="https://feeds.bbci.co.uk/zhongwen/simp/rss.xml" htmlUrl="https://www.bbc.com/zhongwen/simp"/>
+      <outline type="rss" text="DW中文（德国之声）" title="DW中文（德国之声）" xmlUrl="https://rss.dw.com/rdf/rss-chi-all" htmlUrl="https://www.dw.com/zh"/>
+      <outline type="rss" text="RFI法广中文" title="RFI法广中文" xmlUrl="https://www.rfi.fr/cn/rss" htmlUrl="https://www.rfi.fr/cn"/>
+    </outline>
+    <outline text="英文阅读" title="英文阅读">
+      <outline type="rss" text="BBC World" title="BBC World" xmlUrl="https://feeds.bbci.co.uk/news/world/rss.xml" htmlUrl="https://www.bbc.com/news/world"/>
+      <outline type="rss" text="The Guardian World" title="The Guardian World" xmlUrl="https://www.theguardian.com/world/rss" htmlUrl="https://www.theguardian.com/world"/>
+    </outline>
+    <outline text="科技与Apple" title="科技与Apple">
+      <outline type="rss" text="少数派" title="少数派" xmlUrl="https://sspai.com/feed" htmlUrl="https://sspai.com"/>
+      <outline type="rss" text="IT之家" title="IT之家" xmlUrl="https://www.ithome.com/rss/" htmlUrl="https://www.ithome.com"/>
+      <outline type="rss" text="MacRumors" title="MacRumors" xmlUrl="https://www.macrumors.com/macrumors.xml" htmlUrl="https://www.macrumors.com"/>
+    </outline>
+    <outline text="邮轮旅行" title="邮轮旅行">
+      <outline type="rss" text="Cruise Hive" title="Cruise Hive" xmlUrl="https://www.cruisehive.com/feed" htmlUrl="https://www.cruisehive.com"/>
+    </outline>
+<outline text="台湾新闻" title="台湾新闻">
+      <outline type="rss" text="中央社政治" title="中央社政治" xmlUrl="https://feeds.feedburner.com/rsscna/politics" htmlUrl="https://www.cna.com.tw/list/aIPL.aspx"/>
+      <outline type="rss" text="中央社两岸" title="中央社两岸" xmlUrl="https://feeds.feedburner.com/rsscna/mainland" htmlUrl="https://www.cna.com.tw/list/aACN.aspx"/>
+      <outline type="rss" text="公视新闻" title="公视新闻" xmlUrl="https://about.pts.org.tw/rss/XML/newsfeed.xml" htmlUrl="https://news.pts.org.tw"/>
+      <outline type="rss" text="自由时报政治" title="自由时报政治" xmlUrl="https://news.ltn.com.tw/rss/politics.xml" htmlUrl="https://news.ltn.com.tw/list/breakingnews/politics"/>
+      <outline type="rss" text="报导者" title="报导者" xmlUrl="https://www.twreporter.org/a/rss2.xml" htmlUrl="https://www.twreporter.org"/>
+      <outline type="rss" text="中央社国际" title="中央社国际" xmlUrl="https://feeds.feedburner.com/rsscna/intworld" htmlUrl="https://www.cna.com.tw/list/aAOI.aspx"/>
+      <outline type="rss" text="ETtoday政治" title="ETtoday政治" xmlUrl="https://feeds.feedburner.com/ettoday/news" htmlUrl="https://www.ettoday.net/news/focus/政治/"/>
+    </outline>
+    <outline text="英语学习" title="英语学习">
+      <outline type="rss" text="BBC 6 Minute English" title="BBC 6 Minute English" xmlUrl="https://podcasts.files.bbci.co.uk/p02pc9tn.rss" htmlUrl="https://www.bbc.co.uk/learningenglish/english/features/6-minute-english"/>
+      <outline type="rss" text="BBC The English We Speak" title="BBC The English We Speak" xmlUrl="https://podcasts.files.bbci.co.uk/p02pc9zn.rss" htmlUrl="https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak"/>
+      <outline type="rss" text="Culips Everyday English" title="Culips Everyday English" xmlUrl="https://esl.culips.com/feed/podcast/" htmlUrl="https://esl.culips.com"/>
+      <outline type="rss" text="Plain English" title="Plain English" xmlUrl="https://feeds.captivate.fm/plain-english/" htmlUrl="https://plainenglish.com"/>
+    </outline>
+  </body>
+</opml>
