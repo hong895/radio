@@ -2339,9 +2339,23 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/Oi143UtwS1vAMNF8O2IWO6lXt-Fj5FnY_E
 https://tgbot-sub.sharewithyou.dpdns.org/live/DpScYjETEINWu9hNSgyNKccDpvPzIHYSYOkuK6KJgoIgYGdOBIorkIMjFSZU1Eg1zHh9ZelomtheRgqNPautaMJ7EEyuwFHZ4Klk3YBrAmj44BnpuRUxPrbxWV3HLyZvl2NKRKh5s16jaTFTWdckMGxlR-0XBI8GisJXlFoM0xVSax9hsJJID9uu2tnAWDbMWYr6qextyB2GF-3xIFvywcLjXroviuRUTONFQw03tfLzyptSDm3B49ncs5cV0_AxWvuVEdD_pzcKqSXezLmM5HvQ?u=6147550084
 #EXTINF:-1,ARIRANG阿里郎频道
 http://caonima.898757.xyz/l/XNkzLwQQO2sydU5qVcnTV3FyHeULYaaZs7SD9zkXyp2f7llfIiF8tgk7nVUR_KEA/index.m3u8
-#EXTINF:-1,Arirang TV
+#EXTINF:-1,아리랑TV
 https://epg.pw/stream/f71b00bffdc25476502479870351e7f801879a9b7bbce6bc77332b7f8b0dbd7a.m3u8
 #EXTINF:-1,KBS World
 https://stream8.cinerama.uz/1448/tracks-v1a1/mono.m3u8
 #EXTINF:-1,EBSe
 http://ebsonairios.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1,NDTV24X7
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+#EXTINF:-1,Arirang
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b656000_sleng.m3u8
+#EXTINF:-1,Black News Channel
+http://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1,India Today EN
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1,半岛电视台英文
+https://epg.pw/stream/db814d86b7087eb2db861a406c8b0809a369f6d8a5146389932af3148c0c1091.m3u8
+#EXTINF:-1,加拿大The Shopping Channel
+http://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
+#EXTINF:-1,加纳TV Africa
+http://africatv.live.net.sa:1935/live/africatv/playlist.m3u8
