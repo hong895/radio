@@ -21,8 +21,6 @@ https://30a-tv.com/feeds/masters/30atv.m3u8
 https://30a-tv.com/beachy.m3u8
 #EXTINF:-1,Bravo Vault
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/61a276d1-8291-4018-aba2-146304f96043/4.m3u8
-#EXTINF:-1,Bloomberg Asia
-https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8
 #EXTINF:-1,RT Documentary（英语纪录）
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
 #EXTINF:-1,Wild Earth
@@ -2339,8 +2337,6 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/Oi143UtwS1vAMNF8O2IWO6lXt-Fj5FnY_E
 https://tgbot-sub.sharewithyou.dpdns.org/live/DpScYjETEINWu9hNSgyNKccDpvPzIHYSYOkuK6KJgoIgYGdOBIorkIMjFSZU1Eg1zHh9ZelomtheRgqNPautaMJ7EEyuwFHZ4Klk3YBrAmj44BnpuRUxPrbxWV3HLyZvl2NKRKh5s16jaTFTWdckMGxlR-0XBI8GisJXlFoM0xVSax9hsJJID9uu2tnAWDbMWYr6qextyB2GF-3xIFvywcLjXroviuRUTONFQw03tfLzyptSDm3B49ncs5cV0_AxWvuVEdD_pzcKqSXezLmM5HvQ?u=6147550084
 #EXTINF:-1,ARIRANG阿里郎频道
 http://caonima.898757.xyz/l/XNkzLwQQO2sydU5qVcnTV3FyHeULYaaZs7SD9zkXyp2f7llfIiF8tgk7nVUR_KEA/index.m3u8
-#EXTINF:-1,아리랑TV
-https://epg.pw/stream/f71b00bffdc25476502479870351e7f801879a9b7bbce6bc77332b7f8b0dbd7a.m3u8
 #EXTINF:-1,KBS World
 https://stream8.cinerama.uz/1448/tracks-v1a1/mono.m3u8
 #EXTINF:-1,EBSe
@@ -2353,8 +2349,6 @@ http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklis
 http://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1,India Today EN
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
-#EXTINF:-1,半岛电视台英文
-https://epg.pw/stream/db814d86b7087eb2db861a406c8b0809a369f6d8a5146389932af3148c0c1091.m3u8
 #EXTINF:-1,加拿大The Shopping Channel
 http://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
 #EXTINF:-1,加纳TV Africa
