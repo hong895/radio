@@ -207,14 +207,10 @@ http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 https://dqhxk7sbp7xog.cloudfront.net/osmflivech2.m3u8
 #EXTINF:-1,GOODTV好消息HD
 https://dqhxk7sbp7xog.cloudfront.net/osmflivech1.m3u8
-#EXTINF:-1,HISTORY頻道
-http://37.27.111.214:8080/live/27/hls.m3u8
 #EXTINF:-1,國會頻道1
 http://61.58.60.230:9319/live/123.m3u8
 #EXTINF:-1,民视新闻台
 http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
-#EXTINF:-1,民視閩南頻道
-http://37.27.111.214:8080/live/6/hls.m3u8
 #EXTINF:-1,生命電視
 http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
 #EXTINF:-1,世新綜合
@@ -467,8 +463,6 @@ http://cdn6.123.rr.kg/163189/wxxw
 http://cdn6.123.rr.kg/163189/wxxwt
 #EXTINF:-1,香港佛陀
 http://js1.amtb.cn/liveedge/_definst_/livetv/chunklist.m3u8
-#EXTINF:-1,有线新闻
-http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
 #EXTINF:-1,澳视澳门
 https://globallive.tdm.com.mo/ch1/ch1.live/playlist.m3u8
 #EXTINF:-1,澳门体育
@@ -3635,14 +3629,12 @@ http://ebsonairios.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
 https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
 #EXTINF:-1,Arirang
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b656000_sleng.m3u8
-#EXTINF:-1,Black News Channel
+#EXTINF:-1,TheGrio
 http://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1,India Today EN
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
 #EXTINF:-1,加拿大The Shopping Channel
 http://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
-#EXTINF:-1,加纳TV Africa
-http://africatv.live.net.sa:1935/live/africatv/playlist.m3u8
 #EXTINF:-1,CCTV1
 http://173.208.212.130:8181/720p/cctv1.m3u8
 #EXTINF:-1,CCTV2
@@ -4179,7 +4171,7 @@ https://cdn-apne1.tsv2.amagi.tv/linear/amg00882-euronewssa-euronewsengjp-rakuten
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
 #EXTINF:-1,NDTV24X7
 https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
-#EXTINF:-1,Black News Channel
+#EXTINF:-1,TheGrio
 http://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1,India Today EN
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
@@ -4187,8 +4179,6 @@ https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_3.m3u8
 #EXTINF:-1,民视新闻台
 http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
-#EXTINF:-1,有线新闻
-http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
 #EXTINF:-1,30A Golf Kingdom
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1,GOLFPASS

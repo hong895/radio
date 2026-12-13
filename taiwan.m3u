@@ -207,14 +207,10 @@ http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 https://dqhxk7sbp7xog.cloudfront.net/osmflivech2.m3u8
 #EXTINF:-1,GOODTV好消息HD
 https://dqhxk7sbp7xog.cloudfront.net/osmflivech1.m3u8
-#EXTINF:-1,HISTORY頻道
-http://37.27.111.214:8080/live/27/hls.m3u8
 #EXTINF:-1,國會頻道1
 http://61.58.60.230:9319/live/123.m3u8
 #EXTINF:-1,民视新闻台
 http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
-#EXTINF:-1,民視閩南頻道
-http://37.27.111.214:8080/live/6/hls.m3u8
 #EXTINF:-1,生命電視
 http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
 #EXTINF:-1,世新綜合
