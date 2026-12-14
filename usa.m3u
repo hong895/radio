@@ -2351,3 +2351,5 @@ http://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
 #EXTINF:-1,加拿大The Shopping Channel
 http://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
+#EXTINF:-1,The First
+https://thefirst-oando.amagi.tv/playlist.m3u8
