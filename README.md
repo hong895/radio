@@ -12,7 +12,7 @@
 
 ## 电视
 
-- [all.m3u](https://raw.githubusercontent.com/hong895/radio/main/all.m3u) — 全部电视合集（2095 个台）
+- [all.m3u](https://raw.githubusercontent.com/hong895/radio/main/all.m3u) — 全部电视合集（2060 个台）
 - [taiwan.m3u](https://raw.githubusercontent.com/hong895/radio/main/taiwan.m3u) — 台湾
 - [hongkong.m3u](https://raw.githubusercontent.com/hong895/radio/main/hongkong.m3u) — 香港
 - [macau.m3u](https://raw.githubusercontent.com/hong895/radio/main/macau.m3u) — 澳门
