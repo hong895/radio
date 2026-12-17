@@ -147,3 +147,7 @@ http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 http://61.58.60.230:9319/live/123.m3u8
 #EXTINF:-1,民视新闻台
 http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8
+#EXTINF:-1,民视
+http://211.72.174.95:8115/0.ts
+#EXTINF:-1,公视
+http://211.72.174.95:8116/0.ts
