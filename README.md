@@ -25,4 +25,4 @@
 - [kids.m3u](https://raw.githubusercontent.com/hong895/radio/main/kids.m3u) — 儿童
 - [golf.m3u](https://raw.githubusercontent.com/hong895/radio/main/golf.m3u) — 高尔夫
 - [five-countries.m3u](https://raw.githubusercontent.com/hong895/radio/main/five-countries.m3u) — 五国合集（美国、加拿大、英国、澳洲、新西兰，900 个台，23 个分组，每 3 天自动检查更新）
-- [world.m3u](https://raw.githubusercontent.com/hong895/radio/main/world.m3u) — 世界各国（主要国家 16 国，1947 个台，按国家分组）
+- [world.m3u](https://raw.githubusercontent.com/hong895/radio/main/world.m3u) — 世界各国（主要国家 17 国，2245 个台，按国家分组）
