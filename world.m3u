@@ -4489,3 +4489,7 @@ https://i.mjh.nz/.r/sky-fast5.m3u8
 https://i.mjh.nz/.r/sky-fast4.m3u8
 #EXTINF:-1 group-title="新西兰",Wildflower (TV)
 https://i.mjh.nz/.r/mood-1286.m3u8
+#EXTINF:-1 group-title="台湾",民视
+http://211.72.174.95:8115/0.ts
+#EXTINF:-1 group-title="台湾",公视
+http://211.72.174.95:8116/0.ts
