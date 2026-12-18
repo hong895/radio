@@ -4177,3 +4177,5 @@ https://lotus.stingray.com/manifest/ose-185ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-232ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1,The Jack Hannah Channel
 https://littonjackhannah-samsungca.amagi.tv/playlist.m3u8
+#EXTINF:-1,CCTV5备用
+http://gmxw.7766.org:808/hls/93/index.m3u8
