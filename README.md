@@ -12,7 +12,7 @@
 
 ## 电视
 
-- [all.m3u](https://raw.githubusercontent.com/hong895/radio/main/all.m3u) — 全部电视合集（2067 个台）
+- [all.m3u](https://raw.githubusercontent.com/hong895/radio/main/all.m3u) — 全部电视合集（2089 个台）
 - [taiwan.m3u](https://raw.githubusercontent.com/hong895/radio/main/taiwan.m3u) — 台湾
 - [hongkong.m3u](https://raw.githubusercontent.com/hong895/radio/main/hongkong.m3u) — 香港
 - [macau.m3u](https://raw.githubusercontent.com/hong895/radio/main/macau.m3u) — 澳门
@@ -25,4 +25,4 @@
 - [kids.m3u](https://raw.githubusercontent.com/hong895/radio/main/kids.m3u) — 儿童
 - [golf.m3u](https://raw.githubusercontent.com/hong895/radio/main/golf.m3u) — 高尔夫
 - [five-countries.m3u](https://raw.githubusercontent.com/hong895/radio/main/five-countries.m3u) — 五国合集（美国、加拿大、英国、澳洲、新西兰，900 个台，23 个分组，每 3 天自动检查更新）
-- [world.m3u](https://raw.githubusercontent.com/hong895/radio/main/world.m3u) — 世界各国（主要国家 17 国，2247 个台，按国家分组）
+- [world.m3u](https://raw.githubusercontent.com/hong895/radio/main/world.m3u) — 世界各国（主要国家 17 国，2279 个台，按国家分组）
