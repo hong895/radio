@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/litiande03/epg/refs/heads/master/pl.xml.gz,https://epg.112114.xyz/pp.xml,https://epg.kanya.io/us/guide.xml.gz,https://broadcastatlas.com/guide.xml.gz"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/litiande03/epg/refs/heads/master/pl.xml.gz,https://epg.112114.xyz/pp.xml,https://epg.kanya.io/us/guide.xml.gz,https://broadcastatlas.com/guide.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz"
 #EXTINF:-1,TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1,东森超视
@@ -4183,3 +4183,1903 @@ http://gmxw.7766.org:808/hls/93/index.m3u8
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 #EXTINF:-1,V Sport Golf
 http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
+#EXTINF:-1 tvg-id="6a56ae45c868f8fd9818d59a",7th Heaven
+https://jmp2.uk/plu-6a56ae45c868f8fd9818d59a.m3u8
+#EXTINF:-1 tvg-id="69b03041cafd86d9dc5763c3",All My Children
+https://jmp2.uk/plu-69b03041cafd86d9dc5763c3.m3u8
+#EXTINF:-1 tvg-id="6408ae8f9b39550008caf94f",American Pickers
+https://jmp2.uk/plu-6408ae8f9b39550008caf94f.m3u8
+#EXTINF:-1 tvg-id="69173ce8abd4703b27f71d44",Anthony Bourdain: Parts Unknown
+https://jmp2.uk/plu-69173ce8abd4703b27f71d44.m3u8
+#EXTINF:-1 tvg-id="CABD1200005AV",Antiques Roadshow
+https://jmp2.uk/stvp-CABD1200005AV
+#EXTINF:-1 tvg-id="68b9afd66985e192657a2b7f",APTN Beyond
+https://jmp2.uk/plu-68b9afd66985e192657a2b7f.m3u8
+#EXTINF:-1 tvg-id="CABD12000247O",batteryPOP
+https://jmp2.uk/stvp-CABD12000247O
+#EXTINF:-1 tvg-id="62bdae69a47b6c00076af298",Baywatch
+https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8
+#EXTINF:-1 tvg-id="6310cbee5a8ad300070fdb7c",Best of The Drew Barrymore Show
+https://jmp2.uk/plu-6310cbee5a8ad300070fdb7c.m3u8
+#EXTINF:-1 tvg-id="62fb9844db5a4a0007ebc2a3",Beyond History
+https://jmp2.uk/plu-62fb9844db5a4a0007ebc2a3.m3u8
+#EXTINF:-1 tvg-id="CA4100001H8",Big 12 Studios
+https://jmp2.uk/stvp-CA4100001H8
+#EXTINF:-1 tvg-id="66588931a3865300085ca800",Bob l'éponge
+https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
+#EXTINF:-1 tvg-id="62fb9c4539183b00076a3875",Busted at the Border
+https://jmp2.uk/plu-62fb9c4539183b00076a3875.m3u8
+#EXTINF:-1 tvg-id="CABD1200043OK",CBC Comedy
+https://jmp2.uk/stvp-CABD1200043OK
+#EXTINF:-1 tvg-id="CA15000018F",CBC News BC
+https://jmp2.uk/stvp-CA15000018F
+#EXTINF:-1 tvg-id="66a8f01914a2bb00084dd86c",CBC News British Columbia
+https://jmp2.uk/plu-66a8f01914a2bb00084dd86c.m3u8
+#EXTINF:-1 tvg-id="6aaaec502714ce519248c55e",CBC News Calgary
+https://jmp2.uk/plu-6aaaec502714ce519248c55e.m3u8
+#EXTINF:-1 tvg-id="6aaaec5abd51830177e9a185",CBC News Edmonton
+https://jmp2.uk/plu-6aaaec5abd51830177e9a185.m3u8
+#EXTINF:-1 tvg-id="6aaaec396d05845d59cdabc0",CBC News Manitoba
+https://jmp2.uk/plu-6aaaec396d05845d59cdabc0.m3u8
+#EXTINF:-1 tvg-id="6aaaec6dde3a888e5a491479",CBC News New Brunswick
+https://jmp2.uk/plu-6aaaec6dde3a888e5a491479.m3u8
+#EXTINF:-1 tvg-id="6aaaec76496b635ad6da73f5",CBC News NL
+https://jmp2.uk/plu-6aaaec76496b635ad6da73f5.m3u8
+#EXTINF:-1 tvg-id="6aaaec805532ad5708651be3",CBC News North
+https://jmp2.uk/plu-6aaaec805532ad5708651be3.m3u8
+#EXTINF:-1 tvg-id="6aaaec237a9bc501c300c9e6",CBC News Nova Scotia
+https://jmp2.uk/plu-6aaaec237a9bc501c300c9e6.m3u8
+#EXTINF:-1 tvg-id="6aaaec477a9bc501c300ca35",CBC News Ottawa
+https://jmp2.uk/plu-6aaaec477a9bc501c300ca35.m3u8
+#EXTINF:-1 tvg-id="6aaaec898ce7aa0932094d4e",CBC News PEI
+https://jmp2.uk/plu-6aaaec898ce7aa0932094d4e.m3u8
+#EXTINF:-1 tvg-id="6aaaec2ec349e6a78bb333eb",CBC News Quebec
+https://jmp2.uk/plu-6aaaec2ec349e6a78bb333eb.m3u8
+#EXTINF:-1 tvg-id="6aaaec640c9f5239c2f17359",CBC News Saskatchewan
+https://jmp2.uk/plu-6aaaec640c9f5239c2f17359.m3u8
+#EXTINF:-1 tvg-id="6536721dbfbaec00088687c0",CBC News Toronto
+https://jmp2.uk/plu-6536721dbfbaec00088687c0.m3u8
+#EXTINF:-1 tvg-id="6aaaec94611342bebfd49e9e",CBC News Windsor
+https://jmp2.uk/plu-6aaaec94611342bebfd49e9e.m3u8
+#EXTINF:-1 tvg-id="62fb6d4308f5ec0007453c09",Christmas 365
+https://jmp2.uk/plu-62fb6d4308f5ec0007453c09.m3u8
+#EXTINF:-1 tvg-id="CA3900002PM",CJ ENM K-POP
+https://jmp2.uk/stvp-CA3900002PM
+#EXTINF:-1 tvg-id="CA4600017KV",Combate Global MMA
+https://jmp2.uk/stvp-CA4600017KV
+#EXTINF:-1 tvg-id="65367e724f123d000877cfe5",Come Dine with Me
+https://jmp2.uk/plu-65367e724f123d000877cfe5.m3u8
+#EXTINF:-1 tvg-id="64f8a949f5b5e4000862467c",Comedy Central Animation
+https://jmp2.uk/plu-64f8a949f5b5e4000862467c.m3u8
+#EXTINF:-1 tvg-id="6601948129adfd0008a1c0ba",Crime & Justice
+https://jmp2.uk/plu-6601948129adfd0008a1c0ba.m3u8
+#EXTINF:-1 tvg-id="6703a96763292d000836b4fa",Crime Up Close
+https://jmp2.uk/plu-6703a96763292d000836b4fa.m3u8
+#EXTINF:-1 tvg-id="CA14000028T",CTV @ Home
+https://jmp2.uk/stvp-CA14000028T
+#EXTINF:-1 tvg-id="CA35000025N",CTV Gets Real
+https://jmp2.uk/stvp-CA35000025N
+#EXTINF:-1 tvg-id="CA14000105P",CTV Gridlock
+https://jmp2.uk/stvp-CA14000105P
+#EXTINF:-1 tvg-id="CA1400005SO",CTV Laughs
+https://jmp2.uk/stvp-CA1400005SO
+#EXTINF:-1 tvg-id="6540fec1770cf1000866b65b",Dance Moms
+https://jmp2.uk/plu-6540fec1770cf1000866b65b.m3u8
+#EXTINF:-1 tvg-id="CA1300002XC",DangerTV
+https://jmp2.uk/stvp-CA1300002XC
+#EXTINF:-1 tvg-id="647f07e74cfc2c0008a2e557",DAZN TV
+https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
+#EXTINF:-1 tvg-id="62e922f6675f71000736db3b",Doc Martin
+https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8
+#EXTINF:-1 tvg-id="6a7b1e40ad0d80253c6e10ce",Family Feud Canada
+https://jmp2.uk/plu-6a7b1e40ad0d80253c6e10ce.m3u8
+#EXTINF:-1 tvg-id="62fb62081afad500077e915e",Fixers and Flippers
+https://jmp2.uk/plu-62fb62081afad500077e915e.m3u8
+#EXTINF:-1 tvg-id="691e0561e32eb094b835c418",Fresh Movies by VVS Films
+https://jmp2.uk/plu-691e0561e32eb094b835c418.m3u8
+#EXTINF:-1 tvg-id="CA2000007YG",Genie K-Drama
+https://jmp2.uk/stvp-CA2000007YG
+#EXTINF:-1 tvg-id="CA2000005K2",Genie K-Movie
+https://jmp2.uk/stvp-CA2000005K2
+#EXTINF:-1 tvg-id="62cbf063257170000724590c",Global News BC
+https://jmp2.uk/plu-62cbf063257170000724590c.m3u8
+#EXTINF:-1 tvg-id="62cbf23dcfb48300077f8348",Global News Calgary
+https://jmp2.uk/plu-62cbf23dcfb48300077f8348.m3u8
+#EXTINF:-1 tvg-id="62cbf2de1fba5f0007e47d9c",Global News Edmonton
+https://jmp2.uk/plu-62cbf2de1fba5f0007e47d9c.m3u8
+#EXTINF:-1 tvg-id="62cbf398b8e02600071deda5",Global News Halifax
+https://jmp2.uk/plu-62cbf398b8e02600071deda5.m3u8
+#EXTINF:-1 tvg-id="62cbf4964446e2000742073e",Global News Kingston
+https://jmp2.uk/plu-62cbf4964446e2000742073e.m3u8
+#EXTINF:-1 tvg-id="62cbf7439cb58900088dc77b",Global News Lethbridge
+https://jmp2.uk/plu-62cbf7439cb58900088dc77b.m3u8
+#EXTINF:-1 tvg-id="62cbfbd6ad95670007f567af",Global News Montreal
+https://jmp2.uk/plu-62cbfbd6ad95670007f567af.m3u8
+#EXTINF:-1 tvg-id="62cbef9ebb857100072fc187",Global News National
+https://jmp2.uk/plu-62cbef9ebb857100072fc187.m3u8
+#EXTINF:-1 tvg-id="62cbfc572dc3750007a493ce",Global News Okanagan
+https://jmp2.uk/plu-62cbfc572dc3750007a493ce.m3u8
+#EXTINF:-1 tvg-id="62cbfcd8c2db990007861e43",Global News Peterborough
+https://jmp2.uk/plu-62cbfcd8c2db990007861e43.m3u8
+#EXTINF:-1 tvg-id="62cbff53ca8f2200080253b5",Global News Regina
+https://jmp2.uk/plu-62cbff53ca8f2200080253b5.m3u8
+#EXTINF:-1 tvg-id="62cc00359cb58900088dc840",Global News Saskatoon
+https://jmp2.uk/plu-62cc00359cb58900088dc840.m3u8
+#EXTINF:-1 tvg-id="62cc00b3b821cf00070f82c3",Global News Toronto
+https://jmp2.uk/plu-62cc00b3b821cf00070f82c3.m3u8
+#EXTINF:-1 tvg-id="62cc0120880c890007191016",Global News Winnipeg
+https://jmp2.uk/plu-62cc0120880c890007191016.m3u8
+#EXTINF:-1 tvg-id="CA290000616",Hagerty
+https://jmp2.uk/stvp-CA290000616
+#EXTINF:-1 tvg-id="691b012d1148fa1cd8a75d5c",Hardcore Pawn
+https://jmp2.uk/plu-691b012d1148fa1cd8a75d5c.m3u8
+#EXTINF:-1 tvg-id="6729d651c7626f0008b5dacf",Hearties Christmas 2026
+https://jmp2.uk/plu-6729d651c7626f0008b5dacf.m3u8
+#EXTINF:-1 tvg-id="69dd5d7bfcb9bf5e3063cb16",History & Warfare
+https://jmp2.uk/plu-69dd5d7bfcb9bf5e3063cb16.m3u8
+#EXTINF:-1 tvg-id="62e926429cb58900088f951f",Income Property
+https://jmp2.uk/plu-62e926429cb58900088f951f.m3u8
+#EXTINF:-1 tvg-id="CABA800002RW",InWonder
+https://jmp2.uk/stvp-CABA800002RW
+#EXTINF:-1 tvg-id="CABA800001IQ",IRONBOAR
+https://jmp2.uk/stvp-CABA800001IQ
+#EXTINF:-1 tvg-id="CA1700004QS",K-Drama+
+https://jmp2.uk/stvp-CA1700004QS
+#EXTINF:-1 tvg-id="62f4f414c2ba130007f8b24e",King of Queens
+https://jmp2.uk/plu-62f4f414c2ba130007f8b24e.m3u8
+#EXTINF:-1 tvg-id="62fb66c867976d0007647e54",Kitchen Battles
+https://jmp2.uk/plu-62fb66c867976d0007647e54.m3u8
+#EXTINF:-1 tvg-id="62e91b5ca909cb0008114ae4",Leave it to Bryan
+https://jmp2.uk/plu-62e91b5ca909cb0008114ae4.m3u8
+#EXTINF:-1 tvg-id="62b97c5f0d8c8e0007cf48b9",Life & Legend of Wyatt Earp
+https://jmp2.uk/plu-62b97c5f0d8c8e0007cf48b9.m3u8
+#EXTINF:-1 tvg-id="CA900007X0",Little Women: LA
+https://jmp2.uk/stvp-CA900007X0
+#EXTINF:-1 tvg-id="66bb3212fe11e5000883ea6b",Married... with Children
+https://jmp2.uk/plu-66bb3212fe11e5000883ea6b.m3u8
+#EXTINF:-1 tvg-id="62fb6a4feb32e8000708f4d0",Max & Ruby
+https://jmp2.uk/plu-62fb6a4feb32e8000708f4d0.m3u8
+#EXTINF:-1 tvg-id="CAAJ34000158F",MHz Now
+https://jmp2.uk/stvp-CAAJ34000158F
+#EXTINF:-1 tvg-id="CABA3700003NA",Moonbug
+https://jmp2.uk/stvp-CABA3700003NA
+#EXTINF:-1 tvg-id="62e91c3add66e00007eeb24c",More Pluto TV Comedy
+https://jmp2.uk/plu-62e91c3add66e00007eeb24c.m3u8
+#EXTINF:-1 tvg-id="64f8a0c230ab3300084369b8",MTV Dating
+https://jmp2.uk/plu-64f8a0c230ab3300084369b8.m3u8
+#EXTINF:-1 tvg-id="68b9b0dbf9cf3d7cb9f56d88",MTV Jersey Shore
+https://jmp2.uk/plu-68b9b0dbf9cf3d7cb9f56d88.m3u8
+#EXTINF:-1 tvg-id="64f89fcfd661bb00081ba45c",MTV Reality
+https://jmp2.uk/plu-64f89fcfd661bb00081ba45c.m3u8
+#EXTINF:-1 tvg-id="64f9cccf110545000837912e",MTV Ridiculousness
+https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8
+#EXTINF:-1 tvg-id="CA2900009GM",Mythical 24/7
+https://jmp2.uk/stvp-CA2900009GM
+#EXTINF:-1 tvg-id="65cf8d7428730900087c5907",Nashville
+https://jmp2.uk/plu-65cf8d7428730900087c5907.m3u8
+#EXTINF:-1 tvg-id="62f4f5de1c100100075665ef",NCIS
+https://jmp2.uk/plu-62f4f5de1c100100075665ef.m3u8
+#EXTINF:-1 tvg-id="66a106c8a79dea0008aa5ef3",NCIS: Los Angeles
+https://jmp2.uk/plu-66a106c8a79dea0008aa5ef3.m3u8
+#EXTINF:-1 tvg-id="62fb9ade112ca70007d8441d",Nonstop Drama
+https://jmp2.uk/plu-62fb9ade112ca70007d8441d.m3u8
+#EXTINF:-1 tvg-id="CA1400006BZ",Noovo Crime
+https://jmp2.uk/stvp-CA1400006BZ
+#EXTINF:-1 tvg-id="CA1300001DN",Noovo Ça c’est drôle
+https://jmp2.uk/stvp-CA1300001DN
+#EXTINF:-1 tvg-id="6368e15a51e9560007c592ed",OUTflix Proud
+https://jmp2.uk/plu-6368e15a51e9560007c592ed.m3u8
+#EXTINF:-1 tvg-id="66dad50215d2c60008d7afbd",Pluto Classic Movie Westerns
+https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
+#EXTINF:-1 tvg-id="6a315581df0b6d462c18397e",Pluto TV 90s Hit Comedy
+https://jmp2.uk/plu-6a315581df0b6d462c18397e.m3u8
+#EXTINF:-1 tvg-id="62ea3c2e4823db00072788ed",Pluto TV Action Movies
+https://jmp2.uk/plu-62ea3c2e4823db00072788ed.m3u8
+#EXTINF:-1 tvg-id="6712256349c4060008e9e0f0",Pluto TV Advent Calendar
+https://jmp2.uk/plu-6712256349c4060008e9e0f0.m3u8
+#EXTINF:-1 tvg-id="638e11951177840007fdd6b2",Pluto TV British Comedy
+https://jmp2.uk/plu-638e11951177840007fdd6b2.m3u8
+#EXTINF:-1 tvg-id="696e61287d2afdec4ff2cb75",Pluto TV Classic TV Crime Drama
+https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8
+#EXTINF:-1 tvg-id="62e91af00c43540007f2bb43",Pluto TV Classic TV Families
+https://jmp2.uk/plu-62e91af00c43540007f2bb43.m3u8
+#EXTINF:-1 tvg-id="68d25c623175a2780d051d3a",Pluto TV Classic TV Variety
+https://jmp2.uk/plu-68d25c623175a2780d051d3a.m3u8
+#EXTINF:-1 tvg-id="62bdb0bcd707b9000739d2e5",Pluto TV Drama Movies
+https://jmp2.uk/plu-62bdb0bcd707b9000739d2e5.m3u8
+#EXTINF:-1 tvg-id="693adae77f21340ef9746f56",Pluto TV FBI
+https://jmp2.uk/plu-693adae77f21340ef9746f56.m3u8
+#EXTINF:-1 tvg-id="66fe4f71b2ffb100080baae3",Pluto TV Hibernation Movies
+https://jmp2.uk/plu-66fe4f71b2ffb100080baae3.m3u8
+#EXTINF:-1 tvg-id="69a9ae4d3bd16a4ed04240d7",Pluto TV Retro Action Movies
+https://jmp2.uk/plu-69a9ae4d3bd16a4ed04240d7.m3u8
+#EXTINF:-1 tvg-id="69aee8a1acb7eb0bb68df641",Pluto TV Retro Crime Action
+https://jmp2.uk/plu-69aee8a1acb7eb0bb68df641.m3u8
+#EXTINF:-1 tvg-id="630f1e6073bd1800082107f0",Pluto TV Retro Crime Drama
+https://jmp2.uk/plu-630f1e6073bd1800082107f0.m3u8
+#EXTINF:-1 tvg-id="6408b41b83f58900081d91ad",Pluto TV Retro Kid
+https://jmp2.uk/plu-6408b41b83f58900081d91ad.m3u8
+#EXTINF:-1 tvg-id="6a28960eee86450920a1cab3",Pluto TV Spicy
+https://jmp2.uk/plu-6a28960eee86450920a1cab3.m3u8
+#EXTINF:-1 tvg-id="6a71f490f5f14c2045cd6118",Pluto TV TGIF Comedy
+https://jmp2.uk/plu-6a71f490f5f14c2045cd6118.m3u8
+#EXTINF:-1 tvg-id="6aa1c48cf5f14c2045c43776",Private Eyes
+https://jmp2.uk/plu-6aa1c48cf5f14c2045c43776.m3u8
+#EXTINF:-1 tvg-id="62cc1e1e0d0611000837dc1d",Radio-Canada INFO
+https://jmp2.uk/plu-62cc1e1e0d0611000837dc1d.m3u8
+#EXTINF:-1 tvg-id="62fb61992443200008c59aef",Reno Duo
+https://jmp2.uk/plu-62fb61992443200008c59aef.m3u8
+#EXTINF:-1 tvg-id="62fb6057f923fb0007eafb24",Reno Rehab
+https://jmp2.uk/plu-62fb6057f923fb0007eafb24.m3u8
+#EXTINF:-1 tvg-id="681b196b896dcc617f8558fe",RigTV
+https://jmp2.uk/plu-681b196b896dcc617f8558fe.m3u8
+#EXTINF:-1 tvg-id="62fb6cd97b90e60007bc318a",Romance 365
+https://jmp2.uk/plu-62fb6cd97b90e60007bc318a.m3u8
+#EXTINF:-1 tvg-id="6874ad2f3484d60732267ba8",Scare Tactics
+https://jmp2.uk/plu-6874ad2f3484d60732267ba8.m3u8
+#EXTINF:-1 tvg-id="6a8d96aa2cfd341eb5809214",SI TV
+https://jmp2.uk/plu-6a8d96aa2cfd341eb5809214.m3u8
+#EXTINF:-1 tvg-id="65df4934f7f0af0008c32545",South Park: Cartman Collection
+https://jmp2.uk/plu-65df4934f7f0af0008c32545.m3u8
+#EXTINF:-1 tvg-id="65df47f428730900089f83ac",South Park: Kenny Collection
+https://jmp2.uk/plu-65df47f428730900089f83ac.m3u8
+#EXTINF:-1 tvg-id="65df49b30d45610008172c5b",South Park: Kyle Collection
+https://jmp2.uk/plu-65df49b30d45610008172c5b.m3u8
+#EXTINF:-1 tvg-id="65df48ba28730900089f8480",South Park: Stan Collection
+https://jmp2.uk/plu-65df48ba28730900089f8480.m3u8
+#EXTINF:-1 tvg-id="663115d923e24f000843b49c",South Park: Welcome to Canada!
+https://jmp2.uk/plu-663115d923e24f000843b49c.m3u8
+#EXTINF:-1 tvg-id="63f87d057533d80008ab9549",SpongeBob SquarePants
+https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8
+#EXTINF:-1 tvg-id="CABD1200029U0",Stingray Hip Hop
+https://jmp2.uk/stvp-CABD1200029U0
+#EXTINF:-1 tvg-id="CABD1200025IX",Stingray Hot Country Christmas
+https://jmp2.uk/stvp-CABD1200025IX
+#EXTINF:-1 tvg-id="6ae3b4a8505ec1414275274b",The Bold and the Beautiful
+https://jmp2.uk/plu-6ae3b4a8505ec1414275274b.m3u8
+#EXTINF:-1 tvg-id="66e2a94d167a8b000813485d",The Conners
+https://jmp2.uk/plu-66e2a94d167a8b000813485d.m3u8
+#EXTINF:-1 tvg-id="62e91384210bec0007ba714c",The Dick Van Dyke Show
+https://jmp2.uk/plu-62e91384210bec0007ba714c.m3u8
+#EXTINF:-1 tvg-id="66289716039f940008cf20a2",The Dog Whisperer with Caesar Millan
+https://jmp2.uk/plu-66289716039f940008cf20a2.m3u8
+#EXTINF:-1 tvg-id="66fabb00d8eb45000862415c",The Great Christmas Light Fight presented by Places & Spaces
+https://jmp2.uk/plu-66fabb00d8eb45000862415c.m3u8
+#EXTINF:-1 tvg-id="CA1400009E5",The Mightiest by CTV
+https://jmp2.uk/stvp-CA1400009E5
+#EXTINF:-1 tvg-id="6874ad743ffa5e0c917f6e20",The Outer Limits
+https://jmp2.uk/plu-6874ad743ffa5e0c917f6e20.m3u8
+#EXTINF:-1 tvg-id="63da370e2e477400081cf8b6",The Weather Network
+https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8
+#EXTINF:-1 tvg-id="62fb6da41afad500077e9178",Thrillers 365
+https://jmp2.uk/plu-62fb6da41afad500077e9178.m3u8
+#EXTINF:-1 tvg-id="62e9566e27ce19000732ec85",Tortues Ninja TV
+https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8
+#EXTINF:-1 tvg-id="635659445b4c4700076d2ad1",Walker Texas Ranger
+https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
+#EXTINF:-1 tvg-id="CABC2300007YT",Western Bound
+https://jmp2.uk/stvp-CABC2300007YT
+#EXTINF:-1 tvg-id="6a8d96996d62a56d3bdd959c",Wired2Fish TV
+https://jmp2.uk/plu-6a8d96996d62a56d3bdd959c.m3u8
+#EXTINF:-1 tvg-id="CABD17000043J",XITE Celebrates
+https://jmp2.uk/stvp-CABD17000043J
+#EXTINF:-1 tvg-id="62ba60f059624e000781c436",00s Replay
+https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
+#EXTINF:-1 tvg-id="99951518",20/20
+https://dbrb49pjoymg4.cloudfront.net/10001/99951518/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951518&ads.xumo_streamId=99951518&ads.channelId=99951518&ads.channelName=ABCNews2020&ads.caid=ABCNews2020&ads.csid=xumo_web_ABCNews2020_ssai&ads.genre=News,N&ads._fw_content_genre=News,N&ads._fw_coppa=0&ads.xumo_contentId=4384&ads.xumo_contentName=ABCNews2020&ads.xumo_providerId=4384&ads.xumo_providerName=ABCNews2020&ads.asnw=&ads.xumo_channelName=ABCNews2020&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5242a10b-a329-4620-b548-c627065237b7&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99991659",25 Words or Less
+https://live-content.xumo.com/1102/content/XM09EXQ2HURWUA/29122711/master.m3u8
+#EXTINF:-1 tvg-id="US4000064JE",40 y 20
+https://jmp2.uk/stvp-US4000064JE
+#EXTINF:-1 tvg-id="USBD70000412",4UV
+https://jmp2.uk/stvp-USBD70000412
+#EXTINF:-1 tvg-id="68487fb3f212bedacf5a53e3",50 Cent Action
+https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
+#EXTINF:-1 tvg-id="USBD42000073E",60 Days In by A&E
+https://jmp2.uk/stvp-USBD42000073E
+#EXTINF:-1 tvg-id="66b646f9cd0d3100086af83c",60 Minutes
+https://jmp2.uk/plu-66b646f9cd0d3100086af83c.m3u8
+#EXTINF:-1 tvg-id="5f4d878d3d19b30007d2e782",70s Cinema
+https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
+#EXTINF:-1 tvg-id="5ca525b650be2571e3943c63",80s Rewind
+https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
+#EXTINF:-1 tvg-id="6452c814939a590008567a3b",90's Kids
+https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
+#EXTINF:-1 tvg-id="6452c77ed3fdde00080eb3a8",90s Kids TV 2
+https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
+#EXTINF:-1 tvg-id="5f4d86f519358a00072b978e",90s Throwback
+https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
+#EXTINF:-1 tvg-id="99951482",@Home DIY
+https://live-content.xumo.com/4373/content/XM0U7UOFT9UGJK/28527489/master.m3u8
+#EXTINF:-1 tvg-id="6aab1ea02cfd341eb5036c5a",A&E’s Alaska State Troopers
+https://jmp2.uk/plu-6aab1ea02cfd341eb5036c5a.m3u8
+#EXTINF:-1 tvg-id="50b18dea9c5c51568c1343fcd3d88ec9",ABC7 Sarasota
+https://jmp2.uk/rok-50b18dea9c5c51568c1343fcd3d88ec9.m3u8
+#EXTINF:-1 tvg-id="64dab1f835425100080e1e7b",Acapulco Shore
+https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8
+#EXTINF:-1 tvg-id="9995110",Action News Jax
+https://dbrb49pjoymg4.cloudfront.net/10001/9995110/hls/playlist.m3u8?ads.xumo_channelId=9995110&ads._fw_ifa_type=&ads._fw_did=39a040ac-4c2b-4cab-bce4-7bb1290ce8f5&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CoxWJAX&ads.csid=xumo_web_CoxWJAX_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3450&ads.xumo_contentName=CoxWJAX&ads.xumo_providerId=3450&ads.xumo_providerName=CoxWJAX&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995110&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="fac7a914e241bef68c80c2f6e549458e",ALF
+https://jmp2.uk/rok-fac7a914e241bef68c80c2f6e549458e.m3u8
+#EXTINF:-1 tvg-id="USBC100000630",Alien Nation by DUST
+https://jmp2.uk/stvp-USBC100000630
+#EXTINF:-1 tvg-id="USBD3300019OU",All Babies Channel
+https://jmp2.uk/stvp-USBD3300019OU
+#EXTINF:-1 tvg-id="5e82530945600e0007ca076c",All Reality WE tv
+https://jmp2.uk/plu-5e82530945600e0007ca076c.m3u8
+#EXTINF:-1 tvg-id="USBB4400016F9",All-Out Reality
+https://jmp2.uk/stvp-USBB4400016F9
+#EXTINF:-1 tvg-id="USBD27000156I",Alone By History
+https://jmp2.uk/stvp-USBD27000156I
+#EXTINF:-1 tvg-id="69eaa34817801c84fca05d94",Always Funny
+https://jmp2.uk/plu-69eaa34817801c84fca05d94.m3u8
+#EXTINF:-1 tvg-id="US4900004KP",Amazon Live
+https://jmp2.uk/stvp-US4900004KP
+#EXTINF:-1 tvg-id="691cf0410a78a9ce61ad2121",America's Funniest Home Videos
+https://jmp2.uk/plu-691cf0410a78a9ce61ad2121.m3u8
+#EXTINF:-1 tvg-id="68757c45759366af05b3b199",America's Next Top Model
+https://jmp2.uk/plu-68757c45759366af05b3b199.m3u8
+#EXTINF:-1 tvg-id="5e84f54a82f05300080e6746",America's Test Kitchen
+https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8
+#EXTINF:-1 tvg-id="5e1f7da4bc7d740009831259",America's Voice News
+https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8
+#EXTINF:-1 tvg-id="USBD3500041ZF",American Pickers by History
+https://jmp2.uk/stvp-USBD3500041ZF
+#EXTINF:-1 tvg-id="6565413e4261ca0008215320",American Pickers Plus by History
+https://jmp2.uk/plu-6565413e4261ca0008215320.m3u8
+#EXTINF:-1 tvg-id="66c638726838ee00085ac20d",Andromeda
+https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
+#EXTINF:-1 tvg-id="US2200004HD",Angelique
+https://jmp2.uk/stvp-US2200004HD
+#EXTINF:-1 tvg-id="6aaadf258cc64f2b2b7dbe3c",Ani-Monsters
+https://jmp2.uk/plu-6aaadf258cc64f2b2b7dbe3c.m3u8
+#EXTINF:-1 tvg-id="USAJ3504502A",Anime All day
+https://jmp2.uk/stvp-USAJ3504502A
+#EXTINF:-1 tvg-id="ec2faed50af3503e934f0c342a7952fe",Arizona's Family
+https://jmp2.uk/rok-ec2faed50af3503e934f0c342a7952fe.m3u8
+#EXTINF:-1 tvg-id="3ee48530e00e0abe8eb40c71fc819aa0",Astro Ciencia
+https://jmp2.uk/rok-3ee48530e00e0abe8eb40c71fc819aa0.m3u8
+#EXTINF:-1 tvg-id="1672824c4fd55e5dbfcb57f147910270",Atlanta News First
+https://jmp2.uk/rok-1672824c4fd55e5dbfcb57f147910270.m3u8
+#EXTINF:-1 tvg-id="682e43b21295f98347710917",AWSN
+https://jmp2.uk/plu-682e43b21295f98347710917.m3u8
+#EXTINF:-1 tvg-id="45d1a1d195389ccd95894d31b7d8627d",AYM Sports 3 USA
+https://jmp2.uk/rok-45d1a1d195389ccd95894d31b7d8627d.m3u8
+#EXTINF:-1 tvg-id="99951384",Bachelor Nation
+https://dbrb49pjoymg4.cloudfront.net/10001/99951384/hls/playlist.m3u8?ads.xumo_channelId=99951384&ads._fw_ifa_type=&ads._fw_did=bf760824-2a3c-4938-a0ea-29c3257bd643&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=WBDBachelorNation&ads.csid=xumo_web_WBDBachelorNation_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=4188&ads.xumo_contentName=WBDBachelorNation&ads.xumo_providerId=4188&ads.xumo_providerName=WBDBachelorNation&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99951384&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="60a3d889a5b3690008dc7fe8",Bar Rescue
+https://jmp2.uk/plu-60a3d889a5b3690008dc7fe8.m3u8
+#EXTINF:-1 tvg-id="USBD490000209",Barbie and Friends
+https://jmp2.uk/stvp-USBD490000209
+#EXTINF:-1 tvg-id="95f8b0c975d1ed29578b6d499928cbd1",Bargain Hunt
+https://jmp2.uk/rok-95f8b0c975d1ed29578b6d499928cbd1.m3u8
+#EXTINF:-1 tvg-id="9210a8fbeab66e9d1ce20c187804ee7d",Bassmaster
+https://jmp2.uk/rok-9210a8fbeab66e9d1ce20c187804ee7d.m3u8
+#EXTINF:-1 tvg-id="69d7ebff029c431826bd328e",Battlestar Galactica
+https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8
+#EXTINF:-1 tvg-id="US3700005GP",BBC Drama Classics
+https://jmp2.uk/stvp-US3700005GP
+#EXTINF:-1 tvg-id="68bb162bb3900870ec364cbe",Beach Day
+https://jmp2.uk/plu-68bb162bb3900870ec364cbe.m3u8
+#EXTINF:-1 tvg-id="US2700004DX",beIN Sports XTRA ñ
+https://jmp2.uk/stvp-US2700004DX
+#EXTINF:-1 tvg-id="5ebc8688f3697d00072f7cf8",Bellator MMA
+https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
+#EXTINF:-1 tvg-id="68bb167e00a2f063fdf7ee8f",Best of Bobby Flay by Food Network
+https://jmp2.uk/plu-68bb167e00a2f063fdf7ee8f.m3u8
+#EXTINF:-1 tvg-id="58af4c093a41ca9d4ecabe96",BET Cinema
+https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
+#EXTINF:-1 tvg-id="60f85644a9493e0007a1f035",BET Classics
+https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8
+#EXTINF:-1 tvg-id="68c32d88f56983aba40052bd",BET Comedy Movies
+https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
+#EXTINF:-1 tvg-id="6ad12962e6621e77d3b88502",BET Drama Hits
+https://jmp2.uk/plu-6ad12962e6621e77d3b88502.m3u8
+#EXTINF:-1 tvg-id="68f690e7a25ba0aab32bed92",BET Holiday Movies
+https://jmp2.uk/plu-68f690e7a25ba0aab32bed92.m3u8
+#EXTINF:-1 tvg-id="5ca670f6593a5d78f0e85aed",BET Pluto TV
+https://jmp2.uk/plu-5ca670f6593a5d78f0e85aed.m3u8
+#EXTINF:-1 tvg-id="61326275b3c86a00078e4833",BET Throwbacks
+https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8
+#EXTINF:-1 tvg-id="663946c1b18d700008d9c168",BET Visionaries
+https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
+#EXTINF:-1 tvg-id="5f4d83e0a382c00007bc02e7",Beverly Hills 90210
+https://jmp2.uk/plu-5f4d83e0a382c00007bc02e7.m3u8
+#EXTINF:-1 tvg-id="687ff00ff6bc08130f16ab81",Beyond the Gates
+https://jmp2.uk/plu-687ff00ff6bc08130f16ab81.m3u8
+#EXTINF:-1 tvg-id="6a3c5fa46276c42ac6726b27",Big A Anime
+https://jmp2.uk/plu-6a3c5fa46276c42ac6726b27.m3u8
+#EXTINF:-1 tvg-id="6661f11a41af6400080e90d8",Big Brother
+https://jmp2.uk/plu-6661f11a41af6400080e90d8.m3u8
+#EXTINF:-1 tvg-id="US1300003SW",Billboard TV
+https://jmp2.uk/stvp-US1300003SW
+#EXTINF:-1 tvg-id="US26000201N",Biography: The Icons
+https://jmp2.uk/stvp-US26000201N
+#EXTINF:-1 tvg-id="99951435",Bizaar
+https://live-content.xumo.com/4237/content/XM0114PDZGQHAB/27845864/master.m3u8
+#EXTINF:-1 tvg-id="6ad79d62a4021a92c79545a6",Bizarre Foods with Andrew Zimmern
+https://jmp2.uk/plu-6ad79d62a4021a92c79545a6.m3u8
+#EXTINF:-1 tvg-id="686d61503484d6073283059d",Black Family Sitcoms
+https://jmp2.uk/plu-686d61503484d6073283059d.m3u8
+#EXTINF:-1 tvg-id="5d51e2bceca5b4b2c0e06c50",Black Ink Crew
+https://jmp2.uk/plu-5d51e2bceca5b4b2c0e06c50.m3u8
+#EXTINF:-1 tvg-id="5e46fba0c43b0d00096e5ac1",Blaze Live
+https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8
+#EXTINF:-1 tvg-id="61b3b8c645b45d0007a9bb8d",Blue Bloods
+https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8
+#EXTINF:-1 tvg-id="68e9913c4a666b9054849832",Bonanza
+https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
+#EXTINF:-1 tvg-id="696997049889f8db34c936c2",Boruto: Naruto Next Generations
+https://jmp2.uk/plu-696997049889f8db34c936c2.m3u8
+#EXTINF:-1 tvg-id="9995108",Boston 25
+https://dbrb49pjoymg4.cloudfront.net/10001/9995108/hls/playlist.m3u8?ads.xumo_channelId=9995108&ads._fw_ifa_type=&ads._fw_did=e003a932-cdf8-4902-803c-e692d7c68d1a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CoxWFXT&ads.csid=xumo_web_CoxWFXT_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3447&ads.xumo_contentName=CoxWFXT&ads.xumo_providerId=3447&ads.xumo_providerName=CoxWFXT&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995108&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="83d43dc731781826c0e004c1fa879a5f",Braxton Family Values
+https://jmp2.uk/rok-83d43dc731781826c0e004c1fa879a5f.m3u8
+#EXTINF:-1 tvg-id="USBD17000040J",Bring It!
+https://jmp2.uk/stvp-USBD17000040J
+#EXTINF:-1 tvg-id="60f5d389985a0c0007357304",BritBox Mysteries
+https://jmp2.uk/plu-60f5d389985a0c0007357304.m3u8
+#EXTINF:-1 tvg-id="US410000230",BYUtv
+https://jmp2.uk/stvp-US410000230
+#EXTINF:-1 tvg-id="5cbb91d07dbd5b92ae3ef3e37be7f2ce",C4 en Alerta
+https://jmp2.uk/rok-5cbb91d07dbd5b92ae3ef3e37be7f2ce.m3u8
+#EXTINF:-1 tvg-id="b602b0edb0cd58a5a5be2b7554166c07",Camino al Cielo
+https://jmp2.uk/rok-b602b0edb0cd58a5a5be2b7554166c07.m3u8
+#EXTINF:-1 tvg-id="US2200005Y2",Canal ViX
+https://jmp2.uk/stvp-US2200005Y2
+#EXTINF:-1 tvg-id="e9d183acab06314b2bcddbb7ed391e70",Candyjar
+https://jmp2.uk/rok-e9d183acab06314b2bcddbb7ed391e70.m3u8
+#EXTINF:-1 tvg-id="65244c403fd33c0008ffff31",Car Chase
+https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
+#EXTINF:-1 tvg-id="c5c6a54fbd0328b108453e2537b7eee1",Caracol Mix
+https://jmp2.uk/rok-c5c6a54fbd0328b108453e2537b7eee1.m3u8
+#EXTINF:-1 tvg-id="60d393e5579a420007ee553c",Casos de la Dra. Polo
+https://jmp2.uk/plu-60d393e5579a420007ee553c.m3u8
+#EXTINF:-1 tvg-id="US700007CV",Caught on Tape
+https://jmp2.uk/stvp-US700007CV
+#EXTINF:-1 tvg-id="5eb1afb21486df0007abc57c",CBS News Bay Area
+https://jmp2.uk/plu-5eb1afb21486df0007abc57c.m3u8
+#EXTINF:-1 tvg-id="5eb1af2ad345340008fccd1e",CBS News Boston
+https://jmp2.uk/plu-5eb1af2ad345340008fccd1e.m3u8
+#EXTINF:-1 tvg-id="5eb1aeb2fd4b8a00076c2047",CBS News Chicago
+https://jmp2.uk/plu-5eb1aeb2fd4b8a00076c2047.m3u8
+#EXTINF:-1 tvg-id="5eb1b12146cba40007aa7e5d",CBS News Colorado
+https://jmp2.uk/plu-5eb1b12146cba40007aa7e5d.m3u8
+#EXTINF:-1 tvg-id="634f2610d5023700078f7dee",CBS News Detroit
+https://jmp2.uk/plu-634f2610d5023700078f7dee.m3u8
+#EXTINF:-1 tvg-id="5dc9b875e280c80009a8a44a",CBS News Los Angeles
+https://jmp2.uk/plu-5dc9b875e280c80009a8a44a.m3u8
+#EXTINF:-1 tvg-id="60fb299b79498900070b29e0",CBS News Miami
+https://jmp2.uk/plu-60fb299b79498900070b29e0.m3u8
+#EXTINF:-1 tvg-id="5eb1b0bf2240d8000732a09c",CBS News Minnesota
+https://jmp2.uk/plu-5eb1b0bf2240d8000732a09c.m3u8
+#EXTINF:-1 tvg-id="5dc9b8223687ff000936ed79",CBS News New York
+https://jmp2.uk/plu-5dc9b8223687ff000936ed79.m3u8
+#EXTINF:-1 tvg-id="5eb1b05ea168cc000767ba67",CBS News Philadelphia
+https://jmp2.uk/plu-5eb1b05ea168cc000767ba67.m3u8
+#EXTINF:-1 tvg-id="62cdcac1be7a970008781a64",CBS News Pittsburgh
+https://jmp2.uk/plu-62cdcac1be7a970008781a64.m3u8
+#EXTINF:-1 tvg-id="5eceb0d4065c240007688ec6",CBS News Texas
+https://jmp2.uk/plu-5eceb0d4065c240007688ec6.m3u8
+#EXTINF:-1 tvg-id="5e9f2c05172a0f0007db4786",CBS Sports HQ
+https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+#EXTINF:-1 tvg-id="6a722821ff94431f8bfbc260",Celia
+https://jmp2.uk/plu-6a722821ff94431f8bfbc260.m3u8
+#EXTINF:-1 tvg-id="307cbde3d30957828ff68b3b979d6958",Channel 3 Eyewitness News
+https://jmp2.uk/rok-307cbde3d30957828ff68b3b979d6958.m3u8
+#EXTINF:-1 tvg-id="99e44ea6699928b32c444dce774b9b32",Chaos on Cam by A&E
+https://jmp2.uk/rok-99e44ea6699928b32c444dce774b9b32.m3u8
+#EXTINF:-1 tvg-id="6a2b0d669465b98649cd0ba1",Charmed
+https://jmp2.uk/plu-6a2b0d669465b98649cd0ba1.m3u8
+#EXTINF:-1 tvg-id="6a28827ef4a627f3b07df1ea",Cheers
+https://jmp2.uk/plu-6a28827ef4a627f3b07df1ea.m3u8
+#EXTINF:-1 tvg-id="68bb16a500a2f063fdf89f8c",Chef vs Chef by Food Network
+https://jmp2.uk/plu-68bb16a500a2f063fdf89f8c.m3u8
+#EXTINF:-1 tvg-id="b238edf1869657abb47970bc9b7bfce1",CHGO Sports
+https://jmp2.uk/rok-b238edf1869657abb47970bc9b7bfce1.m3u8
+#EXTINF:-1 tvg-id="68bb16e7f89c82a68bcc4397",Chip & Jo: Feels Like Home by Magnolia Network
+https://jmp2.uk/plu-68bb16e7f89c82a68bcc4397.m3u8
+#EXTINF:-1 tvg-id="99991337",Christmastown
+https://live-content.xumo.com/260/content/XM0B5NT46CRUO7/22576876/master.m3u8
+#EXTINF:-1 tvg-id="42f8b22cbf239c576a05fe9a2f2a8233",Cindie TV
+https://jmp2.uk/rok-42f8b22cbf239c576a05fe9a2f2a8233.m3u8
+#EXTINF:-1 tvg-id="5d8d164d92e97a5e107638d2",Cine adrenalina
+https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
+#EXTINF:-1 tvg-id="5f5136317aedfb0007016f93",Cine Amor
+https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8
+#EXTINF:-1 tvg-id="60fb2f47c133270007327375",Cine aventura
+https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8
+#EXTINF:-1 tvg-id="5f513564e4622a0007c578c0",Cine comedia
+https://jmp2.uk/plu-5f513564e4622a0007c578c0.m3u8
+#EXTINF:-1 tvg-id="USBD2700005KL",Cine de Oro
+https://jmp2.uk/stvp-USBD2700005KL
+#EXTINF:-1 tvg-id="6334a4d7ae975100073994a2",Cine navideño
+https://jmp2.uk/plu-6334a4d7ae975100073994a2.m3u8
+#EXTINF:-1 tvg-id="5cf968040ab7d8f181e6a68b",Cine Premiere
+https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
+#EXTINF:-1 tvg-id="USBD2500022U5",Cine Retro
+https://jmp2.uk/stvp-USBD2500022U5
+#EXTINF:-1 tvg-id="5d8d180092e97a5e107638d3",Cine terror
+https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
+#EXTINF:-1 tvg-id="99951486",Classic Car Auctions by History
+https://dbrb49pjoymg4.cloudfront.net/10001/99951486/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951486&ads.xumo_streamId=99951486&ads.channelId=99951486&ads.channelName=AEClassicCarAuctions&ads.caid=AEClassicCarAuctions&ads.csid=xumo_web_AEClassicCarAuctions_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4326&ads.xumo_contentName=AEClassicCarAuctions&ads.xumo_providerId=4326&ads.xumo_providerName=AEClassicCarAuctions&ads.asnw=&ads.xumo_channelName=AEClassicCarAuctions&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=d8cb5385-e68c-4009-99c1-a4c4b6ee91a8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951248",Classic Doctor Who
+https://dbrb49pjoymg4.cloudfront.net/10001/99951248/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951248&ads.xumo_streamId=99951248&ads.channelId=99951248&ads.channelName=BBCClassicDoctorWho&ads.caid=BBCClassicDoctorWho&ads.csid=xumo_web_BBCClassicDoctorWho_ssai&ads.genre=Entertainment,Drama,GV,GD&ads._fw_content_genre=Entertainment,Drama,GV,GD&ads._fw_coppa=0&ads.xumo_contentId=3952&ads.xumo_contentName=BBCClassicDoctorWho&ads.xumo_providerId=3952&ads.xumo_providerName=BBCClassicDoctorWho&ads.asnw=&ads.xumo_channelName=BBCClassicDoctorWho&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=9a329ca6-3705-421b-b421-2b51ece8b8cf&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="61f33318210549000806a530",Classic Movie Westerns
+https://jmp2.uk/plu-61f33318210549000806a530.m3u8
+#EXTINF:-1 tvg-id="561c5b0dada51f8004c4d855",Classic Movies Channel
+https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
+#EXTINF:-1 tvg-id="5f15e32b297f96000768f928",Classic TV Comedy
+https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
+#EXTINF:-1 tvg-id="61325c4f982acd000723287e",Classic TV Crime Drama
+https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8
+#EXTINF:-1 tvg-id="5f15e3cccf49290007053c67",Classic TV Drama
+https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8
+#EXTINF:-1 tvg-id="61325d18f5166c00081b84e0",Classic TV: Families
+https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
+#EXTINF:-1 tvg-id="d0d9af56b7735c318b66afe21089d028",Cleveland 19 News Plus
+https://jmp2.uk/rok-d0d9af56b7735c318b66afe21089d028.m3u8
+#EXTINF:-1 tvg-id="5f68f53eb1e5800007390bf8",CMT Equal Play
+https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8
+#EXTINF:-1 tvg-id="USBC390002256",Cold Case Files
+https://jmp2.uk/stvp-USBC390002256
+#EXTINF:-1 tvg-id="5c37d6712de254456f7ec340",Cold Case Files by A&E
+https://jmp2.uk/plu-5c37d6712de254456f7ec340.m3u8
+#EXTINF:-1 tvg-id="99991379",Combat War Channel
+https://live-content.xumo.com/1080/content/XM0G34IZK0V79R/28604333/master.m3u8
+#EXTINF:-1 tvg-id="5ca671f215a62078d2ec0abf",Comedy Central Pluto TV
+https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
+#EXTINF:-1 tvg-id="USBD2700004ME",Como Dice el Dicho
+https://jmp2.uk/stvp-USBD2700004ME
+#EXTINF:-1 tvg-id="USBC10000129R",Complex TV
+https://jmp2.uk/stvp-USBC10000129R
+#EXTINF:-1 tvg-id="634ee8f95aa9870007248333",Confess by Nosey
+https://jmp2.uk/plu-634ee8f95aa9870007248333.m3u8
+#EXTINF:-1 tvg-id="673249433a61d400087a51ed",Construcciones Asombrosas
+https://jmp2.uk/plu-673249433a61d400087a51ed.m3u8
+#EXTINF:-1 tvg-id="99951323",Cook's Country
+https://d1s6rvbgqjbf6a.cloudfront.net/10011/99951323/hls/playlist.m3u8?ads.xumo_channelId=99951323&ads._fw_ifa_type=&ads._fw_did=e05b8132-fde6-48d8-9827-fc58d35180b3&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=AmericasTestKitchenCooksCountry&ads.csid=xumo_web_AmericasTestKitchenCooksCountry_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=4067&ads.xumo_contentName=AmericasTestKitchenCooksCountry&ads.xumo_providerId=4067&ads.xumo_providerName=AmericasTestKitchenCooksCountry&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99951323&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="99951345",Cosmic Frontiers
+https://dbrb49pjoymg4.cloudfront.net/10001/99951345/hls/8-9-4433.m3u8?includeAssetTags=true&ads.xumo_channelId=99951345&ads.xumo_streamId=99951345&ads.channelId=99951345&ads.channelName=AlliantContentSpaceScienceNow&ads.caid=AlliantContentSpaceScienceNow&ads.csid=xumo_web_AlliantContentSpaceScienceNow_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4092&ads.xumo_contentName=AlliantContentSpaceScienceNow&ads.xumo_providerId=4092&ads.xumo_providerName=AlliantContentSpaceScienceNow&ads.asnw=&ads.xumo_channelName=AlliantContentSpaceScienceNow&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=82c0206a-792a-4b95-b5ec-7c2c03ac6367&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951557",Cowboy+ Sports
+https://dbrb49pjoymg4.cloudfront.net/10001/99951557/hls/playlist.m3u8?ads.xumo_channelId=99951557&ads.xumo_streamId=99951557&ads.channelId=99951557&ads.channelName=TetonRidgeCowboyChannel_us&ads.xumo_channelName=TetonRidgeCowboyChannel&ads.caid=TetonRidgeCowboyChannel&ads.csid=xumo_web_TetonRidgeCowboyChannel_ssai&ads.genre=Sport,Documentary,Reality-TV,SE,SD,GD,IAB17,IAB9&ads._fw_content_genre=Sport,Documentary,Reality-TV,SE,SD,GD,IAB17,IAB9&ads._fw_coppa=0&ads.xumo_contentId=4453&ads.xumo_contentName=TetonRidgeCowboyChannel&ads.xumo_providerId=4453&ads.xumo_providerName=TetonRidgeCowboyChannel&ads._fw_ifa_type=&ads._fw_did=77d535d8-5d39-4316-9262-73c777facd8f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
+#EXTINF:-1 tvg-id="5bf48085851dd5632e2f7b4d",Crackling Fireplace
+https://jmp2.uk/plu-5bf48085851dd5632e2f7b4d.m3u8
+#EXTINF:-1 tvg-id="99951437",Creator TV
+https://dbrb49pjoymg4.cloudfront.net/10001/99951437/hls/8-9-8117.m3u8?includeAssetTags=true&ads.xumo_channelId=99951437&ads.xumo_streamId=99951437&ads.channelId=99951437&ads.channelName=SabioCreatorTV&ads.caid=SabioCreatorTV&ads.csid=xumo_web_SabioCreatorTV_ssai&ads.genre=Comedy,Entertainment,GV&ads._fw_content_genre=Comedy,Entertainment,GV&ads._fw_coppa=0&ads.xumo_contentId=4239&ads.xumo_contentName=SabioCreatorTV&ads.xumo_providerId=4239&ads.xumo_providerName=SabioCreatorTV&ads.asnw=&ads.xumo_channelName=SabioCreatorTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=2a95d7c0-7b6d-4dd7-8cea-6df48793c239&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="USAK3508703A",Crime 24/7
+https://jmp2.uk/stvp-USAK3508703A
+#EXTINF:-1 tvg-id="6ad79f775db95e3dac2ae44c",Crime Scenes
+https://jmp2.uk/plu-6ad79f775db95e3dac2ae44c.m3u8
+#EXTINF:-1 tvg-id="6732499ce40c4a0008bb9894",Crimen
+https://jmp2.uk/plu-6732499ce40c4a0008bb9894.m3u8
+#EXTINF:-1 tvg-id="USBB5200022PY",Crimes Cults Killers
+https://jmp2.uk/stvp-USBB5200022PY
+#EXTINF:-1 tvg-id="65653817c917a5000844bc30",Criminal Minds
+https://jmp2.uk/plu-65653817c917a5000844bc30.m3u8
+#EXTINF:-1 tvg-id="5e94cd036cc69d0007e8a1ba",Crímenes imperfectos
+https://jmp2.uk/plu-5e94cd036cc69d0007e8a1ba.m3u8
+#EXTINF:-1 tvg-id="c7fa77b283b35873aa6f08cf73d75b5f",Crímenes verdaderos
+https://jmp2.uk/rok-c7fa77b283b35873aa6f08cf73d75b5f.m3u8
+#EXTINF:-1 tvg-id="5efbd29e4aa26700076c0d06",CSI
+https://jmp2.uk/plu-5efbd29e4aa26700076c0d06.m3u8
+#EXTINF:-1 tvg-id="62f54c11b3af68000702c304",CSI: Miami
+https://jmp2.uk/plu-62f54c11b3af68000702c304.m3u8
+#EXTINF:-1 tvg-id="62f54c6439183b000769fb8f",CSI: NY
+https://jmp2.uk/plu-62f54c6439183b000769fb8f.m3u8
+#EXTINF:-1 tvg-id="a61227fe8ede21ffc0e223763ccbe42f",Cuando Los Angeles Caen
+https://jmp2.uk/rok-a61227fe8ede21ffc0e223763ccbe42f.m3u8
+#EXTINF:-1 tvg-id="US2200001IY",Curiosity Animales
+https://jmp2.uk/stvp-US2200001IY
+#EXTINF:-1 tvg-id="US22000020U",Curiosity Explora
+https://jmp2.uk/stvp-US22000020U
+#EXTINF:-1 tvg-id="US2200003ZN",Curiosity Motores
+https://jmp2.uk/stvp-US2200003ZN
+#EXTINF:-1 tvg-id="6a30478d0be0264f4a4e227c",CW Presents WWE NXT
+https://jmp2.uk/plu-6a30478d0be0264f4a4e227c.m3u8
+#EXTINF:-1 tvg-id="USBA300004TE",Dallas Cowboys Cheer
+https://jmp2.uk/stvp-USBA300004TE
+#EXTINF:-1 tvg-id="99951488",Dance Moms by Lifetime
+https://dbrb49pjoymg4.cloudfront.net/10001/99951488/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951488&ads.xumo_streamId=99951488&ads.channelId=99951488&ads.channelName=AEDanceMoms&ads.caid=AEDanceMoms&ads.csid=xumo_web_AEDanceMoms_ssai&ads.genre=Reality&ads._fw_content_genre=Reality&ads._fw_coppa=0&ads.xumo_contentId=4328&ads.xumo_contentName=AEDanceMoms&ads.xumo_providerId=4328&ads.xumo_providerName=AEDanceMoms&ads.asnw=&ads.xumo_channelName=AEDanceMoms&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=ba708419-e214-4662-b6ad-4a74c4d0e182&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="651f239d9c7aeb0008286823",Dating Disasters
+https://jmp2.uk/plu-651f239d9c7aeb0008286823.m3u8
+#EXTINF:-1 tvg-id="99951592",DaystarTV
+https://dbrb49pjoymg4.cloudfront.net/10001/99951592/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951592&ads.xumo_streamId=99951592&ads.channelId=99951592&ads.channelName=WordofGodFellowshipDaystarTV&ads.caid=WordofGodFellowshipDaystarTV&ads.csid=xumo_web_WordofGodFellowshipDaystarTV_ssai&ads.genre=Religion,Religious,Faith,Spirituality,D&ads._fw_content_genre=Religion,Religious,Faith,Spirituality,D&ads._fw_coppa=0&ads.xumo_contentId=4533&ads.xumo_contentName=WordofGodFellowshipDaystarTV&ads.xumo_providerId=4533&ads.xumo_providerName=WordofGodFellowshipDaystarTV&ads.asnw=&ads.xumo_channelName=WordofGodFellowshipDaystarTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=c7bba92f-a5b5-4368-a457-3a9731cc2eaf&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="649b6898f2ec0000081a9460",DAZN Ringside
+https://jmp2.uk/plu-649b6898f2ec0000081a9460.m3u8
+#EXTINF:-1 tvg-id="5d40855b3fb0855028c99b6f",DCC: Making the Team
+https://jmp2.uk/plu-5d40855b3fb0855028c99b6f.m3u8
+#EXTINF:-1 tvg-id="99951553",Deal Zone by History
+https://dbrb49pjoymg4.cloudfront.net/10001/99951553/hls/playlist.m3u8?ads.xumo_channelId=99951553&ads.xumo_streamId=99951553&ads.channelId=99951553&ads.channelName=AEDealZone_us&ads.xumo_channelName=AEDealZone&ads.caid=AEDealZone&ads.csid=xumo_web_AEDealZone_ssai&ads.genre=Reality-TV,IAB-1&ads._fw_content_genre=Reality-TV,IAB-1&ads._fw_coppa=0&ads.xumo_contentId=4396&ads.xumo_contentName=AEDealZone&ads.xumo_providerId=4396&ads.xumo_providerName=AEDealZone&ads._fw_ifa_type=&ads._fw_did=ff35f120-d18e-47a5-bed5-231e6b8dc50c&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
+#EXTINF:-1 tvg-id="5c6eeb85c05dfc257e5a50c4",Degrassi
+https://jmp2.uk/plu-5c6eeb85c05dfc257e5a50c4.m3u8
+#EXTINF:-1 tvg-id="68bb16ba3efb41cd971f3ce6",Delicious Eats by Food Network
+https://jmp2.uk/plu-68bb16ba3efb41cd971f3ce6.m3u8
+#EXTINF:-1 tvg-id="99991381",Demand Africa
+https://dbrb49pjoymg4.cloudfront.net/10001/99991381/hls/477.m3u8?ads.xumo_channelId=99991381&ads._fw_ifa_type=&ads._fw_did=6daa88eb-db32-452b-bd7f-8136e2be9376&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=TheAfricaChannelDemandAfrica&ads.csid=xumo_web_TheAfricaChannelDemandAfrica_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_rating=&ads.xumo_contentId=1827&ads.xumo_contentName=TheAfricaChannelDemandAfrica&ads.xumo_providerId=1827&ads.xumo_providerName=TheAfricaChannelDemandAfrica&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991381&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="b3c06fdf730b2bc048507d096111d6c5",DEPORTES ESTRELLATV
+https://jmp2.uk/rok-b3c06fdf730b2bc048507d096111d6c5.m3u8
+#EXTINF:-1 tvg-id="6a2b0eab9465b98649cd0d2f",Diagnosis Murder
+https://jmp2.uk/plu-6a2b0eab9465b98649cd0d2f.m3u8
+#EXTINF:-1 tvg-id="673bf05ddaad7f0008ac7a5c",Dinos 24/7
+https://jmp2.uk/plu-673bf05ddaad7f0008ac7a5c.m3u8
+#EXTINF:-1 tvg-id="664fd48894d5580008e45e7c",Dog Whisperer with Cesar Millan
+https://jmp2.uk/plu-664fd48894d5580008e45e7c.m3u8
+#EXTINF:-1 tvg-id="6a70da97a4bf6cded4fdaf53",Dora TV
+https://jmp2.uk/plu-6a70da97a4bf6cded4fdaf53.m3u8
+#EXTINF:-1 tvg-id="99951370",Dr. Phil
+https://dbrb49pjoymg4.cloudfront.net/10001/99951370/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951370&ads.xumo_streamId=99951370&ads.channelId=99951370&ads.channelName=McGrawMediaIncDrPhil&ads.caid=McGrawMediaIncDrPhil&ads.csid=xumo_web_McGrawMediaIncDrPhil_ssai&ads.genre=Drama,Entertainment,DD,GD,GV&ads._fw_content_genre=Drama,Entertainment,DD,GD,GV&ads._fw_coppa=0&ads.xumo_contentId=4143&ads.xumo_contentName=McGrawMediaIncDrPhil&ads.xumo_providerId=4143&ads.xumo_providerName=McGrawMediaIncDrPhil&ads.asnw=&ads.xumo_channelName=McGrawMediaIncDrPhil&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=e213bd86-161c-4e26-a3a2-0e9e1ff05efe&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="US3900006GL",Dr. Phil Envoy
+https://jmp2.uk/stvp-US3900006GL
+#EXTINF:-1 tvg-id="6a2b0f2509705ebdf781231d",Dr. Quinn Medicine Woman
+https://jmp2.uk/plu-6a2b0f2509705ebdf781231d.m3u8
+#EXTINF:-1 tvg-id="5976983fa00953dab911a0ebea932943",DraftKings
+https://jmp2.uk/rok-5976983fa00953dab911a0ebea932943.m3u8
+#EXTINF:-1 tvg-id="USAJ3000002OC",Dramon
+https://jmp2.uk/stvp-USAJ3000002OC
+#EXTINF:-1 tvg-id="1d217afd4368f6d221c9b4190be34382",Dreamfair
+https://jmp2.uk/rok-1d217afd4368f6d221c9b4190be34382.m3u8
+#EXTINF:-1 tvg-id="99951585",Driftwood
+https://live-content.xumo.com/4519/content/XM0EUSL6YVX042/29428139/master.m3u8
+#EXTINF:-1 tvg-id="64d1606b4c5ed80008e3b8b9",Dynasty
+https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8
+#EXTINF:-1 tvg-id="99951378",EarthXtra
+https://dbrb49pjoymg4.cloudfront.net/10001/99951378/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951378&ads.xumo_streamId=99951378&ads.channelId=99951378&ads.channelName=EarthXMediaEarthXtra&ads.caid=EarthXMediaEarthXtra&ads.csid=xumo_web_EarthXMediaEarthXtra_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4175&ads.xumo_contentName=EarthXMediaEarthXtra&ads.xumo_providerId=4175&ads.xumo_providerName=EarthXMediaEarthXtra&ads.asnw=&ads.xumo_channelName=EarthXMediaEarthXtra&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=c9569df1-f58c-45cb-a479-1a0c218e527f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="d0c6ac240cb8529992ee3340e5b7f102",Ebony
+https://jmp2.uk/rok-d0c6ac240cb8529992ee3340e5b7f102.m3u8
+#EXTINF:-1 tvg-id="6a7228e19307bc770a5b440c",El Capo
+https://jmp2.uk/plu-6a7228e19307bc770a5b440c.m3u8
+#EXTINF:-1 tvg-id="66fedd65d7de140008dccd66",El Reino Infantil
+https://jmp2.uk/plu-66fedd65d7de140008dccd66.m3u8
+#EXTINF:-1 tvg-id="770c7e1794505869b1ce94c84905ecea",EMOCIÓN ATRES TV
+https://jmp2.uk/rok-770c7e1794505869b1ce94c84905ecea.m3u8
+#EXTINF:-1 tvg-id="USAJ3504719A",Escape Perfecto
+https://jmp2.uk/stvp-USAJ3504719A
+#EXTINF:-1 tvg-id="USBC24000145I",Estrella Games
+https://jmp2.uk/stvp-USBC24000145I
+#EXTINF:-1 tvg-id="60492e6d7f3f560007ab0f62",Estrella News
+https://jmp2.uk/plu-60492e6d7f3f560007ab0f62.m3u8
+#EXTINF:-1 tvg-id="USBA300040WR",Estrella TV
+https://jmp2.uk/stvp-USBA300040WR
+#EXTINF:-1 tvg-id="5cf0622da00ca1e2f6fac712",EstrellaTV
+https://jmp2.uk/plu-5cf0622da00ca1e2f6fac712.m3u8
+#EXTINF:-1 tvg-id="5dc0c78281eddb0009a02d5e",ET
+https://jmp2.uk/plu-5dc0c78281eddb0009a02d5e.m3u8
+#EXTINF:-1 tvg-id="dafd06b712a35fbe9935d4c04c2e8b53",Euronews World
+https://jmp2.uk/rok-dafd06b712a35fbe9935d4c04c2e8b53.m3u8
+#EXTINF:-1 tvg-id="6ad7a07e13fe741bc260bfe0",Extreme Expeditions
+https://jmp2.uk/plu-6ad7a07e13fe741bc260bfe0.m3u8
+#EXTINF:-1 tvg-id="99951189",FAITHOPE
+https://live-content.xumo.com/3812/content/XM07D01PKE23W1/27217724/master.m3u8
+#EXTINF:-1 tvg-id="99951146",Family Affair Channel
+https://live-content.xumo.com/3769/content/XM01EMMRWKN6JE/24100491/master.m3u8
+#EXTINF:-1 tvg-id="643f03b9d8436e0008edf021",Family Feud Classic
+https://jmp2.uk/plu-643f03b9d8436e0008edf021.m3u8
+#EXTINF:-1 tvg-id="5f77939a630f530007dde654",Family Ties
+https://jmp2.uk/plu-5f77939a630f530007dde654.m3u8
+#EXTINF:-1 tvg-id="65775af3b3801200084a3aa4",Feel Good Drama
+https://jmp2.uk/plu-65775af3b3801200084a3aa4.m3u8
+#EXTINF:-1 tvg-id="614501c653ceee000772b0ca",Festive Fireplace
+https://jmp2.uk/plu-614501c653ceee000772b0ca.m3u8
+#EXTINF:-1 tvg-id="e63d49e8acd7557596d091b3fa262999",FGTeeV
+https://jmp2.uk/rok-e63d49e8acd7557596d091b3fa262999.m3u8
+#EXTINF:-1 tvg-id="USBD1200020Y4",Field & Stream
+https://jmp2.uk/stvp-USBD1200020Y4
+#EXTINF:-1 tvg-id="1e2a4ec82eb65f729ad7484337c0bcd4",FILMEX
+https://jmp2.uk/rok-1e2a4ec82eb65f729ad7484337c0bcd4.m3u8
+#EXTINF:-1 tvg-id="50cd4d6c632d5172834eb5b77fa395c6",FILMEX Clásico
+https://jmp2.uk/rok-50cd4d6c632d5172834eb5b77fa395c6.m3u8
+#EXTINF:-1 tvg-id="US3500004M7",FilmRise Anime
+https://jmp2.uk/stvp-US3500004M7
+#EXTINF:-1 tvg-id="067e6b6fa36352ad8984a8d97c9a39d4",FilmRise Creators
+https://jmp2.uk/rok-067e6b6fa36352ad8984a8d97c9a39d4.m3u8
+#EXTINF:-1 tvg-id="4010582bb66b58a69151a4f552de0823",FilmRise Series gratis
+https://jmp2.uk/rok-4010582bb66b58a69151a4f552de0823.m3u8
+#EXTINF:-1 tvg-id="e8f8972f377a598590592ecd079e7cc4",First Alert 4 St. Louis
+https://jmp2.uk/rok-e8f8972f377a598590592ecd079e7cc4.m3u8
+#EXTINF:-1 tvg-id="58e55b14ad8e9c364d55f717",Flicks of Fury
+https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
+#EXTINF:-1 tvg-id="58e6bfd1c4819af32ead547dbc82e1f8",FloRacing 24/7
+https://jmp2.uk/rok-58e6bfd1c4819af32ead547dbc82e1f8.m3u8
+#EXTINF:-1 tvg-id="6a9741eb6d62a56d3b0df487",FLS: Free Live Sports
+https://jmp2.uk/plu-6a9741eb6d62a56d3b0df487.m3u8
+#EXTINF:-1 tvg-id="5f6683cf9d615b5cb8b8545307bb86fb",Fluffy TV
+https://jmp2.uk/rok-5f6683cf9d615b5cb8b8545307bb86fb.m3u8
+#EXTINF:-1 tvg-id="USBD2700014QW",Forged In Fire
+https://jmp2.uk/stvp-USBD2700014QW
+#EXTINF:-1 tvg-id="99951426",FOX LOCAL Atlanta
+https://dbrb49pjoymg4.cloudfront.net/10001/99951426/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951426&ads.xumo_streamId=99951426&ads.channelId=99951426&ads.channelName=FoxAtlanta&ads.caid=FoxAtlanta&ads.csid=xumo_web_FoxAtlanta_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4161&ads.xumo_contentName=FoxAtlanta&ads.xumo_providerId=4161&ads.xumo_providerName=FoxAtlanta&ads.asnw=&ads.xumo_channelName=FoxAtlanta&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=3ae60166-0518-49c3-a21f-4a848d84de5e&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951430",FOX LOCAL Austin
+https://dbrb49pjoymg4.cloudfront.net/10001/99951430/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951430&ads.xumo_streamId=99951430&ads.channelId=99951430&ads.channelName=FoxAustin&ads.caid=FoxAustin&ads.csid=xumo_web_FoxAustin_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4165&ads.xumo_contentName=FoxAustin&ads.xumo_providerId=4165&ads.xumo_providerName=FoxAustin&ads.asnw=&ads.xumo_channelName=FoxAustin&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=4f252549-3f1b-4891-a229-59262422bf2a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951415",FOX LOCAL Chicago
+https://dbrb49pjoymg4.cloudfront.net/10001/99951415/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951415&ads.xumo_streamId=99951415&ads.channelId=99951415&ads.channelName=FoxChicago&ads.caid=FoxChicago&ads.csid=xumo_web_FoxChicago_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4149&ads.xumo_contentName=FoxChicago&ads.xumo_providerId=4149&ads.xumo_providerName=FoxChicago&ads.asnw=&ads.xumo_channelName=FoxChicago&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=7221ca67-46c0-4073-bb04-a35c8894a8da&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951418",FOX LOCAL Dallas-Fort Worth
+https://dbrb49pjoymg4.cloudfront.net/10001/99951418/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951418&ads.xumo_streamId=99951418&ads.channelId=99951418&ads.channelName=FoxDallasFortWorth&ads.caid=FoxDallasFortWorth&ads.csid=xumo_web_FoxDallasFortWorth_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4152&ads.xumo_contentName=FoxDallasFortWorth&ads.xumo_providerId=4152&ads.xumo_providerName=FoxDallasFortWorth&ads.asnw=&ads.xumo_channelName=FoxDallasFortWorth&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=9c388de6-8704-40f8-a3ca-903c9d0a7bc8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951421",FOX LOCAL Detroit
+https://dbrb49pjoymg4.cloudfront.net/10001/99951421/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951421&ads.xumo_streamId=99951421&ads.channelId=99951421&ads.channelName=FoxDetroit&ads.caid=FoxDetroit&ads.csid=xumo_web_FoxDetroit_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4156&ads.xumo_contentName=FoxDetroit&ads.xumo_providerId=4156&ads.xumo_providerName=FoxDetroit&ads.asnw=&ads.xumo_channelName=FoxDetroit&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=94835d58-2f79-4a16-9014-bbc6db9fe23c&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951423",FOX LOCAL Houston
+https://dbrb49pjoymg4.cloudfront.net/10001/99951423/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951423&ads.xumo_streamId=99951423&ads.channelId=99951423&ads.channelName=FoxHouston&ads.caid=FoxHouston&ads.csid=xumo_web_FoxHouston_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4158&ads.xumo_contentName=FoxHouston&ads.xumo_providerId=4158&ads.xumo_providerName=FoxHouston&ads.asnw=&ads.xumo_channelName=FoxHouston&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=a19060f7-8eb7-4b25-8f6f-65be951a53ca&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="667f2c7b22acab0008b7072b",FOX LOCAL Los Angeles
+https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8
+#EXTINF:-1 tvg-id="99951429",FOX LOCAL Milwaukee
+https://dbrb49pjoymg4.cloudfront.net/10001/99951429/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951429&ads.xumo_streamId=99951429&ads.channelId=99951429&ads.channelName=FoxMilwaukee&ads.caid=FoxMilwaukee&ads.csid=xumo_web_FoxMilwaukee_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4164&ads.xumo_contentName=FoxMilwaukee&ads.xumo_providerId=4164&ads.xumo_providerName=FoxMilwaukee&ads.asnw=&ads.xumo_channelName=FoxMilwaukee&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=7a692355-dc26-4f1f-bbf3-e3ab161078c8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951431",FOX LOCAL Minnesota
+https://dbrb49pjoymg4.cloudfront.net/10001/99951431/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951431&ads.xumo_streamId=99951431&ads.channelId=99951431&ads.channelName=FoxMinneapolis&ads.caid=FoxMinneapolis&ads.csid=xumo_web_FoxMinneapolis_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4166&ads.xumo_contentName=FoxMinneapolis&ads.xumo_providerId=4166&ads.xumo_providerName=FoxMinneapolis&ads.asnw=&ads.xumo_channelName=FoxMinneapolis&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=b692ee5a-d381-4e1b-8bb2-919edff55814&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951427",FOX LOCAL New York
+https://dbrb49pjoymg4.cloudfront.net/10001/99951427/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951427&ads.xumo_streamId=99951427&ads.channelId=99951427&ads.channelName=FoxNewYork&ads.caid=FoxNewYork&ads.csid=xumo_web_FoxNewYork_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4162&ads.xumo_contentName=FoxNewYork&ads.xumo_providerId=4162&ads.xumo_providerName=FoxNewYork&ads.asnw=&ads.xumo_channelName=FoxNewYork&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=bbc1b638-141c-4a00-be1b-f02c625fc603&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951425",FOX LOCAL Orlando
+https://dbrb49pjoymg4.cloudfront.net/10001/99951425/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951425&ads.xumo_streamId=99951425&ads.channelId=99951425&ads.channelName=FoxOrlando&ads.caid=FoxOrlando&ads.csid=xumo_web_FoxOrlando_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4160&ads.xumo_contentName=FoxOrlando&ads.xumo_providerId=4160&ads.xumo_providerName=FoxOrlando&ads.asnw=&ads.xumo_channelName=FoxOrlando&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5e19e127-0f25-4533-a164-1a8b48e77bcd&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951424",FOX LOCAL Philadelphia
+https://dbrb49pjoymg4.cloudfront.net/10001/99951424/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951424&ads.xumo_streamId=99951424&ads.channelId=99951424&ads.channelName=FoxPhiladelphia&ads.caid=FoxPhiladelphia&ads.csid=xumo_web_FoxPhiladelphia_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4159&ads.xumo_contentName=FoxPhiladelphia&ads.xumo_providerId=4159&ads.xumo_providerName=FoxPhiladelphia&ads.asnw=&ads.xumo_channelName=FoxPhiladelphia&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=f48092ad-00bd-4d97-8fa9-d6c110374627&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951419",FOX LOCAL Phoenix
+https://dbrb49pjoymg4.cloudfront.net/10001/99951419/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951419&ads.xumo_streamId=99951419&ads.channelId=99951419&ads.channelName=FoxPhoenix&ads.caid=FoxPhoenix&ads.csid=xumo_web_FoxPhoenix_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4154&ads.xumo_contentName=FoxPhoenix&ads.xumo_providerId=4154&ads.xumo_providerName=FoxPhoenix&ads.asnw=&ads.xumo_channelName=FoxPhoenix&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=c77afff8-ea63-4429-8272-c10dac915b33&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951422",FOX LOCAL San Francisco
+https://dbrb49pjoymg4.cloudfront.net/10001/99951422/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951422&ads.xumo_streamId=99951422&ads.channelId=99951422&ads.channelName=FoxSanFrancisco&ads.caid=FoxSanFrancisco&ads.csid=xumo_web_FoxSanFrancisco_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4157&ads.xumo_contentName=FoxSanFrancisco&ads.xumo_providerId=4157&ads.xumo_providerName=FoxSanFrancisco&ads.asnw=&ads.xumo_channelName=FoxSanFrancisco&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=d8f1863c-5ed6-4dc0-bc1b-b162bb234b80&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951417",FOX LOCAL Seattle
+https://dbrb49pjoymg4.cloudfront.net/10001/99951417/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951417&ads.xumo_streamId=99951417&ads.channelId=99951417&ads.channelName=FoxSeattle&ads.caid=FoxSeattle&ads.csid=xumo_web_FoxSeattle_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4151&ads.xumo_contentName=FoxSeattle&ads.xumo_providerId=4151&ads.xumo_providerName=FoxSeattle&ads.asnw=&ads.xumo_channelName=FoxSeattle&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=6e09bd14-acf5-4955-bcc0-743dd4fd39ab&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951416",FOX LOCAL Tampa Bay
+https://dbrb49pjoymg4.cloudfront.net/10001/99951416/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951416&ads.xumo_streamId=99951416&ads.channelId=99951416&ads.channelName=FoxTampaBay&ads.caid=FoxTampaBay&ads.csid=xumo_web_FoxTampaBay_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4150&ads.xumo_contentName=FoxTampaBay&ads.xumo_providerId=4150&ads.xumo_providerName=FoxTampaBay&ads.asnw=&ads.xumo_channelName=FoxTampaBay&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=df24bb09-8ec0-4b41-b345-811c0555238b&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951428",FOX LOCAL Washington DC
+https://dbrb49pjoymg4.cloudfront.net/10001/99951428/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951428&ads.xumo_streamId=99951428&ads.channelId=99951428&ads.channelName=FoxWashingtonDC&ads.caid=FoxWashingtonDC&ads.csid=xumo_web_FoxWashingtonDC_ssai&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4163&ads.xumo_contentName=FoxWashingtonDC&ads.xumo_providerId=4163&ads.xumo_providerName=FoxWashingtonDC&ads.asnw=&ads.xumo_channelName=FoxWashingtonDC&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=b70540e5-5080-49cf-8c5a-352e1f506215&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="5a74b8e1e22a61737979c6bf",FOX Sports
+https://jmp2.uk/plu-5a74b8e1e22a61737979c6bf.m3u8
+#EXTINF:-1 tvg-id="66ba495ffe11e5000881f049",Frasier
+https://jmp2.uk/plu-66ba495ffe11e5000881f049.m3u8
+#EXTINF:-1 tvg-id="9fc6583c28985e15b3f05b46f5d77957",FreeTV Acción
+https://jmp2.uk/rok-9fc6583c28985e15b3f05b46f5d77957.m3u8
+#EXTINF:-1 tvg-id="9b3f0b588b03c9126a053d3eebfc58db",FreeTV Asia
+https://jmp2.uk/rok-9b3f0b588b03c9126a053d3eebfc58db.m3u8
+#EXTINF:-1 tvg-id="USAJ1700009QJ",FreeTV Estelar
+https://jmp2.uk/stvp-USAJ1700009QJ
+#EXTINF:-1 tvg-id="842a871b7e9a7817c72209b689e43254",FreeTV Hits
+https://jmp2.uk/rok-842a871b7e9a7817c72209b689e43254.m3u8
+#EXTINF:-1 tvg-id="59d2dbddc997559bb7b689a7c887cba4",FreeTV Sureño
+https://jmp2.uk/rok-59d2dbddc997559bb7b689a7c887cba4.m3u8
+#EXTINF:-1 tvg-id="624f67e783acee9909159694148f04bc",FreeTV Terror
+https://jmp2.uk/rok-624f67e783acee9909159694148f04bc.m3u8
+#EXTINF:-1 tvg-id="10b859e5e8a1e710680c11dfdfb85c11",FUEL TV
+https://jmp2.uk/rok-10b859e5e8a1e710680c11dfdfb85c11.m3u8
+#EXTINF:-1 tvg-id="580e87ff497c73ba2f321dd3",Funny AF
+https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8
+#EXTINF:-1 tvg-id="99951524",GaitherTV FAST
+https://live-content.xumo.com/4397/content/XM0DF1RMYQVBGV/28786659/master.m3u8
+#EXTINF:-1 tvg-id="USBD2700002DU",Galanes
+https://jmp2.uk/stvp-USBD2700002DU
+#EXTINF:-1 tvg-id="99951212",Garden with Monty Don
+https://dbrb49pjoymg4.cloudfront.net/10001/99951212/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951212&ads.xumo_streamId=99951212&ads.channelId=99951212&ads.channelName=All3MediaGardeningMontyDon&ads.caid=All3MediaGardeningMontyDon&ads.csid=xumo_web_All3MediaGardeningMontyDon_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=3875&ads.xumo_contentName=All3MediaGardeningMontyDon&ads.xumo_providerId=3875&ads.xumo_providerName=All3MediaGardeningMontyDon&ads.asnw=&ads.xumo_channelName=All3MediaGardeningMontyDon&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=2c185df2-4472-4050-aa9f-a839545a636a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="c389cec44375fbb8881a2657daedf637",Garfield
+https://jmp2.uk/rok-c389cec44375fbb8881a2657daedf637.m3u8
+#EXTINF:-1 tvg-id="60faf9ddfcc1f200070a5932",Garfield and Friends
+https://jmp2.uk/plu-60faf9ddfcc1f200070a5932.m3u8
+#EXTINF:-1 tvg-id="US4200004KK",Ghost Stories
+https://jmp2.uk/stvp-US4200004KK
+#EXTINF:-1 tvg-id="6a2b0e66c2b638404f0a4ffb",Ghost Whisperer
+https://jmp2.uk/plu-6a2b0e66c2b638404f0a4ffb.m3u8
+#EXTINF:-1 tvg-id="6a5ff6d9c868f8fd984e005c",Ghosts
+https://jmp2.uk/plu-6a5ff6d9c868f8fd984e005c.m3u8
+#EXTINF:-1 tvg-id="99951391",Ghosts Are Real
+https://dbrb49pjoymg4.cloudfront.net/10001/99951391/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951391&ads.xumo_streamId=99951391&ads.channelId=99951391&ads.channelName=WBDGhostsAreReal&ads.caid=WBDGhostsAreReal&ads.csid=xumo_web_WBDGhostsAreReal_ssai&ads.genre=Entertainment,Drama,GV,GD&ads._fw_content_genre=Entertainment,Drama,GV,GD&ads._fw_coppa=0&ads.xumo_contentId=4199&ads.xumo_contentName=WBDGhostsAreReal&ads.xumo_providerId=4199&ads.xumo_providerName=WBDGhostsAreReal&ads.asnw=&ads.xumo_channelName=WBDGhostsAreReal&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=bf966bca-3a2b-4123-9223-b6f20abefbf0&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="667f3852efa2a10008e1e514",Go Go Gadget!
+https://jmp2.uk/plu-667f3852efa2a10008e1e514.m3u8
+#EXTINF:-1 tvg-id="63a0e33a45264d000850ed7e",Golazo Network
+https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
+#EXTINF:-1 tvg-id="99951493",GoldenTV
+https://dbrb49pjoymg4.cloudfront.net/10001/99951493/hls/GOLDENTV_SCTE.m3u8?includeAssetTags=true&ads.xumo_channelId=99951493&ads.xumo_streamId=99951493&ads.channelId=99951493&ads.channelName=TripleBGoldenTV&ads.caid=TripleBGoldenTV&ads.csid=xumo_web_TripleBGoldenTV_ssai&ads.genre=ArtsEntertainment,Television,Multicultural&ads._fw_content_genre=ArtsEntertainment,Television,Multicultural&ads._fw_coppa=0&ads.xumo_contentId=4338&ads.xumo_contentName=TripleBGoldenTV&ads.xumo_providerId=4338&ads.xumo_providerName=TripleBGoldenTV&ads.asnw=&ads.xumo_channelName=TripleBGoldenTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=be63293a-163e-408b-a70f-dae22cdc1d4f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="5b4e99f4423e067bd6df6903",Gordon Ramsay's Hell's Kitchen
+https://jmp2.uk/plu-5b4e99f4423e067bd6df6903.m3u8
+#EXTINF:-1 tvg-id="99951577",Green Acres
+https://dbrb49pjoymg4.cloudfront.net/10001/99951577/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951577&ads.xumo_streamId=99951577&ads.channelId=99951577&ads.channelName=GreenAcres&ads.caid=GreenAcres&ads.csid=xumo_web_GreenAcres_ssai&ads.genre=Comedy,Entertainment,GV&ads._fw_content_genre=Comedy,Entertainment,GV&ads._fw_coppa=0&ads.xumo_contentId=4498&ads.xumo_contentName=GreenAcres&ads.xumo_providerId=4498&ads.xumo_providerName=GreenAcres&ads.asnw=&ads.xumo_channelName=GreenAcres&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=877f7d6d-34c2-4eef-8e59-64b33e4facae&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="a4d5fe37a0f5592dee5dbbb242d73fac",Growing Up Hip Hop WeTV
+https://jmp2.uk/rok-a4d5fe37a0f5592dee5dbbb242d73fac.m3u8
+#EXTINF:-1 tvg-id="99951480",Growing Up Hip-Hop
+https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951480/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951480&ads.xumo_streamId=99951480&ads.channelId=99951480&ads.channelName=AMCGrowingUpHipHopWeTV_us&ads.csid=xumo_web_AMCGrowingUpHipHopWeTV_ssai&ads._fw_coppa=0&ads._fw_content_genre=Reality-TV&ads.xumo_contentId=4362&ads.xumo_contentName=AMCGrowingUpHipHopWeTV&ads.xumo_providerId=4362&ads.xumo_providerName=AMCGrowingUpHipHopWeTV&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=:fc78c835-c5e5-46c7-adf1-3982b231ac6b&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceType=3-Connected_TV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_ifa_type=
+#EXTINF:-1 tvg-id="60f75771dfc72a00071fd0e0",Gunsmoke
+https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8
+#EXTINF:-1 tvg-id="99991328",GustoTV
+https://dbrb49pjoymg4.cloudfront.net/10001/99991328/hls/playlist.m3u8?ads.xumo_channelId=99991328&ads._fw_ifa_type=&ads._fw_did=6ba3e987-9a1e-4174-ad92-a4896e01781e&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=GustoTV&ads.csid=xumo_web_GustoTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=272&ads.xumo_contentName=GustoTV&ads.xumo_providerId=272&ads.xumo_providerName=GustoTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991328&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="USBD270001633",Hallmark Holiday Favorites
+https://jmp2.uk/stvp-USBD270001633
+#EXTINF:-1 tvg-id="628e685ba3811100070551a8",Hallmark Movies & More Holiday Favorites
+https://jmp2.uk/plu-628e685ba3811100070551a8.m3u8
+#EXTINF:-1 tvg-id="5f7794162a4559000781fc12",Happy Days
+https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8
+#EXTINF:-1 tvg-id="b8c4f2efe56a512890042011e5cc0884",Hell's Kitchen | Kitchen Nightmares
+https://jmp2.uk/rok-b8c4f2efe56a512890042011e5cc0884.m3u8
+#EXTINF:-1 tvg-id="0b8a86b44ef0780c3b3226a63be07e0f",Highway Thru Hell
+https://jmp2.uk/rok-0b8a86b44ef0780c3b3226a63be07e0f.m3u8
+#EXTINF:-1 tvg-id="6aeb69ece2d1f544c5f08906",Highway to Heaven
+https://jmp2.uk/plu-6aeb69ece2d1f544c5f08906.m3u8
+#EXTINF:-1 tvg-id="USBD1200009JI",History & Warfare Now
+https://jmp2.uk/stvp-USBD1200009JI
+#EXTINF:-1 tvg-id="USBD35000428O",History 365
+https://jmp2.uk/stvp-USBD35000428O
+#EXTINF:-1 tvg-id="66e0b4a3f0f17500085cc268",Hit Sitcoms
+https://jmp2.uk/plu-66e0b4a3f0f17500085cc268.m3u8
+#EXTINF:-1 tvg-id="USBD4200009Y4",Hoarders by A&E
+https://jmp2.uk/stvp-USBD4200009Y4
+#EXTINF:-1 tvg-id="68939e206727ec919bb39061",Hogan's Heroes
+https://jmp2.uk/plu-68939e206727ec919bb39061.m3u8
+#EXTINF:-1 tvg-id="68bb16916523408b14bac7f8",Home Cooking by Food Network
+https://jmp2.uk/plu-68bb16916523408b14bac7f8.m3u8
+#EXTINF:-1 tvg-id="6334a3355471ee0007609e21",Home for the Holidays
+https://jmp2.uk/plu-6334a3355471ee0007609e21.m3u8
+#EXTINF:-1 tvg-id="USBC21000142T",Home Refresh
+https://jmp2.uk/stvp-USBC21000142T
+#EXTINF:-1 tvg-id="66df8aa7abec540008ca8cb6",Homeful
+https://jmp2.uk/plu-66df8aa7abec540008ca8cb6.m3u8
+#EXTINF:-1 tvg-id="USBC100001175",Horror by ALTER
+https://jmp2.uk/stvp-USBC100001175
+#EXTINF:-1 tvg-id="6036e6e7ac69c400072afca2",Hot Bench
+https://jmp2.uk/plu-6036e6e7ac69c400072afca2.m3u8
+#EXTINF:-1 tvg-id="US2900013AY",Hot Wheels Action
+https://jmp2.uk/stvp-US2900013AY
+#EXTINF:-1 tvg-id="6ad7a23d0f04c58afc0110ad",I (Almost) Got Away With It
+https://jmp2.uk/plu-6ad7a23d0f04c58afc0110ad.m3u8
+#EXTINF:-1 tvg-id="634f3011f4fff20007431641",I Love Lucy
+https://jmp2.uk/plu-634f3011f4fff20007431641.m3u8
+#EXTINF:-1 tvg-id="6450209d939a5900084dba1d",iCarly TV
+https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8
+#EXTINF:-1 tvg-id="99951484",Ice Road Truckers by History
+https://dbrb49pjoymg4.cloudfront.net/10001/99951484/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951484&ads.xumo_streamId=99951484&ads.channelId=99951484&ads.channelName=AEIceRoadTruckersbyHistory&ads.caid=AEIceRoadTruckersbyHistory&ads.csid=xumo_web_AEIceRoadTruckersbyHistory_ssai&ads.genre=Reality&ads._fw_content_genre=Reality&ads._fw_coppa=0&ads.xumo_contentId=4323&ads.xumo_contentName=AEIceRoadTruckersbyHistory&ads.xumo_providerId=4323&ads.xumo_providerName=AEIceRoadTruckersbyHistory&ads.asnw=&ads.xumo_channelName=AEIceRoadTruckersbyHistory&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=73fc45c7-77f6-4ae0-820b-e6d14bc6052a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="9995103",iHeart Hip Hop Beats
+https://dbrb49pjoymg4.cloudfront.net/10001/9995103/hls/hls.m3u8?ads.xumo_channelId=9995103&ads._fw_ifa_type=&ads._fw_did=0a52d993-a741-422a-acc3-65400f160d8b&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=iHeartTheBeat&ads.csid=xumo_web_iHeartTheBeat_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3521&ads.xumo_contentName=iHeartTheBeat&ads.xumo_providerId=3521&ads.xumo_providerName=iHeartTheBeat&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995103&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="9995100",iHeart90s
+https://dbrb49pjoymg4.cloudfront.net/10001/9995100/hls/hls.m3u8?ads.xumo_channelId=9995100&ads._fw_ifa_type=&ads._fw_did=9f0947bb-1999-4d7e-b315-ef6b93992d17&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=iHeart90s&ads.csid=xumo_web_iHeart90s_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3525&ads.xumo_contentName=iHeart90s&ads.xumo_providerId=3525&ads.xumo_providerName=iHeart90s&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995100&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="9995102",iHeartCountry
+https://dbrb49pjoymg4.cloudfront.net/10001/9995102/hls/hls.m3u8?ads.xumo_channelId=9995102&ads._fw_ifa_type=&ads._fw_did=72b00445-980d-4d69-b339-ea86d0e8a5a3&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=iHeartCountry&ads.csid=xumo_web_iHeartCountry_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3523&ads.xumo_contentName=iHeartCountry&ads.xumo_providerId=3523&ads.xumo_providerName=iHeartCountry&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995102&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="3395d3b6c6e895a495fd12a2c719b21c",iHeartCountry Classics
+https://jmp2.uk/rok-3395d3b6c6e895a495fd12a2c719b21c.m3u8
+#EXTINF:-1 tvg-id="108bd1c824eaca47592ec02c00f0a18a",In The Heat of the Night
+https://jmp2.uk/rok-108bd1c824eaca47592ec02c00f0a18a.m3u8
+#EXTINF:-1 tvg-id="99951481",In Touch + Network
+https://dbrb49pjoymg4.cloudfront.net/10001/99951481/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951481&ads.xumo_streamId=99951481&ads.channelId=99951481&ads.channelName=InTouchMinistriesInTouchPlus&ads.caid=InTouchMinistriesInTouchPlus&ads.csid=xumo_web_InTouchMinistriesInTouchPlus_ssai&ads.genre=Religion,Religious,Faith,Spirituality,D&ads._fw_content_genre=Religion,Religious,Faith,Spirituality,D&ads._fw_coppa=0&ads.xumo_contentId=4366&ads.xumo_contentName=InTouchMinistriesInTouchPlus&ads.xumo_providerId=4366&ads.xumo_providerName=InTouchMinistriesInTouchPlus&ads.asnw=&ads.xumo_channelName=InTouchMinistriesInTouchPlus&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=b44533d9-330a-4e19-9a4b-a4b478d5393c&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="60807fd5db701400078219c2",Ink Master
+https://jmp2.uk/plu-60807fd5db701400078219c2.m3u8
+#EXTINF:-1 tvg-id="USBD3500040WX",Intervention by A&E
+https://jmp2.uk/stvp-USBD3500040WX
+#EXTINF:-1 tvg-id="67c63b90a20c0399a381b816",Inuyasha
+https://jmp2.uk/plu-67c63b90a20c0399a381b816.m3u8
+#EXTINF:-1 tvg-id="5cf96b8f4f1ca3f0629f4bf1",Investiga
+https://jmp2.uk/plu-5cf96b8f4f1ca3f0629f4bf1.m3u8
+#EXTINF:-1 tvg-id="692ba555e89934599480f8a076f3f949",Iron Chef
+https://jmp2.uk/rok-692ba555e89934599480f8a076f3f949.m3u8
+#EXTINF:-1 tvg-id="0597d2a4b388b1497a9bf48812e5d070",iShowSpeed TV
+https://jmp2.uk/rok-0597d2a4b388b1497a9bf48812e5d070.m3u8
+#EXTINF:-1 tvg-id="6a4fda4538f47f0af402bdb0",It's Anime
+https://jmp2.uk/plu-6a4fda4538f47f0af402bdb0.m3u8
+#EXTINF:-1 tvg-id="99951593",ITN’s CreatureVerse
+https://live-content.xumo.com/1068/content/XM0WZN1TQ6OPIY/29438547/master.m3u8
+#EXTINF:-1 tvg-id="6a4bf0a89ad0c6d75edc026b",Jane the Virgin
+https://jmp2.uk/plu-6a4bf0a89ad0c6d75edc026b.m3u8
+#EXTINF:-1 tvg-id="609bfa51fbecc1000733152e",Jersey Shore
+https://jmp2.uk/plu-609bfa51fbecc1000733152e.m3u8
+#EXTINF:-1 tvg-id="US2000024KD",Johnny Test
+https://jmp2.uk/stvp-US2000024KD
+#EXTINF:-1 tvg-id="69e286e45a360c02a5966c668726172f",Jorge Ramos: Asi Veo Las Cosas
+https://jmp2.uk/rok-69e286e45a360c02a5966c668726172f.m3u8
+#EXTINF:-1 tvg-id="c286329d1f29a733310084d34ad01f3c",JoySauce Network
+https://jmp2.uk/rok-c286329d1f29a733310084d34ad01f3c.m3u8
+#EXTINF:-1 tvg-id="99951615",Judy Justice
+https://dbrb49pjoymg4.cloudfront.net/10001/99951615/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951615&ads.xumo_streamId=99951615&ads.channelId=99951615&ads.channelName=MGMVJudyJustice&ads.caid=MGMVJudyJustice&ads.csid=xumo_web_MGMVJudyJustice_ssai&ads.genre=Entertainment,Reality,GV&ads._fw_content_genre=Entertainment,Reality,GV&ads._fw_coppa=0&ads.xumo_contentId=4582&ads.xumo_contentName=MGMVJudyJustice&ads.xumo_providerId=4582&ads.xumo_providerName=MGMVJudyJustice&ads.asnw=&ads.xumo_channelName=MGMVJudyJustice&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=615fe148-5ec5-4264-a678-f0c1d379f16d&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="004bc9ca41ae0ffb848a75f33b34ad4a",Kelsi Davies: Paranormal Investigations
+https://jmp2.uk/rok-004bc9ca41ae0ffb848a75f33b34ad4a.m3u8
+#EXTINF:-1 tvg-id="5db0ad56edc89300090d2ebb",Kids Movie Club
+https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8
+#EXTINF:-1 tvg-id="US2001109K",Killer Mysteries
+https://jmp2.uk/stvp-US2001109K
+#EXTINF:-1 tvg-id="632b619c8d2a6c0007ff534e",KIRO Seattle
+https://jmp2.uk/plu-632b619c8d2a6c0007ff534e.m3u8
+#EXTINF:-1 tvg-id="USBA3000042O6",Kitchen Nightmares
+https://jmp2.uk/stvp-USBA3000042O6
+#EXTINF:-1 tvg-id="99991348",KOCOWA K-Drama
+https://live-content.xumo.com/285/content/XM0FI714RKL7FV/29159541/master.m3u8
+#EXTINF:-1 tvg-id="5c8d77c2f6b85da3a7e74223b769ef5c",KPTV FOX 12 Oregon News
+https://jmp2.uk/rok-5c8d77c2f6b85da3a7e74223b769ef5c.m3u8
+#EXTINF:-1 tvg-id="668c566d08d5490008075948",La Familia del Barrio
+https://jmp2.uk/plu-668c566d08d5490008075948.m3u8
+#EXTINF:-1 tvg-id="US40000683A",La Fea Mas Bella
+https://jmp2.uk/stvp-US40000683A
+#EXTINF:-1 tvg-id="6a7b7c50307dc8b67b372008",La novia de Estambul
+https://jmp2.uk/plu-6a7b7c50307dc8b67b372008.m3u8
+#EXTINF:-1 tvg-id="17ee6c346f0888dbb217971516686d56",LaMúsica TV
+https://jmp2.uk/rok-17ee6c346f0888dbb217971516686d56.m3u8
+#EXTINF:-1 tvg-id="USBD17000172A",Las 3 Marías
+https://jmp2.uk/stvp-USBD17000172A
+#EXTINF:-1 tvg-id="97db4de8d8568332f9743c3999e67b3e",Latinus
+https://jmp2.uk/rok-97db4de8d8568332f9743c3999e67b3e.m3u8
+#EXTINF:-1 tvg-id="99951581",Lauren Lake’s Paternity Court
+https://dbrb49pjoymg4.cloudfront.net/10001/99951581/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951581&ads.xumo_streamId=99951581&ads.channelId=99951581&ads.channelName=LaurenLakesPaternityCourt&ads.caid=LaurenLakesPaternityCourt&ads.csid=xumo_web_LaurenLakesPaternityCourt_ssai&ads.genre=Drama,Entertainment,DD,GD,GV&ads._fw_content_genre=Drama,Entertainment,DD,GD,GV&ads._fw_coppa=0&ads.xumo_contentId=4502&ads.xumo_contentName=LaurenLakesPaternityCourt&ads.xumo_providerId=4502&ads.xumo_providerName=LaurenLakesPaternityCourt&ads.asnw=&ads.xumo_channelName=LaurenLakesPaternityCourt&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=0d793277-5d37-4b22-bcb6-50adf21fdd83&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="60fb01a24795a6000762fe83",LEGO Kids TV
+https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8
+#EXTINF:-1 tvg-id="6267352efcf21c0007c76642",Let's Make A Deal
+https://jmp2.uk/plu-6267352efcf21c0007c76642.m3u8
+#EXTINF:-1 tvg-id="99951151",Lidia's Kitchen
+https://live-content.xumo.com/2064/content/XM0KRSD3GEJIOL/23911272/master.m3u8
+#EXTINF:-1 tvg-id="223627443ebe5007b1b9461cc1ea297e",Life with Derek
+https://jmp2.uk/rok-223627443ebe5007b1b9461cc1ea297e.m3u8
+#EXTINF:-1 tvg-id="US19000247F",Lifetime Cine Selecto
+https://jmp2.uk/stvp-US19000247F
+#EXTINF:-1 tvg-id="63335b193583440007c859fb",Lifetime Holiday Movie Favorites
+https://jmp2.uk/plu-63335b193583440007c859fb.m3u8
+#EXTINF:-1 tvg-id="8d8befc9060e861eb1bdd5b21c0403b3",Lifetime Love & Drama
+https://jmp2.uk/rok-8d8befc9060e861eb1bdd5b21c0403b3.m3u8
+#EXTINF:-1 tvg-id="c0de867f29485305b9197b14cd08240f",Like Nastya
+https://jmp2.uk/rok-c0de867f29485305b9197b14cd08240f.m3u8
+#EXTINF:-1 tvg-id="7172d686bbbc0f65bca3ecb0b8661e28",Lionsgate Holiday Collection
+https://jmp2.uk/rok-7172d686bbbc0f65bca3ecb0b8661e28.m3u8
+#EXTINF:-1 tvg-id="99951614",Lionsgate Network
+https://d38d8jwr5u7ckx.cloudfront.net/v1/master/2235ea0b65a152869ea53a8429808cfe476767a6/test-xumo-linear-main-hlsv3-ams/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951614&ads.xumo_streamId=99951614&ads.channelId=99951614&ads.asnw=&ads.caid=LionsgateNetwork&ads.csid=xumo_web_LionsgateNetwork_ssai&ads._fw_coppa=0&ads.xumo_contentId=4575&ads.xumo_contentName=LionsgateNetwork&ads.xumo_providerId=4575&ads.xumo_providerName=LionsgateNetwork&ads.channelName=LionsgateNetwork&ads._fw_ifa_type=&ads._fw_did=cec65d8f-380e-42fd-a49d-9355ea6ba07a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=[APP_VERSIO
+#EXTINF:-1 tvg-id="51c75f7bb6f26ba1cd00002f",Little Stars Universe
+https://jmp2.uk/plu-51c75f7bb6f26ba1cd00002f.m3u8
+#EXTINF:-1 tvg-id="5873fc21cad696fb37aa9054",Live Music
+https://jmp2.uk/plu-5873fc21cad696fb37aa9054.m3u8
+#EXTINF:-1 tvg-id="6887a4e01067b66fa16966ec",Live PD Presents
+https://jmp2.uk/plu-6887a4e01067b66fa16966ec.m3u8
+#EXTINF:-1 tvg-id="68bb164fb3900870ec368759",Living With Evil
+https://jmp2.uk/plu-68bb164fb3900870ec368759.m3u8
+#EXTINF:-1 tvg-id="5ce5a8954311f992edbe1da2",Logo Pluto TV
+https://jmp2.uk/plu-5ce5a8954311f992edbe1da2.m3u8
+#EXTINF:-1 tvg-id="USBC1300009VM",LOL! Network
+https://jmp2.uk/stvp-USBC1300009VM
+#EXTINF:-1 tvg-id="USBB1000002TK",Loupe 4K
+https://jmp2.uk/stvp-USBB1000002TK
+#EXTINF:-1 tvg-id="5d51ddf0369acdb278dfb05e",Love & Hip Hop
+https://jmp2.uk/plu-5d51ddf0369acdb278dfb05e.m3u8
+#EXTINF:-1 tvg-id="479fe0d11f3f5132a3f36b617547da3b",Love Nature English
+https://jmp2.uk/rok-479fe0d11f3f5132a3f36b617547da3b.m3u8
+#EXTINF:-1 tvg-id="99991399",Magnolia Selects
+https://amg00308-amg00308c1-amgplt0055.playout.now3.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="USBC440000193",Matched Married Meet
+https://jmp2.uk/stvp-USBC440000193
+#EXTINF:-1 tvg-id="6887a86be3703b7d42b3eca3",Matched Married Meet by Lifetime
+https://jmp2.uk/plu-6887a86be3703b7d42b3eca3.m3u8
+#EXTINF:-1 tvg-id="60f754f98185580007eb0754",Matlock
+https://jmp2.uk/plu-60f754f98185580007eb0754.m3u8
+#EXTINF:-1 tvg-id="US4500002UB",Mattel Jr.
+https://jmp2.uk/stvp-US4500002UB
+#EXTINF:-1 tvg-id="11b69d01eadbc0259b0d05042a49f842",Mecum TV
+https://jmp2.uk/rok-11b69d01eadbc0259b0d05042a49f842.m3u8
+#EXTINF:-1 tvg-id="99951574",MGM Celebrates Black Cinema
+https://dbrb49pjoymg4.cloudfront.net/10001/99951574/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951574&ads.xumo_streamId=99951574&ads.channelId=99951574&ads.channelName=MGMCelebratesBlackCinema&ads.caid=MGMCelebratesBlackCinema&ads.csid=xumo_web_MGMCelebratesBlackCinema_ssai&ads.genre=FF,IAB1-5,IAB14&ads._fw_content_genre=FF,IAB1-5,IAB14&ads._fw_coppa=0&ads.xumo_contentId=4495&ads.xumo_contentName=MGMCelebratesBlackCinema&ads.xumo_providerId=4495&ads.xumo_providerName=MGMCelebratesBlackCinema&ads.asnw=&ads.xumo_channelName=MGMCelebratesBlackCinema&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=2dee0acb-c35c-4e20-b8eb-e834570b97a8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951573",MGM Presents
+https://dbrb49pjoymg4.cloudfront.net/10001/99951573/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951573&ads.xumo_streamId=99951573&ads.channelId=99951573&ads.channelName=MGMPresents&ads.caid=MGMPresents&ads.csid=xumo_web_MGMPresents_ssai&ads.genre=FF,IAB1-5&ads._fw_content_genre=FF,IAB1-5&ads._fw_coppa=0&ads.xumo_contentId=4494&ads.xumo_contentName=MGMPresents&ads.xumo_providerId=4494&ads.xumo_providerName=MGMPresents&ads.asnw=&ads.xumo_channelName=MGMPresents&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=31e4a57d-82f4-49b0-a4a0-c678f0078b01&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951572",MGM Presents: Action
+https://dbrb49pjoymg4.cloudfront.net/10001/99951572/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951572&ads.xumo_streamId=99951572&ads.channelId=99951572&ads.channelName=MGMPresentsAction&ads.caid=MGMPresentsAction&ads.csid=xumo_web_MGMPresentsAction_ssai&ads.genre=FF,A,Action,IAB1-5,GD,Drama&ads._fw_content_genre=FF,A,Action,IAB1-5,GD,Drama&ads._fw_coppa=0&ads.xumo_contentId=4493&ads.xumo_contentName=MGMPresentsAction&ads.xumo_providerId=4493&ads.xumo_providerName=MGMPresentsAction&ads.asnw=&ads.xumo_channelName=MGMPresentsAction&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=0aba9ac1-bf9a-45d2-99d5-3fccc6376bce&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951571",MGM Presents: Horror
+https://dbrb49pjoymg4.cloudfront.net/10001/99951571/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951571&ads.xumo_streamId=99951571&ads.channelId=99951571&ads.channelName=MGMPresentsHorror&ads.caid=MGMPresentsHorror&ads.csid=xumo_web_MGMPresentsHorror_ssai&ads.genre=FF,IAB1-5,SM,Horror,Thriller&ads._fw_content_genre=FF,IAB1-5,SM,Horror,Thriller&ads._fw_coppa=0&ads.xumo_contentId=4492&ads.xumo_contentName=MGMPresentsHorror&ads.xumo_providerId=4492&ads.xumo_providerName=MGMPresentsHorror&ads.asnw=&ads.xumo_channelName=MGMPresentsHorror&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=09b098bb-4a4a-432f-83a1-fd01ee32707c&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951575",MGM Presents: Westerns
+https://dbrb49pjoymg4.cloudfront.net/10001/99951575/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951575&ads.xumo_streamId=99951575&ads.channelId=99951575&ads.channelName=MGMPresentsWesterns&ads.caid=MGMPresentsWesterns&ads.csid=xumo_web_MGMPresentsWesterns_ssai&ads.genre=Western,EW,Entertainment,GV,Drama,GD,Movie,Movies,FF&ads._fw_content_genre=Western,EW,Entertainment,GV,Drama,GD,Movie,Movies,FF&ads._fw_coppa=0&ads.xumo_contentId=4496&ads.xumo_contentName=MGMPresentsWesterns&ads.xumo_providerId=4496&ads.xumo_providerName=MGMPresentsWesterns&ads.asnw=&ads.xumo_channelName=MGMPresentsWesterns&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=61c85614-621f-4f45-9599-efe8820c7c5a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="USAJ22000130U",MHz Mysteries
+https://jmp2.uk/stvp-USAJ22000130U
+#EXTINF:-1 tvg-id="3030ce6ed7c092f0b6780f05d10405f9",Mi Miedo Canal
+https://jmp2.uk/rok-3030ce6ed7c092f0b6780f05d10405f9.m3u8
+#EXTINF:-1 tvg-id="91dded32965096a401ea15f3c9b86c81",Mi Raza Canal
+https://jmp2.uk/rok-91dded32965096a401ea15f3c9b86c81.m3u8
+#EXTINF:-1 tvg-id="bb4cb7662f7c1da1e9a46f9e398d57fa",Mi Raza Canal Plus
+https://jmp2.uk/rok-bb4cb7662f7c1da1e9a46f9e398d57fa.m3u8
+#EXTINF:-1 tvg-id="US300067FX",Million Dollar Dream Home
+https://jmp2.uk/stvp-US300067FX
+#EXTINF:-1 tvg-id="US18000163F",Miramax Movie Channel
+https://jmp2.uk/stvp-US18000163F
+#EXTINF:-1 tvg-id="5f77977bd924d80007eee60c",Mission Impossible
+https://jmp2.uk/plu-5f77977bd924d80007eee60c.m3u8
+#EXTINF:-1 tvg-id="65e23f340d4561000821540d",Mister Rogers' Neighborhood
+https://jmp2.uk/plu-65e23f340d4561000821540d.m3u8
+#EXTINF:-1 tvg-id="5f4d882d5233170007ee880e",Misterios sin resolver
+https://jmp2.uk/plu-5f4d882d5233170007ee880e.m3u8
+#EXTINF:-1 tvg-id="5e66968a70f34c0007d050be",MLB
+https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
+#EXTINF:-1 tvg-id="65775d29dfed030008cb3db2",Modern Marvels by HISTORY
+https://jmp2.uk/plu-65775d29dfed030008cb3db2.m3u8
+#EXTINF:-1 tvg-id="USBB5200025DO",Modern Marvels Presented by History
+https://jmp2.uk/stvp-USBB5200025DO
+#EXTINF:-1 tvg-id="6532e6a9bdf3cf000887ab29",More True Crime
+https://jmp2.uk/plu-6532e6a9bdf3cf000887ab29.m3u8
+#EXTINF:-1 tvg-id="613260e4bdb71c00070d63fa",More TV Drama
+https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
+#EXTINF:-1 tvg-id="6132619f9ddaa50007e7dd86",More TV Sitcoms
+https://jmp2.uk/plu-6132619f9ddaa50007e7dd86.m3u8
+#EXTINF:-1 tvg-id="US3500007C4",MotoGP Channel
+https://jmp2.uk/stvp-US3500007C4
+#EXTINF:-1 tvg-id="5d14fd1a252d35decbc4080c",MTV Biggest Pop
+https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+#EXTINF:-1 tvg-id="5ca672f515a62078d2ec0ad2",MTV Pluto TV
+https://jmp2.uk/plu-5ca672f515a62078d2ec0ad2.m3u8
+#EXTINF:-1 tvg-id="5d14fdb8ca91eedee1633117",MTV Spankin' New
+https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
+#EXTINF:-1 tvg-id="6549337183595c000815ad05",Murder She Wrote
+https://jmp2.uk/plu-6549337183595c000815ad05.m3u8
+#EXTINF:-1 tvg-id="6afb3e44365deb3f0203e1f2",Murdoch Mysteries
+https://jmp2.uk/plu-6afb3e44365deb3f0203e1f2.m3u8
+#EXTINF:-1 tvg-id="USBB5200028MM",Mysteries Xplored
+https://jmp2.uk/stvp-USBB5200028MM
+#EXTINF:-1 tvg-id="687fea9a4fa995eff284a1c8",Más adrenalina
+https://jmp2.uk/plu-687fea9a4fa995eff284a1c8.m3u8
+#EXTINF:-1 tvg-id="a46e0aed15be88afdbc560324da36d60",Mórbido TV
+https://jmp2.uk/rok-a46e0aed15be88afdbc560324da36d60.m3u8
+#EXTINF:-1 tvg-id="USBD1700014QU",N+ Univision 24/7
+https://jmp2.uk/stvp-USBD1700014QU
+#EXTINF:-1 tvg-id="5f7274806621ff00072651ff",Narcos
+https://jmp2.uk/plu-5f7274806621ff00072651ff.m3u8
+#EXTINF:-1 tvg-id="6675c742ca74680008566b88",Nash Bridges
+https://jmp2.uk/plu-6675c742ca74680008566b88.m3u8
+#EXTINF:-1 tvg-id="US1800015K5",National Lampoon
+https://jmp2.uk/stvp-US1800015K5
+#EXTINF:-1 tvg-id="098bce44be895630a3e437516fe70853",Naturaleza Salvaje
+https://jmp2.uk/rok-098bce44be895630a3e437516fe70853.m3u8
+#EXTINF:-1 tvg-id="5812bd9f249444e05d09cc4e",Naturescape
+https://jmp2.uk/plu-5812bd9f249444e05d09cc4e.m3u8
+#EXTINF:-1 tvg-id="99951168",NBC 10 Boston News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951168/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951168&ads.xumo_streamId=99951168&ads.channelId=99951168&ads.asnw=169843&ads.afid=310133486&ads.sfid=17135549&ads.csid=xumo_web_NBCNBOS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3820&ads.xumo_contentName=NBCNBOS&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=c7e2011c-f6a2-49c4-968c-89ed156468af&ads._fw_vcid2=512116:c7e2011c-f6a2-49c4-968c-89ed156468af&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-id="99951166",NBC 10 Philadelphia News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951166/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951166&ads.xumo_streamId=99951166&ads.channelId=99951166&ads.asnw=169843&ads.afid=314830727&ads.sfid=17135549&ads.csid=xumo_web_NBCNPHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3819&ads.xumo_contentName=NBCNPHI&ads.xumo_providerId=3819&ads.xumo_providerName=NBCNPHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=0f749d9f-c440-47d0-89c3-f7a3e9fc9491&ads._fw_vcid2=512116:0f749d9f-c440-47d0-89c3-f7a3e9fc9491&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-id="99951164",NBC 4 Los Angeles News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951164/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951164&ads.xumo_streamId=99951164&ads.channelId=99951164&ads.asnw=169843&ads.afid=314801499&ads.sfid=17135549&ads.csid=xumo_web_NBCNLA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3817&ads.xumo_contentName=NBCNLA&ads.xumo_providerId=3817&ads.xumo_providerName=NBCNLA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=7673dd5e-dce0-4b75-858f-ef725084e3e2&ads._fw_vcid2=512116:7673dd5e-dce0-4b75-858f-ef725084e3e2&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-id="99951181",NBC 4 Washington News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951181/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951181&ads.xumo_streamId=99951181&ads.channelId=99951181&ads.asnw=169843&ads.afid=348208756&ads.sfid=17135549&ads.csid=xumo_web_NBCNWAS_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3830&ads.xumo_contentName=NBCNWAS&ads.xumo_providerId=3830&ads.xumo_providerName=NBCNWAS&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=297e3b5c-8f5d-4425-9208-b2c97303a845&ads._fw_vcid2=512116:297e3b5c-8f5d-4425-9208-b2c97303a845&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-id="99951165",NBC 5 Chicago News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951165/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951165&ads.xumo_streamId=99951165&ads.channelId=99951165&ads.asnw=169843&ads.afid=314828707&ads.sfid=17135549&ads.csid=xumo_web_NBCNCHI_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3818&ads.xumo_contentName=NBCNCHI&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=c34246e5-3573-4553-87c5-b092d8736527&ads._fw_vcid2=512116:c34246e5-3573-4553-87c5-b092d8736527&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-id="99951182",NBC 5 Dallas-Fort Worth News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951182/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951182&ads.xumo_streamId=99951182&ads.channelId=99951182&ads.asnw=169843&ads.afid=348207725&ads.sfid=17135549&ads.csid=xumo_web_NBCNDAL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3831&ads.xumo_contentName=NBCNDAL&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=84789913-210b-469c-85f4-833a7f41d067&ads._fw_vcid2=512116:84789913-210b-469c-85f4-833a7f41d067&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-id="99951167",NBC 6 South Florida News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951167/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951167&ads.xumo_streamId=99951167&ads.channelId=99951167&ads.asnw=169843&ads.afid=314827096&ads.sfid=17135549&ads.csid=xumo_web_NBCNFL_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3823&ads.xumo_contentName=NBCNFL&ads.xumo_providerId=3823&ads.xumo_providerName=NBCNFL&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=a7d703a5-fc56-4db7-914b-09b77fbf9f15&ads._fw_vcid2=512116:a7d703a5-fc56-4db7-914b-09b77fbf9f15&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-id="99951185",NBC 7 San Diego News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951185/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951185&ads.xumo_streamId=99951185&ads.channelId=99951185&ads.asnw=169843&ads.afid=348209253&ads.sfid=17135549&ads.csid=xumo_web_NBCNSD_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3821&ads.xumo_contentName=NBCNSD&ads.xumo_providerId=3821&ads.xumo_providerName=NBCNSD&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=5932f9ec-af88-47e5-9c5e-8681e340f8d7&ads._fw_vcid2=512116:5932f9ec-af88-47e5-9c5e-8681e340f8d7&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-id="99951162",NBC Bay Area News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951162/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951162&ads.xumo_streamId=99951162&ads.channelId=99951162&ads.asnw=169843&ads.afid=348208856&ads.sfid=17135549&ads.csid=xumo_web_NBCNBA_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3822&ads.xumo_contentName=NBCNBA&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=12d7f272-d6a5-4c92-af24-29cc88646286&ads._fw_vcid2=512116:12d7f272-d6a5-4c92-af24-29cc88646286&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-id="99951183",NBC Connecticut News
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951183/hls/master.m3u8?ads.xumo_channelId=99951183&ads.asnw=169843&ads.afid=348209236&ads.sfid=17135549&ads.csid=xumo_web_NBCNCT_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=d1f78200-326e-46cd-8900-0b92cd8498c5&ads._fw_vcid2=512116:d1f78200-326e-46cd-8900-0b92cd8498c5&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=3832&ads.xumo_contentName=NBCNCT&ads.xumo_providerId=3832&ads.xumo_providerName=NBCNCT&ads.channelId=99951183&ads._fw_ifa_type=
+#EXTINF:-1 tvg-id="65790cda6e4f6a0008768764",NBC Los Angeles News
+https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8
+#EXTINF:-1 tvg-id="99991386",NEW Korean MOVIES & SERIES
+https://live-content.xumo.com/1825/content/XM0LWH2D0QI1FK/24440743/master.m3u8
+#EXTINF:-1 tvg-id="5ca6748a37b88b269472dad9",Nick Jr. Pluto TV
+https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8
+#EXTINF:-1 tvg-id="USBA3000158L",Nick Pluto TV
+https://jmp2.uk/stvp-USBA3000158L
+#EXTINF:-1 tvg-id="5ca673e0d0bd6c2689c94ce3",Nickelodeon Pluto TV
+https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8
+#EXTINF:-1 tvg-id="6ad7a4b9e341f17f18906572",Nikita
+https://jmp2.uk/plu-6ad7a4b9e341f17f18906572.m3u8
+#EXTINF:-1 tvg-id="6ad7a57b1190f084ae117fe7",Nip/Tuck
+https://jmp2.uk/plu-6ad7a57b1190f084ae117fe7.m3u8
+#EXTINF:-1 tvg-id="66ff0cf663292d0008320cf8",No Reservations
+https://jmp2.uk/plu-66ff0cf663292d0008320cf8.m3u8
+#EXTINF:-1 tvg-id="b55fbe1ff60e55a688fdaa35dd790083",Novelísima
+https://jmp2.uk/rok-b55fbe1ff60e55a688fdaa35dd790083.m3u8
+#EXTINF:-1 tvg-id="5f7790b3ed0c88000720b241",One Piece
+https://jmp2.uk/plu-5f7790b3ed0c88000720b241.m3u8
+#EXTINF:-1 tvg-id="US8000024G",OUTflix Movies
+https://jmp2.uk/stvp-US8000024G
+#EXTINF:-1 tvg-id="USBA300034DB",Pac-12 Channel
+https://jmp2.uk/stvp-USBA300034DB
+#EXTINF:-1 tvg-id="e7b30e2a58409242100d0edd2bfebbfd",Pam Grier's Soul Flix
+https://jmp2.uk/rok-e7b30e2a58409242100d0edd2bfebbfd.m3u8
+#EXTINF:-1 tvg-id="5cb0cae7a461406ffe3f5213",Paramount Movie Channel
+https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
+#EXTINF:-1 tvg-id="5ff8c708653d080007361b14",Paramount+ Picks
+https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8
+#EXTINF:-1 tvg-id="99991769",Paranormal Files
+https://live-content.xumo.com/2623/content/XM04F2TY7XT2RS/27936833/master.m3u8
+#EXTINF:-1 tvg-id="ce8a61a75e94b71f52ad51ed92b1ec65",Paternity Court
+https://jmp2.uk/rok-ce8a61a75e94b71f52ad51ed92b1ec65.m3u8
+#EXTINF:-1 tvg-id="6afb376f5db95e3dacdebad9",Paw Patrol Holiday Fireplace
+https://jmp2.uk/plu-6afb376f5db95e3dacdebad9.m3u8
+#EXTINF:-1 tvg-id="US300003S3",Pawn Stars
+https://jmp2.uk/stvp-US300003S3
+#EXTINF:-1 tvg-id="6aab1f18c349e6a78bb489ad",Pawn Stars Plus by History
+https://jmp2.uk/plu-6aab1f18c349e6a78bb489ad.m3u8
+#EXTINF:-1 tvg-id="60d39387706fe50007fda8e8",PBR RidePass
+https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
+#EXTINF:-1 tvg-id="6a304723ff3691f8e68a2e74",Penn & Teller: Fool Us (CW)
+https://jmp2.uk/plu-6a304723ff3691f8e68a2e74.m3u8
+#EXTINF:-1 tvg-id="5d14fb6c84dd37df3b4290c5",Peppa Pig
+https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
+#EXTINF:-1 tvg-id="USBB520002604",Perform
+https://jmp2.uk/stvp-USBB520002604
+#EXTINF:-1 tvg-id="6197086891ddd4000739941a",Perry Mason
+https://jmp2.uk/plu-6197086891ddd4000739941a.m3u8
+#EXTINF:-1 tvg-id="9ec48964d9b9502396f19fcb3a527074",PHLY Sports
+https://jmp2.uk/rok-9ec48964d9b9502396f19fcb3a527074.m3u8
+#EXTINF:-1 tvg-id="66e0b265dd2d690008c5496b",Places & Spaces
+https://jmp2.uk/plu-66e0b265dd2d690008c5496b.m3u8
+#EXTINF:-1 tvg-id="561d7d484dc7c8770484914a",Pluto TV Action
+https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8
+#EXTINF:-1 tvg-id="6a065830853a01a827f6dd65",Pluto TV Action Drama
+https://jmp2.uk/plu-6a065830853a01a827f6dd65.m3u8
+#EXTINF:-1 tvg-id="69d7ebb726eeec84158e28cb",Pluto TV Adventure
+https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8
+#EXTINF:-1 tvg-id="5812b7d3249444e05d09cc49",Pluto TV Anime
+https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8
+#EXTINF:-1 tvg-id="67ed8f7e443f0671bc2b2368",Pluto TV Anime Movies
+https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8
+#EXTINF:-1 tvg-id="5cabdf1437b88b26947346b2",Pluto TV Backcountry
+https://jmp2.uk/plu-5cabdf1437b88b26947346b2.m3u8
+#EXTINF:-1 tvg-id="5812b3a4249444e05d09cc46",Pluto TV Cars
+https://jmp2.uk/plu-5812b3a4249444e05d09cc46.m3u8
+#EXTINF:-1 tvg-id="63335df531a7590007c226b9",Pluto TV Christmas
+https://jmp2.uk/plu-63335df531a7590007c226b9.m3u8
+#EXTINF:-1 tvg-id="5a4d3a00ad95e4718ae8d8db",Pluto TV Comedy
+https://jmp2.uk/plu-5a4d3a00ad95e4718ae8d8db.m3u8
+#EXTINF:-1 tvg-id="603fde9026ecbf0007752c2c",Pluto TV Competition
+https://jmp2.uk/plu-603fde9026ecbf0007752c2c.m3u8
+#EXTINF:-1 tvg-id="5f31fd1b4c510e00071c3103",Pluto TV Crime Drama
+https://jmp2.uk/plu-5f31fd1b4c510e00071c3103.m3u8
+#EXTINF:-1 tvg-id="5f4d8594eb979c0007706de7",Pluto TV Crime Movies
+https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8
+#EXTINF:-1 tvg-id="5c665db3e6c01b72c4977bc2",Pluto TV Cult Films
+https://jmp2.uk/plu-5c665db3e6c01b72c4977bc2.m3u8
+#EXTINF:-1 tvg-id="5b4e92e4694c027be6ecece1",Pluto TV Drama
+https://jmp2.uk/plu-5b4e92e4694c027be6ecece1.m3u8
+#EXTINF:-1 tvg-id="5b64a245a202b3337f09e51d",Pluto TV Fantastic
+https://jmp2.uk/plu-5b64a245a202b3337f09e51d.m3u8
+#EXTINF:-1 tvg-id="5877ac8cb791f4eb4a140d81",Pluto TV Food
+https://jmp2.uk/plu-5877ac8cb791f4eb4a140d81.m3u8
+#EXTINF:-1 tvg-id="68fbf8101d26140175db8b58",Pluto TV Franchise Favorites
+https://jmp2.uk/plu-68fbf8101d26140175db8b58.m3u8
+#EXTINF:-1 tvg-id="6036e7c385749f00075dbd3b",Pluto TV Game Shows
+https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8
+#EXTINF:-1 tvg-id="5a4d35dfa5c02e717a234f86",Pluto TV History
+https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8
+#EXTINF:-1 tvg-id="69d6c7befde57cd5ba0160c3",Pluto TV Hometown Drama
+https://jmp2.uk/plu-69d6c7befde57cd5ba0160c3.m3u8
+#EXTINF:-1 tvg-id="569546031a619b8f07ce6e25",Pluto TV Horror
+https://jmp2.uk/plu-569546031a619b8f07ce6e25.m3u8
+#EXTINF:-1 tvg-id="64b585f84ea480000838e446",Pluto TV Icons
+https://jmp2.uk/plu-64b585f84ea480000838e446.m3u8
+#EXTINF:-1 tvg-id="5d8beeb39b5d5d5f8c672530",Pluto TV Lives
+https://jmp2.uk/plu-5d8beeb39b5d5d5f8c672530.m3u8
+#EXTINF:-1 tvg-id="5bb3fea0f711fd76340eebff",Pluto TV Military
+https://jmp2.uk/plu-5bb3fea0f711fd76340eebff.m3u8
+#EXTINF:-1 tvg-id="5d9ccd538661290009ecbdb7",Pluto TV Mistletoe
+https://jmp2.uk/plu-5d9ccd538661290009ecbdb7.m3u8
+#EXTINF:-1 tvg-id="6b04d1bfbd09e527332ff91c",Pluto TV Mystery Drama
+https://jmp2.uk/plu-6b04d1bfbd09e527332ff91c.m3u8
+#EXTINF:-1 tvg-id="5adf96e3e738977e2c31cb04",Pluto TV Paranormal
+https://jmp2.uk/plu-5adf96e3e738977e2c31cb04.m3u8
+#EXTINF:-1 tvg-id="USAJ3504531A",Pluto TV Pixel World
+https://jmp2.uk/stvp-USAJ3504531A
+#EXTINF:-1 tvg-id="69fa3faab9c0f0d444e64de3",Pluto TV Pride
+https://jmp2.uk/plu-69fa3faab9c0f0d444e64de3.m3u8
+#EXTINF:-1 tvg-id="617b37b361e0fd0008cfd8c5",Pluto TV Reaction
+https://jmp2.uk/plu-617b37b361e0fd0008cfd8c5.m3u8
+#EXTINF:-1 tvg-id="5d8bf0b06d2d855ee15115e3",Pluto TV Reality
+https://jmp2.uk/plu-5d8bf0b06d2d855ee15115e3.m3u8
+#EXTINF:-1 tvg-id="6aa043fe0c9f5239c2c508c2",Pluto TV Recent Releases
+https://jmp2.uk/plu-6aa043fe0c9f5239c2c508c2.m3u8
+#EXTINF:-1 tvg-id="5a66795ef91fef2c7031c599",Pluto TV Romance
+https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8
+#EXTINF:-1 tvg-id="6a4fd96d7652851fb490204f",Pluto TV Royal Drama
+https://jmp2.uk/plu-6a4fd96d7652851fb490204f.m3u8
+#EXTINF:-1 tvg-id="5b4fc274694c027be6ed3eea",Pluto TV Sci-Fi
+https://jmp2.uk/plu-5b4fc274694c027be6ed3eea.m3u8
+#EXTINF:-1 tvg-id="563a970aa1a1f7fe7c9daad7",Pluto TV Science
+https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
+#EXTINF:-1 tvg-id="5ba3fb9c4b078e0f37ad34e8",Pluto TV Spotlight
+https://jmp2.uk/plu-5ba3fb9c4b078e0f37ad34e8.m3u8
+#EXTINF:-1 tvg-id="5f4d863b98b41000076cd061",Pluto TV Staff Picks
+https://jmp2.uk/plu-5f4d863b98b41000076cd061.m3u8
+#EXTINF:-1 tvg-id="5c6dc88fcd232425a6e0f06e",Pluto TV Terror
+https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8
+#EXTINF:-1 tvg-id="5b4e69e08291147bd04a9fd7",Pluto TV Thrillers
+https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8
+#EXTINF:-1 tvg-id="673247127d5da5000817b4d6",Pluto TV Trending Now
+https://jmp2.uk/plu-673247127d5da5000817b4d6.m3u8
+#EXTINF:-1 tvg-id="5812be1c249444e05d09cc50",Pluto TV True Crime
+https://jmp2.uk/plu-5812be1c249444e05d09cc50.m3u8
+#EXTINF:-1 tvg-id="5b4e94282d4ec87bdcbb87cd",Pluto TV Westerns
+https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8
+#EXTINF:-1 tvg-id="5fc54366b04b2300072e31af",PokerGO
+https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8
+#EXTINF:-1 tvg-id="6675c7868768aa0008d7f1c7",Pokémon
+https://jmp2.uk/plu-6675c7868768aa0008d7f1c7.m3u8
+#EXTINF:-1 tvg-id="a208207740dabd5e846e107b84db9123",PopCorn Central
+https://jmp2.uk/rok-a208207740dabd5e846e107b84db9123.m3u8
+#EXTINF:-1 tvg-id="e88ce0afc4f05acc1c35e625128c43e5",Preston & Brianna
+https://jmp2.uk/rok-e88ce0afc4f05acc1c35e625128c43e5.m3u8
+#EXTINF:-1 tvg-id="68757c60552299d2b080eab6",Project Runway
+https://jmp2.uk/plu-68757c60552299d2b080eab6.m3u8
+#EXTINF:-1 tvg-id="99951221",Property & Reno
+https://dbrb49pjoymg4.cloudfront.net/10001/99951221/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951221&ads.xumo_streamId=99951221&ads.channelId=99951221&ads.channelName=CineflixPropertyReno&ads.caid=CineflixPropertyReno&ads.csid=xumo_web_CineflixPropertyReno_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=3887&ads.xumo_contentName=CineflixPropertyReno&ads.xumo_providerId=3887&ads.xumo_providerName=CineflixPropertyReno&ads.asnw=&ads.xumo_channelName=CineflixPropertyReno&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=9d834526-8518-4622-9dfc-fb6d96bf67c6&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="698384cb7230043f21f4a3f4",Property Brothers
+https://jmp2.uk/plu-698384cb7230043f21f4a3f4.m3u8
+#EXTINF:-1 tvg-id="696998915a0ae9e1b563f0c6",Qello Concerts
+https://jmp2.uk/plu-696998915a0ae9e1b563f0c6.m3u8
+#EXTINF:-1 tvg-id="6a4fd9f5445cbf6c14ae3ea2",Quirky AF
+https://jmp2.uk/plu-6a4fd9f5445cbf6c14ae3ea2.m3u8
+#EXTINF:-1 tvg-id="US47000287B",Rachael Ray Presents
+https://jmp2.uk/stvp-US47000287B
+#EXTINF:-1 tvg-id="99991283",Rainbow Rangers
+https://live-content.xumo.com/213/content/XM0BBVHEA8IRH0/26145848/master.m3u8
+#EXTINF:-1 tvg-id="634f307c7a068e00072c9982",Rawhide
+https://jmp2.uk/plu-634f307c7a068e00072c9982.m3u8
+#EXTINF:-1 tvg-id="8abbea29b86a5a5da299c7ef2e288cab",Reelz Famous and Infamous
+https://jmp2.uk/rok-8abbea29b86a5a5da299c7ef2e288cab.m3u8
+#EXTINF:-1 tvg-id="674f735a2fb8a100087bf253",Revry
+https://jmp2.uk/plu-674f735a2fb8a100087bf253.m3u8
+#EXTINF:-1 tvg-id="6996296087742204bff43147",Ridiculousness
+https://jmp2.uk/plu-6996296087742204bff43147.m3u8
+#EXTINF:-1 tvg-id="US4500001DM",RIG TV
+https://jmp2.uk/stvp-US4500001DM
+#EXTINF:-1 tvg-id="US700002ZB",Road Renegades
+https://jmp2.uk/stvp-US700002ZB
+#EXTINF:-1 tvg-id="US4500005Z1",Roku Sports Channel
+https://jmp2.uk/stvp-US4500005Z1
+#EXTINF:-1 tvg-id="USBC2400024FN",Rovr Pets
+https://jmp2.uk/stvp-USBC2400024FN
+#EXTINF:-1 tvg-id="c39d021ed8c95682a82ce6077ac0ab47",Runtime Sangre Fría
+https://jmp2.uk/rok-c39d021ed8c95682a82ce6077ac0ab47.m3u8
+#EXTINF:-1 tvg-id="6565430c9d5ac4000822f508",Rustic Retreats
+https://jmp2.uk/plu-6565430c9d5ac4000822f508.m3u8
+#EXTINF:-1 tvg-id="1b5977c99bc753ec4564fcbb3955c1aa",Ryan Trahan
+https://jmp2.uk/rok-1b5977c99bc753ec4564fcbb3955c1aa.m3u8
+#EXTINF:-1 tvg-id="637e55347427a40007fac703",Sailor Moon
+https://jmp2.uk/plu-637e55347427a40007fac703.m3u8
+#EXTINF:-1 tvg-id="66ba53cda4ee2700083fac09",Sala de Emergencias: Historias Inéditas
+https://jmp2.uk/plu-66ba53cda4ee2700083fac09.m3u8
+#EXTINF:-1 tvg-id="99951394",Say Yes to the Dress
+https://dbrb49pjoymg4.cloudfront.net/10001/99951394/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951394&ads.xumo_streamId=99951394&ads.channelId=99951394&ads.channelName=WBDSayYestotheDress&ads.caid=WBDSayYestotheDress&ads.csid=xumo_web_WBDSayYestotheDress_ssai&ads.genre=Reality&ads._fw_content_genre=Reality&ads._fw_coppa=0&ads.xumo_contentId=4202&ads.xumo_contentName=WBDSayYestotheDress&ads.xumo_providerId=4202&ads.xumo_providerName=WBDSayYestotheDress&ads.asnw=&ads.xumo_channelName=WBDSayYestotheDress&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=f5a603f3-e319-4a0d-bbdc-76e3283919e4&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951591",Secrets of War
+https://live-content.xumo.com/4532/content/XM03AGFV65EF1Y/29666212/master.m3u8
+#EXTINF:-1 tvg-id="6ac5067030fb504db0658842",See It Now Studios True Crime
+https://jmp2.uk/plu-6ac5067030fb504db0658842.m3u8
+#EXTINF:-1 tvg-id="US3600009PP",Sesame Street
+https://jmp2.uk/stvp-US3600009PP
+#EXTINF:-1 tvg-id="USBC1000004G8",Shades of Black
+https://jmp2.uk/stvp-USBC1000004G8
+#EXTINF:-1 tvg-id="633354b63df9700007f6a1b7",Sitcom Legends
+https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
+#EXTINF:-1 tvg-id="67882c1c7b11714b795c2008",Sketchy AF
+https://jmp2.uk/plu-67882c1c7b11714b795c2008.m3u8
+#EXTINF:-1 tvg-id="fce0a9a6ddc2ab7d44ecfea7037180b3",Ski & Snowboard World Cup
+https://jmp2.uk/rok-fce0a9a6ddc2ab7d44ecfea7037180b3.m3u8
+#EXTINF:-1 tvg-id="55b285cd2665de274553d66f",Sky News
+https://jmp2.uk/plu-55b285cd2665de274553d66f.m3u8
+#EXTINF:-1 tvg-id="99951545",Space Live Powered by Sen
+https://dbrb49pjoymg4.cloudfront.net/10001/99951545/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951545&ads.xumo_streamId=99951545&ads.channelId=99951545&ads.channelName=ITVSpaceLive&ads.caid=ITVSpaceLive&ads.csid=xumo_web_ITVSpaceLive_ssai&ads.genre=IAB5,IAB15&ads._fw_content_genre=IAB5,IAB15&ads._fw_coppa=0.0&ads.xumo_contentId=4427&ads.xumo_contentName=ITVSpaceLive&ads.xumo_providerId=4427&ads.xumo_providerName=ITVSpaceLive&ads.asnw=&ads.xumo_channelName=ITVSpaceLive&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=0fdd2820-959c-480a-b965-264a32845d96&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="99951528",SparkTV: Light & Love
+https://dbrb49pjoymg4.cloudfront.net/10001/99951528/hls/playlist.m3u8?ads.xumo_channelId=99951528&ads.xumo_streamId=99951528&ads.channelId=99951528&ads.channelName=SparkTVLightLove_us&ads.caid=SparkTVLightLove&ads.csid=xumo_web_SparkTVLightLove_ssai&ads.genre=FF,Family,IAB1-5&ads._fw_content_genre=FF,Family,IAB1-5&ads._fw_coppa=0&ads.xumo_contentId=4401&ads.xumo_contentName=SparkTVLightLove&ads.xumo_providerId=4401&ads.xumo_providerName=SparkTVLightLove&ads._fw_ifa_type=&ads._fw_did=67a98c75-6707-4b6f-9f00-916f0b4cbd60&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
+#EXTINF:-1 tvg-id="99951337",Spectrum News+
+https://dbrb49pjoymg4.cloudfront.net/10001/99951337/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951337&ads.xumo_streamId=99951337&ads.channelId=99951337&ads.channelName=SpectrumNewsPlus&ads.caid=SpectrumNewsPlus&ads.csid=xumo_web_SpectrumNewsPlus_ssai&ads.genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_coppa=0&ads.xumo_contentId=4087&ads.xumo_contentName=SpectrumNewsPlus&ads.xumo_providerId=4087&ads.xumo_providerName=SpectrumNewsPlus&ads.asnw=&ads.xumo_channelName=SpectrumNewsPlus&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=1336516f-1973-4f64-bc7e-c34e8980c89a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="5c393cad2de254456f7ef8c2",Spike Outdoors
+https://jmp2.uk/plu-5c393cad2de254456f7ef8c2.m3u8
+#EXTINF:-1 tvg-id="5812bcc8237a6ff45d16c407",Spike Pluto TV
+https://jmp2.uk/plu-5812bcc8237a6ff45d16c407.m3u8
+#EXTINF:-1 tvg-id="5efbd39f8c4ce900075d7698",Star Trek
+https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8
+#EXTINF:-1 tvg-id="65c69bbfd77d450008c7ffee",Star Trek: Deep Space Nine
+https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8
+#EXTINF:-1 tvg-id="695c32671ca20bb8ca7fd8f7",Star Trek: Enterprise
+https://jmp2.uk/plu-695c32671ca20bb8ca7fd8f7.m3u8
+#EXTINF:-1 tvg-id="6675c88da1d7ad00084762cb",Star Trek: The Motion Pictures
+https://jmp2.uk/plu-6675c88da1d7ad00084762cb.m3u8
+#EXTINF:-1 tvg-id="695c32e61ca20bb8ca802eb9",Star Trek: The Next Generation
+https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8
+#EXTINF:-1 tvg-id="634dacf51d90320007fcd5fa",Star Trek: Voyager
+https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
+#EXTINF:-1 tvg-id="620bfa7df72827000703ddb1",Stargate
+https://jmp2.uk/plu-620bfa7df72827000703ddb1.m3u8
+#EXTINF:-1 tvg-id="US52000010Y",StarTalk
+https://jmp2.uk/stvp-US52000010Y
+#EXTINF:-1 tvg-id="99991300",Stash TV
+https://live-content.xumo.com/2492/content/XM0JULY21XFYG8/27646148/master.m3u8
+#EXTINF:-1 tvg-id="85cd1245cb426c4f6d1a98700b2a3ca1",Stingray Pop Mexicano 80s
+https://jmp2.uk/rok-85cd1245cb426c4f6d1a98700b2a3ca1.m3u8
+#EXTINF:-1 tvg-id="99991121",Stingray Soul Storm Christmas
+https://dbrb49pjoymg4.cloudfront.net/10001/99991121/hls/master.m3u8?ads.xumo_channelId=99991121&ads._fw_ifa_type=&ads._fw_did=cefe0519-e339-48f8-95c6-bfaec4e03710&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=StingraySoulStorm&ads.csid=xumo_web_StingraySoulStorm_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=1860&ads.xumo_contentName=StingraySoulStorm&ads.xumo_providerId=1860&ads.xumo_providerName=StingraySoulStorm&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991121&ads._fw_h_x_country=US&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="79876f8f79d0394ba8982259393e5e32",Stingray Zen Life
+https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
+#EXTINF:-1 tvg-id="be6338f82720cc9d9548acfa377a2aab",Stokes Twins
+https://jmp2.uk/rok-be6338f82720cc9d9548acfa377a2aab.m3u8
+#EXTINF:-1 tvg-id="USBD1700006T2",Storage Wars: LA
+https://jmp2.uk/stvp-USBD1700006T2
+#EXTINF:-1 tvg-id="6ad7a903a4021a92c795cced",Strangely Addicting
+https://jmp2.uk/plu-6ad7a903a4021a92c795cced.m3u8
+#EXTINF:-1 tvg-id="667f393836a2f90008fd17c0",Strawberry Shortcake and Friends
+https://jmp2.uk/plu-667f393836a2f90008fd17c0.m3u8
+#EXTINF:-1 tvg-id="649ddbfb6f29ec000874ca9e",Supermarket Sweep
+https://jmp2.uk/plu-649ddbfb6f29ec000874ca9e.m3u8
+#EXTINF:-1 tvg-id="5f24662bebe0f0000767de32",Supernatural Drama
+https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
+#EXTINF:-1 tvg-id="USBB10000058A",SURFER TV
+https://jmp2.uk/stvp-USBB10000058A
+#EXTINF:-1 tvg-id="6ad7a6a1e341f17f18909399",Survive or Die
+https://jmp2.uk/plu-6ad7a6a1e341f17f18909399.m3u8
+#EXTINF:-1 tvg-id="99951594",SWAC TV
+https://dbrb49pjoymg4.cloudfront.net/10001/99951594/hls/swacbbb.m3u8?&ads.xumo_channelId=99951594&ads.xumo_streamId=99951594&ads.channelId=99951594&ads.channelName=TripleBSWACTV&ads.caid=TripleBSWACTV&ads.csid=xumo_web_TripleBSWACTV_ssai&ads.genre=Sports,Sport,SE,SN&ads._fw_content_genre=Sports,Sport,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4535&ads.xumo_contentName=TripleBSWACTV&ads.xumo_providerId=4535&ads.xumo_providerName=TripleBSWACTV&ads.asnw=&ads.xumo_channelName=TripleBSWACTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=0e1b19d6-9d46-476f-a265-c04bcbd0189a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="8886bc5cea175ba011a228c63b22e0d5",Swerve Sports Talk
+https://jmp2.uk/rok-8886bc5cea175ba011a228c63b22e0d5.m3u8
+#EXTINF:-1 tvg-id="683df56f5195c2a60a3f5559",Swerve Women’s Sports
+https://jmp2.uk/plu-683df56f5195c2a60a3f5559.m3u8
+#EXTINF:-1 tvg-id="USBC600001QL",T2
+https://jmp2.uk/stvp-USBC600001QL
+#EXTINF:-1 tvg-id="US39000221B",Tales from the Crypt
+https://jmp2.uk/stvp-US39000221B
+#EXTINF:-1 tvg-id="68509fe882d704acfc5bacd1",Tastemade Smokehouse
+https://jmp2.uk/plu-68509fe882d704acfc5bacd1.m3u8
+#EXTINF:-1 tvg-id="US3900007ZW",Team USA TV
+https://jmp2.uk/stvp-US3900007ZW
+#EXTINF:-1 tvg-id="6127e12ed140e900077e7b6f",Teen Mom
+https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8
+#EXTINF:-1 tvg-id="6a15c9cfee864509203dd2af",Teen Wolf
+https://jmp2.uk/plu-6a15c9cfee864509203dd2af.m3u8
+#EXTINF:-1 tvg-id="ceb64d994c7756c2a8f09ace94c3e43f",Telediario Now
+https://jmp2.uk/rok-ceb64d994c7756c2a8f09ace94c3e43f.m3u8
+#EXTINF:-1 tvg-id="USBB3200016HO",Telemundo Al Día
+https://jmp2.uk/stvp-USBB3200016HO
+#EXTINF:-1 tvg-id="US800015QA",Telemundo Deportes Ahora
+https://jmp2.uk/stvp-US800015QA
+#EXTINF:-1 tvg-id="681109b688b9d85d0938c6ba",TennisChannel 2
+https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
+#EXTINF:-1 tvg-id="5d81607ab737153ea3c1c80e",The Addams Family
+https://jmp2.uk/plu-5d81607ab737153ea3c1c80e.m3u8
+#EXTINF:-1 tvg-id="5f21e8a6e2f12b000755afdb",The Amazing Race
+https://jmp2.uk/plu-5f21e8a6e2f12b000755afdb.m3u8
+#EXTINF:-1 tvg-id="60f75178e7f8aa0007e9c259",The Andy Griffith Show
+https://jmp2.uk/plu-60f75178e7f8aa0007e9c259.m3u8
+#EXTINF:-1 tvg-id="US3900008GK",The Brady Bunch
+https://jmp2.uk/stvp-US3900008GK
+#EXTINF:-1 tvg-id="5d48685da7e9f476aa8a1888",The Challenge
+https://jmp2.uk/plu-5d48685da7e9f476aa8a1888.m3u8
+#EXTINF:-1 tvg-id="US300002BE",The Curse of Oak Island
+https://jmp2.uk/stvp-US300002BE
+#EXTINF:-1 tvg-id="US1700030R0",The Daily Wire TV
+https://jmp2.uk/stvp-US1700030R0
+#EXTINF:-1 tvg-id="707e6e216be8369fb30f6960f8cf667e",The Ed Sullivan Show
+https://jmp2.uk/rok-707e6e216be8369fb30f6960f8cf667e.m3u8
+#EXTINF:-1 tvg-id="6ad7a739256eee83f133749e",The FBI
+https://jmp2.uk/plu-6ad7a739256eee83f133749e.m3u8
+#EXTINF:-1 tvg-id="6887aaade3703b7d42b64be8",The First 48 by A&E
+https://jmp2.uk/plu-6887aaade3703b7d42b64be8.m3u8
+#EXTINF:-1 tvg-id="99951607",The Great British Baking Channel
+https://d38d8jwr5u7ckx.cloudfront.net/v1/master/2235ea0b65a152869ea53a8429808cfe476767a6/test-xumo-linear-main-hlsv3-ams/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951607&ads.xumo_streamId=99951607&ads.channelId=99951607&ads.asnw=&ads.caid=BBCTheGreatBritishBakingChannel&ads.csid=xumo_web_BBCTheGreatBritishBakingChannel_ssai&ads._fw_coppa=0&ads.xumo_contentId=4561&ads.xumo_contentName=BBCTheGreatBritishBakingChannel&ads.xumo_providerId=4561&ads.xumo_providerName=BBCTheGreatBritishBakingChannel&ads.channelName=BBCTheGreatBritishBakingChannel&ads._fw_ifa_type=&ads._fw_did=45d8a4dd-58a7-4794-ac03-d1567be71862&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="US3900011JQ",The Hills/Laguna Beach
+https://jmp2.uk/stvp-US3900011JQ
+#EXTINF:-1 tvg-id="US2900014UU",The Jim Rome Show
+https://jmp2.uk/stvp-US2900014UU
+#EXTINF:-1 tvg-id="65a6dafb7bdc8d0008473c85",The Lone Ranger
+https://jmp2.uk/plu-65a6dafb7bdc8d0008473c85.m3u8
+#EXTINF:-1 tvg-id="5f7794a788d29000079d2f07",The Love Boat
+https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
+#EXTINF:-1 tvg-id="67c62ac2095aea2ec805eb34",The Martha Stewart Channel
+https://jmp2.uk/plu-67c62ac2095aea2ec805eb34.m3u8
+#EXTINF:-1 tvg-id="34b686f999ecaacfbcd91bb5195c3124",The Masked Singer
+https://jmp2.uk/rok-34b686f999ecaacfbcd91bb5195c3124.m3u8
+#EXTINF:-1 tvg-id="643f035d5a0cd50008361534",The Price Is Right
+https://jmp2.uk/plu-643f035d5a0cd50008361534.m3u8
+#EXTINF:-1 tvg-id="5f7791b8372da90007fd45e6",The Price Is Right: The Barker Era
+https://jmp2.uk/plu-5f7791b8372da90007fd45e6.m3u8
+#EXTINF:-1 tvg-id="67352ed93a61d4000881f9fa",The Twilight Zone
+https://jmp2.uk/plu-67352ed93a61d4000881f9fa.m3u8
+#EXTINF:-1 tvg-id="US700011JL",The UnXplained with William Shatner
+https://jmp2.uk/stvp-US700011JL
+#EXTINF:-1 tvg-id="99951525",The Virginian
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951525/hls/master.m3u8?ads.xumo_channelId=99951525&ads.xumo_streamId=99951525&ads.channelId=99951525&ads.asnw=169843&ads.afid=454098683&ads.sfid=24189313&ads.csid=xumo_web_NBCUTheVirginian_ssai_cro&ads._fw_content_genre=Western&ads._fw_coppa=0&ads.xumo_contentId=4358&ads.xumo_contentName=NBCUTheVirginian&ads.xumo_providerId=4358&ads.xumo_providerName=NBCUTheVirginian&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_ifa_type=&ads._fw_did=6707b78f-2d7e-4964-8a56-bb819dde13da&ads._fw_vcid2=512116:6707b78f-2d7e-4964-8a56-bb819dde13da&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumoplay
+#EXTINF:-1 tvg-id="664e640a0120f40008be4582",The Wild Wild West
+https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
+#EXTINF:-1 tvg-id="6913e381b6bf26bb6e798c13",The X-Files
+https://jmp2.uk/plu-6913e381b6bf26bb6e798c13.m3u8
+#EXTINF:-1 tvg-id="99951347",The Yorkshire Vet & Friends
+https://live-content.xumo.com/4102/content/XM0DYQEM944NAB/27069864/master.m3u8
+#EXTINF:-1 tvg-id="c7825e03df4a5bf4bdc87d65b7e3cdbb",This Old House Classic
+https://jmp2.uk/rok-c7825e03df4a5bf4bdc87d65b7e3cdbb.m3u8
+#EXTINF:-1 tvg-id="USBC1300005T6",This Old House Makers
+https://jmp2.uk/stvp-USBC1300005T6
+#EXTINF:-1 tvg-id="ccfcc3307fa908684a95bf9643b1b935",This Old House Shorts
+https://jmp2.uk/rok-ccfcc3307fa908684a95bf9643b1b935.m3u8
+#EXTINF:-1 tvg-id="5ef3977e5d773400077de284",Three's Company
+https://jmp2.uk/plu-5ef3977e5d773400077de284.m3u8
+#EXTINF:-1 tvg-id="69445a9a78c0c45b6c9aa8b9",TikTok Radio
+https://jmp2.uk/plu-69445a9a78c0c45b6c9aa8b9.m3u8
+#EXTINF:-1 tvg-id="59b722526996084038c01e1b",TNA Wrestling
+https://jmp2.uk/plu-59b722526996084038c01e1b.m3u8
+#EXTINF:-1 tvg-id="99991759",Today's Homeowner
+https://live-content.xumo.com/2559/content/XM0DYO2U2UJ47I/22622552/master.m3u8
+#EXTINF:-1 tvg-id="b015fcbafb496320954672321e746f8a",Todo Cine
+https://jmp2.uk/rok-b015fcbafb496320954672321e746f8a.m3u8
+#EXTINF:-1 tvg-id="85d65e049faebe10370660d3e1cab548",Todo Familia
+https://jmp2.uk/rok-85d65e049faebe10370660d3e1cab548.m3u8
+#EXTINF:-1 tvg-id="US370001124",Tony Robbins
+https://jmp2.uk/stvp-US370001124
+#EXTINF:-1 tvg-id="68757effdf333e336be1e49f",Tony Robbins Network
+https://jmp2.uk/plu-68757effdf333e336be1e49f.m3u8
+#EXTINF:-1 tvg-id="64d160f53c785e0008df525e",Top Rank Classics
+https://jmp2.uk/plu-64d160f53c785e0008df525e.m3u8
+#EXTINF:-1 tvg-id="6aab1ef220ec28a21adca712",Torque by History
+https://jmp2.uk/plu-6aab1ef220ec28a21adca712.m3u8
+#EXTINF:-1 tvg-id="5dae084727c8af0009fe40a4",Tosh.0
+https://jmp2.uk/plu-5dae084727c8af0009fe40a4.m3u8
+#EXTINF:-1 tvg-id="5d0c16d686454ead733d08f8",TOTALLY TURTLES
+https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
+#EXTINF:-1 tvg-id="6a2b0edf201df02a8bfea30a",Touched By An Angel
+https://jmp2.uk/plu-6a2b0edf201df02a8bfea30a.m3u8
+#EXTINF:-1 tvg-id="65c69bf23ef47d0008583967",Tough Jobs
+https://jmp2.uk/plu-65c69bf23ef47d0008583967.m3u8
+#EXTINF:-1 tvg-id="99991708",Trinity Broadcast Network
+https://d2irko5f9gt1c5.cloudfront.net/10008/99991708/hls/playlist.m3u8?ads.xumo_channelId=99991708&ads.csid=xumo_web_TrinityBroadcastingNetwork_ssai&ads._fw_app_bundle=web.xumo.com&ads.ifa_type=&ads.did=a2355ece-9616-4a5d-af29-2beb73789c82&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_app_store_url=&ads._fw_content_category=&ads.xumo_contentName=TrinityBroadcastingNetwork&ads.xumo_providerName=&ads._fw_content_language=en&ads.assetId=&ads._fw_content_genre=&ads.xumo_providerId=&ads._fw_content_rating=&ads.channelId=99991708&ads.xumo_platform=web&ads.site_id=22453
+#EXTINF:-1 tvg-id="aee4056540505e84a2196b4d2263b745",TruBlu Crime Channel
+https://jmp2.uk/rok-aee4056540505e84a2196b4d2263b745.m3u8
+#EXTINF:-1 tvg-id="bdb3cb29453a137748dfaeadae2f9d2b",TV Amor
+https://jmp2.uk/rok-bdb3cb29453a137748dfaeadae2f9d2b.m3u8
+#EXTINF:-1 tvg-id="US46000120T",TV One Crime & Justice
+https://jmp2.uk/stvp-US46000120T
+#EXTINF:-1 tvg-id="99951299",TV One CRIME & JUSTICE FAST CHANNEL
+https://dbrb49pjoymg4.cloudfront.net/10001/99951299/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951299&ads.xumo_streamId=99951299&ads.channelId=99951299&ads.channelName=TVOneCRIMEJUSTICEFASTCHANNEL&ads.caid=TVOneCRIMEJUSTICEFASTCHANNEL&ads.csid=xumo_web_TVOneCRIMEJUSTICEFASTCHANNEL_ssai&ads.genre=Documentary,Crime,DO,Entertainment,GV,SM&ads._fw_content_genre=Documentary,Crime,DO,Entertainment,GV,SM&ads._fw_coppa=0&ads.xumo_contentId=4024&ads.xumo_contentName=TVOneCRIMEJUSTICEFASTCHANNEL&ads.xumo_providerId=4024&ads.xumo_providerName=TVOneCRIMEJUSTICEFASTCHANNEL&ads.asnw=&ads.xumo_channelName=TVOneCRIMEJUSTICEFASTCHANNEL&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=31660ab3-3fd7-496a-aa3b-6de2491471fa&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="a77b94bceefad7df653d27acc05ae420",TVOAI Channel
+https://jmp2.uk/rok-a77b94bceefad7df653d27acc05ae420.m3u8
+#EXTINF:-1 tvg-id="99991147",TYT
+https://dbrb49pjoymg4.cloudfront.net/10001/99991147/hls/playlist.m3u8?ads.xumo_channelId=99991147&ads._fw_ifa_type=&ads._fw_did=2268a5c4-d700-4820-8875-b785c14abf6f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=TYT&ads.csid=xumo_web_TYT_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_rating=&ads.xumo_contentId=16&ads.xumo_contentName=TYT&ads.xumo_providerId=16&ads.xumo_providerName=TYT&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991147&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="USBA30002142",TYT Network
+https://jmp2.uk/stvp-USBA30002142
+#EXTINF:-1 tvg-id="65ea8b928145cb0008509426",UEFA Champions League
+https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8
+#EXTINF:-1 tvg-id="656542ae4261ca00082154a8",Ultimate Builds
+https://jmp2.uk/plu-656542ae4261ca00082154a8.m3u8
+#EXTINF:-1 tvg-id="US4000069ML",Una Familia de Diez
+https://jmp2.uk/stvp-US4000069ML
+#EXTINF:-1 tvg-id="US900001CX",Universe: Mysteries Solved
+https://jmp2.uk/stvp-US900001CX
+#EXTINF:-1 tvg-id="11a0e337ea9b53d4b7a9517e219d7f5b",Unspeakable
+https://jmp2.uk/rok-11a0e337ea9b53d4b7a9517e219d7f5b.m3u8
+#EXTINF:-1 tvg-id="6a8dd1d49547fd4fecc14d86",UPN Sitcoms Pluto TV
+https://jmp2.uk/plu-6a8dd1d49547fd4fecc14d86.m3u8
+#EXTINF:-1 tvg-id="US4600011ZJ",Urban TV + Movies
+https://jmp2.uk/stvp-US4600011ZJ
+#EXTINF:-1 tvg-id="99951379",Urban TV + Movies by TV One
+https://dbrb49pjoymg4.cloudfront.net/10001/99951379/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951379&ads.xumo_streamId=99951379&ads.channelId=99951379&ads.channelName=TVOneStarsandStories&ads.caid=TVOneStarsandStories&ads.csid=xumo_web_TVOneStarsandStories_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4176&ads.xumo_contentName=TVOneStarsandStories&ads.xumo_providerId=4176&ads.xumo_providerName=TVOneStarsandStories&ads.asnw=&ads.xumo_channelName=TVOneStarsandStories&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=d4084c7f-f9ca-461a-9748-9f2a711571fd&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="US200111SU",Van Helsing
+https://jmp2.uk/stvp-US200111SU
+#EXTINF:-1 tvg-id="cdfd1ee39343a406984976d2687e894d",Vas O No Vas USA
+https://jmp2.uk/rok-cdfd1ee39343a406984976d2687e894d.m3u8
+#EXTINF:-1 tvg-id="cc04d77fd589a818cd036c850b6be867",Venevisión Internacional
+https://jmp2.uk/rok-cc04d77fd589a818cd036c850b6be867.m3u8
+#EXTINF:-1 tvg-id="6334a3ffdc283500076acf92",Vevo Holiday
+https://jmp2.uk/plu-6334a3ffdc283500076acf92.m3u8
+#EXTINF:-1 tvg-id="64dab5fe35425100080e2991",Vevo Regional Mexicano
+https://jmp2.uk/plu-64dab5fe35425100080e2991.m3u8
+#EXTINF:-1 tvg-id="61d4c2817a823d00070ba53e",Vevo True School Hip-Hop
+https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
+#EXTINF:-1 tvg-id="66abefe5d2d50d00082c7d12",VH1 Queens of Reality
+https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8
+#EXTINF:-1 tvg-id="99951453",Vice Entertainment
+https://dbrb49pjoymg4.cloudfront.net/10001/99951453/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951453&ads.xumo_streamId=99951453&ads.channelId=99951453&ads.channelName=ITVVice&ads.caid=ITVVice&ads.csid=xumo_web_ITVVice_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4274&ads.xumo_contentName=ITVVice&ads.xumo_providerId=4274&ads.xumo_providerName=ITVVice&ads.asnw=&ads.xumo_channelName=ITVVice&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=4732d4c3-9df4-4e49-b6fe-980c8e5689cb&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="673249afc7626f0008c7205d",Vidas Extremas
+https://jmp2.uk/plu-673249afc7626f0008c7205d.m3u8
+#EXTINF:-1 tvg-id="99951616",Vikings
+https://d38d8jwr5u7ckx.cloudfront.net/v1/master/2235ea0b65a152869ea53a8429808cfe476767a6/test-xumo-linear-main-hlsv3-ams/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951616&ads.xumo_streamId=99951616&ads.channelId=99951616&ads.asnw=&ads.caid=MGMVikings&ads.csid=xumo_web_MGMVikings_ssai&ads._fw_coppa=0&ads.xumo_contentId=4581&ads.xumo_contentName=MGMVikings&ads.xumo_providerId=4581&ads.xumo_providerName=MGMVikings&ads.channelName=MGMVikings&ads._fw_ifa_type=&ads._fw_did=6a1dc087-7704-490e-a249-5aff8c4d56c8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="017397f76bae510a8a9800c4b94eaa40",ViX Cine Club
+https://jmp2.uk/rok-017397f76bae510a8a9800c4b94eaa40.m3u8
+#EXTINF:-1 tvg-id="USBD1700016X9",ViX Deportes 24/7
+https://jmp2.uk/stvp-USBD1700016X9
+#EXTINF:-1 tvg-id="USBC2100012EJ",ViX Grandes Parejas
+https://jmp2.uk/stvp-USBC2100012EJ
+#EXTINF:-1 tvg-id="USBC2100010OS",ViX JaJaJa
+https://jmp2.uk/stvp-USBC2100010OS
+#EXTINF:-1 tvg-id="35633f08c98857cb9e85c91eae17c0d5",ViX Lo Mejor de Liga MX
+https://jmp2.uk/rok-35633f08c98857cb9e85c91eae17c0d5.m3u8
+#EXTINF:-1 tvg-id="USBC2100011WI",ViX Villanos de Novela
+https://jmp2.uk/stvp-USBC2100011WI
+#EXTINF:-1 tvg-id="US41000060J",WAPA+
+https://jmp2.uk/stvp-US41000060J
+#EXTINF:-1 tvg-id="6532e8342cf13100083b404c",Warner Bros. TV Say Yes to the Dress
+https://jmp2.uk/plu-6532e8342cf13100083b404c.m3u8
+#EXTINF:-1 tvg-id="6532e7fa045c3d0008514ca7",Warner Bros. TV Sweet Escapes
+https://jmp2.uk/plu-6532e7fa045c3d0008514ca7.m3u8
+#EXTINF:-1 tvg-id="bf7ee95e6a905222a1d24174120cc106",WBTV News 3
+https://jmp2.uk/rok-bf7ee95e6a905222a1d24174120cc106.m3u8
+#EXTINF:-1 tvg-id="61e9af6bfbbcc6000700119b",WeatherNation Los Angeles
+https://jmp2.uk/plu-61e9af6bfbbcc6000700119b.m3u8
+#EXTINF:-1 tvg-id="6afc7b4b5db95e3dace4712e",Weeds & Nurse Jackie
+https://jmp2.uk/plu-6afc7b4b5db95e3dace4712e.m3u8
+#EXTINF:-1 tvg-id="99951433",Wendy Williams
+https://dbrb49pjoymg4.cloudfront.net/10001/99951433/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951433&ads.xumo_streamId=99951433&ads.channelId=99951433&ads.channelName=LionsgateWendyWilliams&ads.caid=LionsgateWendyWilliams&ads.csid=xumo_web_LionsgateWendyWilliams_ssai&ads.genre=Drama,Entertainment,DD,GD,GV&ads._fw_content_genre=Drama,Entertainment,DD,GD,GV&ads._fw_coppa=0&ads.xumo_contentId=4233&ads.xumo_contentName=LionsgateWendyWilliams&ads.xumo_providerId=4233&ads.xumo_providerName=LionsgateWendyWilliams&ads.asnw=&ads.xumo_channelName=LionsgateWendyWilliams&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=cd52310f-64a4-4b87-855a-7c214a7a7d04&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="5e8df4bc16e34700077e77d3",Western TV
+https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
+#EXTINF:-1 tvg-id="9995107",WFTV Orlando
+https://dbrb49pjoymg4.cloudfront.net/10001/9995107/hls/playlist.m3u8?ads.xumo_channelId=9995107&ads._fw_ifa_type=&ads._fw_did=52c9f9c6-43cf-42be-b0f3-da3912262fbf&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CoxWFTV&ads.csid=xumo_web_CoxWFTV_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3446&ads.xumo_contentName=CoxWFTV&ads.xumo_providerId=3446&ads.xumo_providerName=CoxWFTV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995107&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="9995109",WHIO Dayton
+https://dbrb49pjoymg4.cloudfront.net/10001/9995109/hls/playlist.m3u8?ads.xumo_channelId=9995109&ads._fw_ifa_type=&ads._fw_did=af5f0b9d-1aa3-44df-91a2-45b4b3b1d939&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CoxWHIO&ads.csid=xumo_web_CoxWHIO_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3449&ads.xumo_contentName=CoxWHIO&ads.xumo_providerId=3449&ads.xumo_providerName=CoxWHIO&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=9995109&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="5d48678d34ceb37d3c458a55",Wild 'N Out
+https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8
+#EXTINF:-1 tvg-id="US4500003B0",Wild West TV
+https://jmp2.uk/stvp-US4500003B0
+#EXTINF:-1 tvg-id="US700010XK",Witness to Justice
+https://jmp2.uk/stvp-US700010XK
+#EXTINF:-1 tvg-id="99951544",World's Wildest Police Videos
+https://live-content.xumo.com/4426/content/XM0DMFXXXPGVJN/28981056/master.m3u8
+#EXTINF:-1 tvg-id="99991689",WPXI Pittsburgh
+https://dbrb49pjoymg4.cloudfront.net/10001/99991689/hls/playlist.m3u8?ads.xumo_channelId=99991689&ads._fw_ifa_type=&ads._fw_did=3eb6e934-fc82-43de-9165-91496a532551&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CoxWPXI&ads.csid=xumo_web_CoxWPXI_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_rating=&ads.xumo_contentId=3451&ads.xumo_contentName=CoxWPXI&ads.xumo_providerId=3451&ads.xumo_providerName=CoxWPXI&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991689&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="99991690",WSB Atlanta
+https://dtqutq7lmcchv.cloudfront.net/10001/99991690/hls/playlist.m3u8?ads.xumo_channelId=99991690&ads._fw_ifa_type=&ads._fw_did=f3b54a2a-7f8d-483e-ac1c-c839fac8c9ea&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CoxWSB&ads.csid=xumo_web_CoxWSB_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=3452&ads.xumo_contentName=CoxWSB&ads.xumo_providerId=3452&ads.xumo_providerName=CoxWSB&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991690&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="d53b1fb8c41f574387cde82d084515ea",WSMV 4 News
+https://jmp2.uk/rok-d53b1fb8c41f574387cde82d084515ea.m3u8
+#EXTINF:-1 tvg-id="99991691",WSOC Charlotte
+https://dbrb49pjoymg4.cloudfront.net/10001/99991691/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99991691&ads._fw_ifa_type=&ads._fw_did=1c973eea-2ef5-4edc-b584-e8b87201f2b1&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=CoxWSOC&ads.csid=xumo_web_CoxWSOC_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_rating=&ads.xumo_contentId=3453&ads.xumo_contentName=CoxWSOC&ads.xumo_providerId=3453&ads.xumo_providerName=CoxWSOC&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991691&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
+#EXTINF:-1 tvg-id="US700005ID",WWE Superstar Central
+https://jmp2.uk/stvp-US700005ID
+#EXTINF:-1 tvg-id="302d8d86738c0ab83d0ca3a5e2df3492",Xena
+https://jmp2.uk/rok-302d8d86738c0ab83d0ca3a5e2df3492.m3u8
+#EXTINF:-1 tvg-id="6000a6f4c3f8550008fc9b91",Xtreme Outdoor by HISTORY
+https://jmp2.uk/plu-6000a6f4c3f8550008fc9b91.m3u8
+#EXTINF:-1 tvg-id="99991784",Xumo Free Action & Drama TV
+https://live-content.xumo.com/4377/content/XM01UPQ7ON0UUC/29211178/master.m3u8
+#EXTINF:-1 tvg-id="99991105",Xumo Free Comedy TV
+https://live-content.xumo.com/197/content/XM0RPWKNFZMRTM/26649425/master.m3u8
+#EXTINF:-1 tvg-id="99991384",Xumo Free Crime TV
+https://live-content.xumo.com/2045/content/XM02O9H59QDKYD/28359716/master.m3u8
+#EXTINF:-1 tvg-id="9995117",Xumo Free Food TV
+https://live-content.xumo.com/234/content/XM0NUQU3KBTBUN/28931115/master.m3u8
+#EXTINF:-1 tvg-id="99991639",Xumo Free Game Show TV
+https://live-content.xumo.com/2775/content/XM0I8NIXODSNL5/23320444/master.m3u8
+#EXTINF:-1 tvg-id="99991107",Xumo Free Kids TV
+https://live-content.xumo.com/1854/content/XM0WZLN0UTMUO1/26765733/master.m3u8
+#EXTINF:-1 tvg-id="99951218",Xumo Free Nature & Wildlife TV
+https://live-content.xumo.com/3878/content/XM079B6SG32P7A/27513420/master.m3u8
+#EXTINF:-1 tvg-id="99991364",Xumo Free Reality TV
+https://live-content.xumo.com/4266/content/XM0CJ0HKT4TOOT/28055078/master.m3u8
+#EXTINF:-1 tvg-id="99991111",Xumo Free Travel & Lifestyle TV
+https://live-content.xumo.com/2487/content/XM018GT1RPY62T/23934917/master.m3u8
+#EXTINF:-1 tvg-id="b953c51bbdf5866b3816740c3da7c124",Xumo Her Movies
+https://jmp2.uk/rok-b953c51bbdf5866b3816740c3da7c124.m3u8
+#EXTINF:-1 tvg-id="56171fafada51f8004c4b40f",Y2Kids TV
+https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8
+#EXTINF:-1 tvg-id="US3200012O8",Yahoo! Sports Network
+https://jmp2.uk/stvp-US3200012O8
+#EXTINF:-1 tvg-id="5d14fc31252d35decbc4080b",Yo! MTV
+https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
+#EXTINF:-1 tvg-id="6c1c4deca59efc32a30d32244eafffac",Zona Investigación
+https://jmp2.uk/rok-6c1c4deca59efc32a30d32244eafffac.m3u8
+#EXTINF:-1 tvg-id="US270000298",¿Qué Culpa Tiene Fatmagül?
+https://jmp2.uk/stvp-US270000298
+#EXTINF:-1 tvg-id="GB2600017PX",100% Christmas - Rakuten TV
+https://jmp2.uk/stvp-GB2600017PX
+#EXTINF:-1 tvg-id="5d2c571faeb3e2738ae27933",5 Cops
+https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
+#EXTINF:-1 tvg-id="63c1384e829c850007922ca4",5 Emergency Rescue
+https://jmp2.uk/plu-63c1384e829c850007922ca4.m3u8
+#EXTINF:-1 tvg-id="5ddf901280e3550009139c86",5 Exploring Britain
+https://jmp2.uk/plu-5ddf901280e3550009139c86.m3u8
+#EXTINF:-1 tvg-id="656df2849d5ac400083be647",5 Trucking Hell
+https://jmp2.uk/plu-656df2849d5ac400083be647.m3u8
+#EXTINF:-1 tvg-id="GB3200010G3",5-Minute Crafts
+https://jmp2.uk/stvp-GB3200010G3
+#EXTINF:-1 tvg-id="GB1800002FA",8 Out Of 10 Cats
+https://jmp2.uk/stvp-GB1800002FA
+#EXTINF:-1 tvg-id="GB60000381",A New Life In The Sun
+https://jmp2.uk/stvp-GB60000381
+#EXTINF:-1 tvg-id="GB2600015OS",Action Movies - Rakuten TV
+https://jmp2.uk/stvp-GB2600015OS
+#EXTINF:-1 tvg-id="66ba1f16cd0d3100086dcf22",Alien Files Unsealed
+https://jmp2.uk/plu-66ba1f16cd0d3100086dcf22.m3u8
+#EXTINF:-1 tvg-id="GB29000089Y",AMC Cupid
+https://jmp2.uk/stvp-GB29000089Y
+#EXTINF:-1 tvg-id="682456eb31bbd3e002d8c06b",AMC Reality
+https://jmp2.uk/plu-682456eb31bbd3e002d8c06b.m3u8
+#EXTINF:-1 tvg-id="GBBC2300001X5",American Idol
+https://jmp2.uk/stvp-GBBC2300001X5
+#EXTINF:-1 tvg-id="62ac50e92c48f900071444c9",Auction Hunters
+https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8
+#EXTINF:-1 tvg-id="656df599c0fc8800089c75ab",Avatar
+https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
+#EXTINF:-1 tvg-id="611f85396abc84000738417b",Beyond Belief: Fact or Fiction
+https://jmp2.uk/plu-611f85396abc84000738417b.m3u8
+#EXTINF:-1 tvg-id="63d91cc58795f30008678e9d",Bloodline Detectives
+https://jmp2.uk/plu-63d91cc58795f30008678e9d.m3u8
+#EXTINF:-1 tvg-id="660be37e7bcd860008793a6a",Bondi Rescue
+https://jmp2.uk/plu-660be37e7bcd860008793a6a.m3u8
+#EXTINF:-1 tvg-id="GBBD4100006KV",Born to Kill
+https://jmp2.uk/stvp-GBBD4100006KV
+#EXTINF:-1 tvg-id="65031534d545e9000881ed10",British Screen Classics
+https://jmp2.uk/plu-65031534d545e9000881ed10.m3u8
+#EXTINF:-1 tvg-id="6960c5a906d76f50db2816dc",Cagney & Lacey
+https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
+#EXTINF:-1 tvg-id="625eaebc2a73a00007d3f855",Catfish
+https://jmp2.uk/plu-625eaebc2a73a00007d3f855.m3u8
+#EXTINF:-1 tvg-id="68c8202f5ec82769fdfcd0a2",Chaos on Cam
+https://jmp2.uk/plu-68c8202f5ec82769fdfcd0a2.m3u8
+#EXTINF:-1 tvg-id="GB17000066A",CJ ENM K-Reality
+https://jmp2.uk/stvp-GB17000066A
+#EXTINF:-1 tvg-id="GB2600020OP",Comedy Movies - Rakuten TV
+https://jmp2.uk/stvp-GB2600020OP
+#EXTINF:-1 tvg-id="GB2500002K0",Cool Summer Channel
+https://jmp2.uk/stvp-GB2500002K0
+#EXTINF:-1 tvg-id="GB3700008XB",Cops & Docs
+https://jmp2.uk/stvp-GB3700008XB
+#EXTINF:-1 tvg-id="667d664815f35c00089489bf",Corner Gas
+https://jmp2.uk/plu-667d664815f35c00089489bf.m3u8
+#EXTINF:-1 tvg-id="66ba1e23d2d50d00084a1e57",Crimes That Shook Britain
+https://jmp2.uk/plu-66ba1e23d2d50d00084a1e57.m3u8
+#EXTINF:-1 tvg-id="650315163a0d700008bb07f8",Criminal Confessions
+https://jmp2.uk/plu-650315163a0d700008bb07f8.m3u8
+#EXTINF:-1 tvg-id="6304f8d5ffb61000071ab478",CSI: Crime Scene Investigation
+https://jmp2.uk/plu-6304f8d5ffb61000071ab478.m3u8
+#EXTINF:-1 tvg-id="68b5a7b69ac85c428f54c441",Curzon
+https://jmp2.uk/plu-68b5a7b69ac85c428f54c441.m3u8
+#EXTINF:-1 tvg-id="GB3900004ZS",Deadliest Roads
+https://jmp2.uk/stvp-GB3900004ZS
+#EXTINF:-1 tvg-id="GB4900001NW",Deadly Women: powered by Banijay
+https://jmp2.uk/stvp-GB4900001NW
+#EXTINF:-1 tvg-id="69c6a93486431735d974bc2a",Deal Masters
+https://jmp2.uk/plu-69c6a93486431735d974bc2a.m3u8
+#EXTINF:-1 tvg-id="GBBB38000068U",Deal or No Deal US
+https://jmp2.uk/stvp-GBBB38000068U
+#EXTINF:-1 tvg-id="GBBD3000004VR",Def Jam
+https://jmp2.uk/stvp-GBBD3000004VR
+#EXTINF:-1 tvg-id="GB900005KI",Demand Drama
+https://jmp2.uk/stvp-GB900005KI
+#EXTINF:-1 tvg-id="GB2400008GK",Dennis and Gnasher
+https://jmp2.uk/stvp-GB2400008GK
+#EXTINF:-1 tvg-id="69d51f98fcb9bf5e303ca0c1",Dinner Date
+https://jmp2.uk/plu-69d51f98fcb9bf5e303ca0c1.m3u8
+#EXTINF:-1 tvg-id="5f6b535a278bfe000799484a",Dog The Bounty Hunter
+https://jmp2.uk/plu-5f6b535a278bfe000799484a.m3u8
+#EXTINF:-1 tvg-id="GB2600012R3",Drama Movies - Rakuten TV
+https://jmp2.uk/stvp-GB2600012R3
+#EXTINF:-1 tvg-id="GBBD3200001E2",Earth Touch
+https://jmp2.uk/stvp-GBBD3200001E2
+#EXTINF:-1 tvg-id="66f1331f9409630008077623",Earth: Final Conflict
+https://jmp2.uk/plu-66f1331f9409630008077623.m3u8
+#EXTINF:-1 tvg-id="GB700007MV",ELEVN
+https://jmp2.uk/stvp-GB700007MV
+#EXTINF:-1 tvg-id="GB500006EX",Escape to the Country
+https://jmp2.uk/stvp-GB500006EX
+#EXTINF:-1 tvg-id="64c37e47dac71b000809abab",Evidence of Evil
+https://jmp2.uk/plu-64c37e47dac71b000809abab.m3u8
+#EXTINF:-1 tvg-id="680bb31c56ff83bcd685d64e",Farscape
+https://jmp2.uk/plu-680bb31c56ff83bcd685d64e.m3u8
+#EXTINF:-1 tvg-id="GBBC400000345",Festive Hub
+https://jmp2.uk/stvp-GBBC400000345
+#EXTINF:-1 tvg-id="5bd8282253ed2c6334ea10fa",Fireplace
+https://jmp2.uk/plu-5bd8282253ed2c6334ea10fa.m3u8
+#EXTINF:-1 tvg-id="66a10eacfe11e500084c6925",Flashpoint
+https://jmp2.uk/plu-66a10eacfe11e500084c6925.m3u8
+#EXTINF:-1 tvg-id="GBBD1100002L5",FRANCE 24 FAST
+https://jmp2.uk/stvp-GBBD1100002L5
+#EXTINF:-1 tvg-id="65c4960d11ced7000812c433",Geordie Shore
+https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8
+#EXTINF:-1 tvg-id="GB2200002CC",GFN Football
+https://jmp2.uk/stvp-GB2200002CC
+#EXTINF:-1 tvg-id="66ba1e4446762a000855cd87",Girlfriends
+https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8
+#EXTINF:-1 tvg-id="GB4000015BP",Graveyard Carz
+https://jmp2.uk/stvp-GB4000015BP
+#EXTINF:-1 tvg-id="GBBC900008L9",Great! Christmas
+https://jmp2.uk/stvp-GBBC900008L9
+#EXTINF:-1 tvg-id="GB1500004BF",Happy Place with Fearne Cotton
+https://jmp2.uk/stvp-GB1500004BF
+#EXTINF:-1 tvg-id="68503d3bc692373f0158c43f",Hawaii Five-O
+https://jmp2.uk/plu-68503d3bc692373f0158c43f.m3u8
+#EXTINF:-1 tvg-id="GB500001HY",Highway Thru Hell : Powered by Banijay
+https://jmp2.uk/stvp-GB500001HY
+#EXTINF:-1 tvg-id="65819fc1b9adc4000813f37d",History Hunters
+https://jmp2.uk/plu-65819fc1b9adc4000813f37d.m3u8
+#EXTINF:-1 tvg-id="GB12000052F",Icon Film Channel
+https://jmp2.uk/stvp-GB12000052F
+#EXTINF:-1 tvg-id="686fc8fe1889b4ad04604704",Icons Unearthed+
+https://jmp2.uk/plu-686fc8fe1889b4ad04604704.m3u8
+#EXTINF:-1 tvg-id="GB400003BM",INTRAVEL
+https://jmp2.uk/stvp-GB400003BM
+#EXTINF:-1 tvg-id="63808f6ab313900007c5b1fa",It's a Wonderful Life
+https://jmp2.uk/plu-63808f6ab313900007c5b1fa.m3u8
+#EXTINF:-1 tvg-id="GBBD50000084W",Jack Hanna
+https://jmp2.uk/stvp-GBBD50000084W
+#EXTINF:-1 tvg-id="660e5dc60cd4630008f6198a",JAG
+https://jmp2.uk/plu-660e5dc60cd4630008f6198a.m3u8
+#EXTINF:-1 tvg-id="GB3700013W3",Jamie Vardy's Having a Party
+https://jmp2.uk/stvp-GB3700013W3
+#EXTINF:-1 tvg-id="GB1500005UP",Joe Media
+https://jmp2.uk/stvp-GB1500005UP
+#EXTINF:-1 tvg-id="GB340000289",Ketchup Girl Power
+https://jmp2.uk/stvp-GB340000289
+#EXTINF:-1 tvg-id="GB3400003A9",Ketchup Junior
+https://jmp2.uk/stvp-GB3400003A9
+#EXTINF:-1 tvg-id="GB2000007ID",LADbible
+https://jmp2.uk/stvp-GB2000007ID
+#EXTINF:-1 tvg-id="GB37000067A",Lifetime Movies
+https://jmp2.uk/stvp-GB37000067A
+#EXTINF:-1 tvg-id="GB430000144",LooLoo Kids
+https://jmp2.uk/stvp-GB430000144
+#EXTINF:-1 tvg-id="6824563bfaaa60cd7deff5ad",Love After Lock Up
+https://jmp2.uk/plu-6824563bfaaa60cd7deff5ad.m3u8
+#EXTINF:-1 tvg-id="68503d585965a2fd49fc2f0b",MacGyver
+https://jmp2.uk/plu-68503d585965a2fd49fc2f0b.m3u8
+#EXTINF:-1 tvg-id="GB17000096A",Manchester City
+https://jmp2.uk/stvp-GB17000096A
+#EXTINF:-1 tvg-id="GB22000040Z",Masha & the Bear
+https://jmp2.uk/stvp-GB22000040Z
+#EXTINF:-1 tvg-id="GBBD25000019N",Masterchef UK: 'Powered by Banijay'
+https://jmp2.uk/stvp-GBBD25000019N
+#EXTINF:-1 tvg-id="GB2400013F6",Maya The Bee
+https://jmp2.uk/stvp-GB2400013F6
+#EXTINF:-1 tvg-id="6852811933a52de120f8b89d",Mayday Air Disaster
+https://jmp2.uk/plu-6852811933a52de120f8b89d.m3u8
+#EXTINF:-1 tvg-id="68d113f9184f1a0620c8101c",Medical Detectives
+https://jmp2.uk/plu-68d113f9184f1a0620c8101c.m3u8
+#EXTINF:-1 tvg-id="691b453846ca5e6d1665f03b",Meet Marry Murder
+https://jmp2.uk/plu-691b453846ca5e6d1665f03b.m3u8
+#EXTINF:-1 tvg-id="67063e78b2ffb10008195d08",MODUS Super Series Darts
+https://jmp2.uk/plu-67063e78b2ffb10008195d08.m3u8
+#EXTINF:-1 tvg-id="68e3c18130ee729844af1fca",Monkey
+https://jmp2.uk/plu-68e3c18130ee729844af1fca.m3u8
+#EXTINF:-1 tvg-id="639b558c73423d00071ce624",More TV Crime
+https://jmp2.uk/plu-639b558c73423d00071ce624.m3u8
+#EXTINF:-1 tvg-id="68e3bffe1cfcd7541d59090f",Most Haunted: Unseen
+https://jmp2.uk/plu-68e3bffe1cfcd7541d59090f.m3u8
+#EXTINF:-1 tvg-id="GBBA1500006H6",MotorRacing
+https://jmp2.uk/stvp-GBBA1500006H6
+#EXTINF:-1 tvg-id="69038c2ee0e0c5f8208c033a",Murdertown
+https://jmp2.uk/plu-69038c2ee0e0c5f8208c033a.m3u8
+#EXTINF:-1 tvg-id="GB1700007PK",NEW K-MOVIES
+https://jmp2.uk/stvp-GB1700007PK
+#EXTINF:-1 tvg-id="615af74dfe3d8e0007524511",On The Case
+https://jmp2.uk/plu-615af74dfe3d8e0007524511.m3u8
+#EXTINF:-1 tvg-id="GB4700003NV",Padel Time TV
+https://jmp2.uk/stvp-GB4700003NV
+#EXTINF:-1 tvg-id="60804d85858bd00007c5d591",Paranormal State
+https://jmp2.uk/plu-60804d85858bd00007c5d591.m3u8
+#EXTINF:-1 tvg-id="66d717d2abec540008ba7ec4",Pluto TV 80's Action
+https://jmp2.uk/plu-66d717d2abec540008ba7ec4.m3u8
+#EXTINF:-1 tvg-id="6462190b7cb4b1000862dd60",Pluto TV Alien Invasion
+https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8
+#EXTINF:-1 tvg-id="692ebafce72f03e07e7df985",Pluto TV American True Crime
+https://jmp2.uk/plu-692ebafce72f03e07e7df985.m3u8
+#EXTINF:-1 tvg-id="5ddf8ea0d000120009bcad83",Pluto TV Animals
+https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8
+#EXTINF:-1 tvg-id="612f761008a9e50007984ba0",Pluto TV Animation
+https://jmp2.uk/plu-612f761008a9e50007984ba0.m3u8
+#EXTINF:-1 tvg-id="625e8cb585ef320007806caf",Pluto TV Britain at War
+https://jmp2.uk/plu-625e8cb585ef320007806caf.m3u8
+#EXTINF:-1 tvg-id="5d134a74ca91eedee1630faa",Pluto TV Classic TV
+https://jmp2.uk/plu-5d134a74ca91eedee1630faa.m3u8
+#EXTINF:-1 tvg-id="5c363c2411c5ca053f198f97",Pluto TV Comedy Movies
+https://jmp2.uk/plu-5c363c2411c5ca053f198f97.m3u8
+#EXTINF:-1 tvg-id="5d4ae94ef1a1bbb350ca41bb",Pluto TV Conspiracy
+https://jmp2.uk/plu-5d4ae94ef1a1bbb350ca41bb.m3u8
+#EXTINF:-1 tvg-id="5d767790d0438aceb41d03ae",Pluto TV Crime
+https://jmp2.uk/plu-5d767790d0438aceb41d03ae.m3u8
+#EXTINF:-1 tvg-id="6a300571cdfd39da91df9159",Pluto TV Crime Thrillers
+https://jmp2.uk/plu-6a300571cdfd39da91df9159.m3u8
+#EXTINF:-1 tvg-id="5dc3fc6b9133f500099c7d98",Pluto TV Family Movie Club
+https://jmp2.uk/plu-5dc3fc6b9133f500099c7d98.m3u8
+#EXTINF:-1 tvg-id="685041d936c9361b1921c26c",Pluto TV Fantasy & Horror
+https://jmp2.uk/plu-685041d936c9361b1921c26c.m3u8
+#EXTINF:-1 tvg-id="63808dc806aa4700075f319a",Pluto TV Investigation
+https://jmp2.uk/plu-63808dc806aa4700075f319a.m3u8
+#EXTINF:-1 tvg-id="5ad8d54be738977e2c310940",Pluto TV Kids
+https://jmp2.uk/plu-5ad8d54be738977e2c310940.m3u8
+#EXTINF:-1 tvg-id="6a6a16539547fd4fec08fa33",Pluto TV More 80's Action
+https://jmp2.uk/plu-6a6a16539547fd4fec08fa33.m3u8
+#EXTINF:-1 tvg-id="5ad8d3a31b95267e225e4e09",Pluto TV Movies
+https://jmp2.uk/plu-5ad8d3a31b95267e225e4e09.m3u8
+#EXTINF:-1 tvg-id="65a7b0814a10d800085ff2df",Pluto TV PetrolHeads
+https://jmp2.uk/plu-65a7b0814a10d800085ff2df.m3u8
+#EXTINF:-1 tvg-id="5c5c2b9d8002db3c3e0b1c6d",Pluto TV Retro Toons
+https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8
+#EXTINF:-1 tvg-id="619247c34a270700077c8415",Pluto TV Sci-fi Series
+https://jmp2.uk/plu-619247c34a270700077c8415.m3u8
+#EXTINF:-1 tvg-id="5dc2c00abfed110009d97243",Pluto TV Sherlock
+https://jmp2.uk/plu-5dc2c00abfed110009d97243.m3u8
+#EXTINF:-1 tvg-id="62f53dc6ee9a0400071dc22b",Pluto TV Sitcoms
+https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8
+#EXTINF:-1 tvg-id="655b7cbb2c46f300086f0afa",Pluto TV Snooker 900
+https://jmp2.uk/plu-655b7cbb2c46f300086f0afa.m3u8
+#EXTINF:-1 tvg-id="5dbc2f98777f2e0009934ae7",Pluto TV Space
+https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8
+#EXTINF:-1 tvg-id="5d7677fa2ec536ce1d587eeb",Pluto TV Sports
+https://jmp2.uk/plu-5d7677fa2ec536ce1d587eeb.m3u8
+#EXTINF:-1 tvg-id="600acaff5f2d6e000745effb",Pluto TV Tough Jobs
+https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
+#EXTINF:-1 tvg-id="GB700004ET",Pocoyo
+https://jmp2.uk/stvp-GB700004ET
+#EXTINF:-1 tvg-id="GBBD2500002QC",Pointless UK: 'Powered by Banijay'
+https://jmp2.uk/stvp-GBBD2500002QC
+#EXTINF:-1 tvg-id="GB120000761",Quantum Makers
+https://jmp2.uk/stvp-GB120000761
+#EXTINF:-1 tvg-id="GBBD230000420",Rabbids Invasion
+https://jmp2.uk/stvp-GBBD230000420
+#EXTINF:-1 tvg-id="GB4200009EC",Racing TV Play
+https://jmp2.uk/stvp-GB4200009EC
+#EXTINF:-1 tvg-id="GB51000026A",Rally.TV FAST+
+https://jmp2.uk/stvp-GB51000026A
+#EXTINF:-1 tvg-id="GB2600021LP",Reality - Rakuten TV
+https://jmp2.uk/stvp-GB2600021LP
+#EXTINF:-1 tvg-id="GB2400012R9",Red Rock
+https://jmp2.uk/stvp-GB2400012R9
+#EXTINF:-1 tvg-id="68e3b6112baff9f069d02540",Relic Hunter
+https://jmp2.uk/plu-68e3b6112baff9f069d02540.m3u8
+#EXTINF:-1 tvg-id="682453731295f98347e92da8",River Monsters
+https://jmp2.uk/plu-682453731295f98347e92da8.m3u8
+#EXTINF:-1 tvg-id="GB2600014LQ",Romance Movies - Rakuten TV
+https://jmp2.uk/stvp-GB2600014LQ
+#EXTINF:-1 tvg-id="63fe2ec4dff38e000835f786",Rookie Blue
+https://jmp2.uk/plu-63fe2ec4dff38e000835f786.m3u8
+#EXTINF:-1 tvg-id="66275fd09e68c200089e0335",Rules Of Engagement
+https://jmp2.uk/plu-66275fd09e68c200089e0335.m3u8
+#EXTINF:-1 tvg-id="66276091cee0d900085fe053",Sabrina The Teenage Witch
+https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8
+#EXTINF:-1 tvg-id="6a3a463fd7a42182ccd2d0b1",Sam and Colby
+https://jmp2.uk/plu-6a3a463fd7a42182ccd2d0b1.m3u8
+#EXTINF:-1 tvg-id="GB1200017W3",Saturday Kitchen
+https://jmp2.uk/stvp-GB1200017W3
+#EXTINF:-1 tvg-id="GB2600013BO",Sci-Fi - Rakuten TV
+https://jmp2.uk/stvp-GB2600013BO
+#EXTINF:-1 tvg-id="GB3600006ZA",Scottish Professional Football League
+https://jmp2.uk/stvp-GB3600006ZA
+#EXTINF:-1 tvg-id="6a5646b29958da78eaa083bd",Sea Patrol
+https://jmp2.uk/plu-6a5646b29958da78eaa083bd.m3u8
+#EXTINF:-1 tvg-id="5e9ed47c26ebb000074af566",Sensing Murder
+https://jmp2.uk/plu-5e9ed47c26ebb000074af566.m3u8
+#EXTINF:-1 tvg-id="6695294632e25300084bb61b",Sister Sister
+https://jmp2.uk/plu-6695294632e25300084bb61b.m3u8
+#EXTINF:-1 tvg-id="64edf6eaa7ec0d000812f58c",South Park
+https://jmp2.uk/plu-64edf6eaa7ec0d000812f58c.m3u8
+#EXTINF:-1 tvg-id="GBAJ400042T1",Sparkle Movies
+https://jmp2.uk/stvp-GBAJ400042T1
+#EXTINF:-1 tvg-id="GBBD5100001HL",SuperToons TV
+https://jmp2.uk/stvp-GBBD5100001HL
+#EXTINF:-1 tvg-id="6850408053d981d1fdb01696",Taxi
+https://jmp2.uk/plu-6850408053d981d1fdb01696.m3u8
+#EXTINF:-1 tvg-id="69c3c6c912e978ee49277dc7",That's 60s
+https://jmp2.uk/plu-69c3c6c912e978ee49277dc7.m3u8
+#EXTINF:-1 tvg-id="64c37e710e086a0009e824ab",That's Christmas
+https://jmp2.uk/plu-64c37e710e086a0009e824ab.m3u8
+#EXTINF:-1 tvg-id="GB2800010MI",The Chase
+https://jmp2.uk/stvp-GB2800010MI
+#EXTINF:-1 tvg-id="GB1100001EB",The Diary Of A CEO
+https://jmp2.uk/stvp-GB1100001EB
+#EXTINF:-1 tvg-id="GB200000940",The Hotel Inspector
+https://jmp2.uk/stvp-GB200000940
+#EXTINF:-1 tvg-id="GB3600002EB",The Osbournes
+https://jmp2.uk/stvp-GB3600002EB
+#EXTINF:-1 tvg-id="68b5a97fc8ef6afa31138718",The Smurfs
+https://jmp2.uk/plu-68b5a97fc8ef6afa31138718.m3u8
+#EXTINF:-1 tvg-id="GB28000118O",The Voice Global
+https://jmp2.uk/stvp-GB28000118O
+#EXTINF:-1 tvg-id="GB4100003VP",Thrillers - Rakuten TV
+https://jmp2.uk/stvp-GB4100003VP
+#EXTINF:-1 tvg-id="GB2300002AI",Tipping Point
+https://jmp2.uk/stvp-GB2300002AI
+#EXTINF:-1 tvg-id="GB2600018PD",Top Movies - Rakuten TV
+https://jmp2.uk/stvp-GB2600018PD
+#EXTINF:-1 tvg-id="GB1500006PK",Trevor Noah
+https://jmp2.uk/stvp-GB1500006PK
+#EXTINF:-1 tvg-id="6304fb268bd95300072d2198",True Crime UK
+https://jmp2.uk/plu-6304fb268bd95300072d2198.m3u8
+#EXTINF:-1 tvg-id="GBBD3100003J5",U&Laughs
+https://jmp2.uk/stvp-GBBD3100003J5
+#EXTINF:-1 tvg-id="GBBD3100002NU",U&Real Heroes
+https://jmp2.uk/stvp-GBBD3100002NU
+#EXTINF:-1 tvg-id="GBBD3100004OI",U&The Past
+https://jmp2.uk/stvp-GBBD3100004OI
+#EXTINF:-1 tvg-id="GBBD3100001A8",U&Transport
+https://jmp2.uk/stvp-GBBD3100001A8
+#EXTINF:-1 tvg-id="68e3c37c19f32ffa27bae948",Unsolved Mysteries with Dennis Farina
+https://jmp2.uk/plu-68e3c37c19f32ffa27bae948.m3u8
+#EXTINF:-1 tvg-id="GBBD1900009UD",Vevo '70s & '80s
+https://jmp2.uk/stvp-GBBD1900009UD
+#EXTINF:-1 tvg-id="GBBC2100002HP",Vevo '90s & '00s
+https://jmp2.uk/stvp-GBBC2100002HP
+#EXTINF:-1 tvg-id="GB36000101C",Vevo Christmas
+https://jmp2.uk/stvp-GB36000101C
+#EXTINF:-1 tvg-id="GBBD2300001C0",Vevo Hip Hop & R&B
+https://jmp2.uk/stvp-GBBD2300001C0
+#EXTINF:-1 tvg-id="GB3400001ND",Video Game Heroes
+https://jmp2.uk/stvp-GB3400001ND
+#EXTINF:-1 tvg-id="GBBA3300050RG",wedo movies
+https://jmp2.uk/stvp-GBBA3300050RG
+#EXTINF:-1 tvg-id="GB3100002NB",Wheels & Steel
+https://jmp2.uk/stvp-GB3100002NB
+#EXTINF:-1 tvg-id="60817936fd2d70000763d2b2",Wild at Heart
+https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8
+#EXTINF:-1 tvg-id="GBBB5000002PL",Wild Planet
+https://jmp2.uk/stvp-GBBB5000002PL
+#EXTINF:-1 tvg-id="GBBD3000001QB",Wipeout Xtra Powered by Banijay
+https://jmp2.uk/stvp-GBBD3000001QB
+#EXTINF:-1 tvg-id="6319ee0cf78bb10007ee5e6b",World War TV
+https://jmp2.uk/plu-6319ee0cf78bb10007ee5e6b.m3u8
+#EXTINF:-1 tvg-id="68c820525ec82769fdfcd104",Wrestling Legends TV
+https://jmp2.uk/plu-68c820525ec82769fdfcd104.m3u8
+#EXTINF:-1 tvg-id="GB2000016YM",Your Sports News
+https://jmp2.uk/stvp-GB2000016YM
+#EXTINF:-1 tvg-id="GBBD1100013BJ",Zee One
+https://jmp2.uk/stvp-GBBD1100013BJ
