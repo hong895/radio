@@ -4179,3 +4179,7 @@ https://lotus.stingray.com/manifest/ose-232ads-montreal/samsungtvplus/master.m3u
 https://littonjackhannah-samsungca.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV5",CCTV5备用
 http://gmxw.7766.org:808/hls/93/index.m3u8
+#EXTINF:-1,Golf Channel (Czech)
+https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
+#EXTINF:-1,V Sport Golf
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
