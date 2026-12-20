@@ -197,3 +197,5 @@ http://173.208.212.130:8181/720p/dfws.m3u8
 http://124.88.73.78:8901/东方卫视4K?cors
 #EXTINF:-1,天津卫视
 http://173.208.212.130:8181/720p/tjws.m3u8
+#EXTINF:-1,重庆卫视
+http://61.136.172.236:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
