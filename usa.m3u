@@ -4109,3 +4109,5 @@ https://jmp2.uk/plu-6319ee0cf78bb10007ee5e6b.m3u8
 https://jmp2.uk/plu-68c820525ec82769fdfcd104.m3u8
 #EXTINF:-1 tvg-id="GBBD1100013BJ",Zee One
 https://jmp2.uk/stvp-GBBD1100013BJ
+#EXTINF:-1,PBS
+https://pbs.lls.cdn.pbs.org/est/index.m3u8

@@ -12,7 +12,8 @@
 
 ## 电视
 
-- [all.m3u](https://raw.githubusercontent.com/hong895/radio/main/all.m3u) — 全部电视合集（3042 个台）
+- [main.m3u](https://raw.githubusercontent.com/hong895/radio/main/main.m3u) — 精选主流台（17 国，284 个台，按国家分组）
+- [all.m3u](https://raw.githubusercontent.com/hong895/radio/main/all.m3u) — 全部电视合集（3066 个台）
 - [taiwan.m3u](https://raw.githubusercontent.com/hong895/radio/main/taiwan.m3u) — 台湾
 - [hongkong.m3u](https://raw.githubusercontent.com/hong895/radio/main/hongkong.m3u) — 香港
 - [macau.m3u](https://raw.githubusercontent.com/hong895/radio/main/macau.m3u) — 澳门
@@ -25,5 +26,4 @@
 - [kids.m3u](https://raw.githubusercontent.com/hong895/radio/main/kids.m3u) — 儿童
 - [golf.m3u](https://raw.githubusercontent.com/hong895/radio/main/golf.m3u) — 高尔夫
 - [five-countries.m3u](https://raw.githubusercontent.com/hong895/radio/main/five-countries.m3u) — 五国合集（美国、加拿大、英国、澳洲、新西兰，900 个台，23 个分组，每 3 天自动检查更新）
-- [world.m3u](https://raw.githubusercontent.com/hong895/radio/main/world.m3u) — 世界各国（主要国家 17 国，3975 个台，按国家分组）
-- [main.m3u](https://raw.githubusercontent.com/hong895/radio/main/main.m3u) — 精选主流台（17 国，每国只留主流台，469 个台，按国家分组）
+- [world.m3u](https://raw.githubusercontent.com/hong895/radio/main/world.m3u) — 世界各国（主要国家 17 国，4026 个台，按国家分组）

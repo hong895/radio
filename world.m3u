@@ -7949,3 +7949,105 @@ https://jmp2.uk/stvp-KRBD26000011V
 https://jmp2.uk/stvp-KRBC4100001LY
 #EXTINF:-1 tvg-id="KRBB5000364M" group-title="韩国",초록뱀미디어 K-STAR 골프
 https://jmp2.uk/stvp-KRBB5000364M
+#EXTINF:-1 group-title="中国",CCTV-1
+http://173.208.212.130:8181/720p/cctv1.m3u8
+#EXTINF:-1 tvg-id="CCTV2" group-title="中国",CCTV-2
+http://173.208.212.130:8181/720p/cctv2.m3u8
+#EXTINF:-1 tvg-id="CCTV5+" group-title="中国",CCTV-5+
+http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
+#EXTINF:-1 group-title="台湾",HBO Asia
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
+#EXTINF:-1 tvg-id="NHKGeneralTV.jp" group-title="日本",NHK総合
+https://nhk4.mov3.co/hls/nhk.m3u8
+#EXTINF:-1 tvg-id="NipponTV.jp@JOAXDTV" group-title="日本",日本テレビ (NTV)
+https://ntv5.mov3.co/hls/ntv.m3u8
+#EXTINF:-1 tvg-id="TBS.jp" group-title="日本",TBSテレビ
+https://tbs5.mov3.co/hls/tbs.m3u8
+#EXTINF:-1 tvg-id="FujiTV.jp@JOCXDTV" group-title="日本",フジテレビ
+https://fujitv4.mov3.co/hls/fujitv.m3u8
+#EXTINF:-1 tvg-id="TVAsahi.jp@JOEXDTV" group-title="日本",テレビ朝日
+https://tvasahi.mov3.co/hls/tvasahi.m3u8
+#EXTINF:-1 tvg-id="TVTokyo.jp@JOTXDTV" group-title="日本",テレビ東京
+https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+#EXTINF:-1 tvg-id="NHKWorldPremium.jp@SD" group-title="日本",NHK World Premium
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-id="NHK World-Japan" group-title="日本",NHK World-Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="ChannelA.kr@SD" group-title="韩国",Channel A
+http://channelalive.ktcdn.co.kr/chalivepc/_definst_/atv2/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" group-title="韩国",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KBSWorld.kr@SD" group-title="韩国",KBS World
+http://31.148.48.15/KBS_World/index.m3u8
+#EXTINF:-1 tvg-id="phoenix.de@HD" group-title="德国",phoenix
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
+#EXTINF:-1 tvg-id="RTLSuper.de@HD" group-title="德国",RTL Super
+https://wer.hopslan.com/superX/index.m3u8
+#EXTINF:-1 tvg-id="ProSiebenMaxx.de@SD" group-title="德国",ProSieben Maxx
+https://wer.hopslan.com/pro7maxxX/index.m3u8
+#EXTINF:-1 tvg-id="Arte.fr@SD" group-title="法国",arte (France)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="法国",Gulli
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="法国",T18
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="法国",CNews
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="法国",L'Équipe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="RaiSport.it@SD" group-title="意大利",Rai Sport
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
+#EXTINF:-1 tvg-id="RaiPremium.it@SD" group-title="意大利",Rai Premium
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
+#EXTINF:-1 tvg-id="Iris.it@HD" group-title="意大利",Iris
+https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="La5.it@SD" group-title="意大利",La5
+https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="Cine34.it@HD" group-title="意大利",Cine34
+https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
+#EXTINF:-1 tvg-id="Nove.it@SD" group-title="意大利",Nove
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="La1.es@SD" group-title="西班牙",La 1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D
+#EXTINF:-1 tvg-id="La2.es@SD" group-title="西班牙",La 2
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
+#EXTINF:-1 tvg-id="Teledeporte.es@SD" group-title="西班牙",Teledeporte
+https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
+#EXTINF:-1 group-title="西班牙",Clan
+https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
+#EXTINF:-1 group-title="西班牙",TV3
+https://directes-tv-cat.3catdirectes.cat/live-origin/tv3-hls/master.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive1.us@SD" group-title="美国",ABC News Live
+https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+#EXTINF:-1 tvg-id="CBSNews247.us@SD" group-title="美国",CBS News 24/7
+https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
+#EXTINF:-1 group-title="加拿大",Global News
+https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8
+#EXTINF:-1 tvg-id="BBCFour.uk@UK" group-title="英国",BBC Four
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk@UKHD" group-title="英国",BBC News
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="GBNews.uk@SD" group-title="英国",GB News
+https://hlspackager.akamaized.net/live/DB/GB_NEWS/HLS/GB_NEWS.m3u8
+#EXTINF:-1 tvg-id="ABCTV.au@NSW" group-title="澳大利亚",ABC TV
+https://c.mjh.nz/abc-nsw.m3u8
+#EXTINF:-1 tvg-id="ABCTVPlus.au@Sydney" group-title="澳大利亚",ABC TV Plus
+https://c.mjh.nz/abc-tv-plus.m3u8
+#EXTINF:-1 tvg-id="ABCEntertains.au@Sydney" group-title="澳大利亚",ABC Entertains
+https://c.mjh.nz/abc-me.m3u8
+#EXTINF:-1 tvg-id="WhakaataMaori.nz@SD" group-title="新西兰",Whakaata Māori
+https://i.mjh.nz/.r/maori-tv.m3u8
+#EXTINF:-1 tvg-id="TeReo.nz@SD" group-title="新西兰",Te Reo
+https://i.mjh.nz/.r/te-reo.m3u8
+#EXTINF:-1 group-title="法国",Canal+
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTINF:-1 group-title="法国",Canal+ Foot
+http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 group-title="法国",RMC Sport 1
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 group-title="意大利",Sky Sport Uno
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+#EXTINF:-1 group-title="意大利",Sky Sport Max
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+#EXTINF:-1 group-title="美国",NBC Sports
+https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
