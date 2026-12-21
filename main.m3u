@@ -567,3 +567,95 @@ https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
 https://tgbot-sub.sharewithyou.dpdns.org/live/A1IU7y0MTdlFC9PdiO3tbCV46-em2-0iZq-2VLr30yFPXaFZqsMTYcR-_9s39LJBP8Bk5_IxcW5lGSaYa0XNR7r-G9nTwG1IVZ7G99oF4ydKp_7ZZ4Q90It5Ub8xgOTXkmOMFxZKhTupugyMvXHBRTbJyPy3ryDgpsPmA3wHoH9qydHbwzRlrUYCnkgjaJ5x3YRAV_gawB8b-ZxYbUAgt4U0STEn8wq8zUxplUxQGsfQXaj2G5svAFtU1I6e_vh79glApyKZhzQHbdCt0EdU448?u=6147550084
 #EXTINF:-1 group-title="新西兰",SKY Sport Select NZ
 https://tgbot-sub.sharewithyou.dpdns.org/live/aBQpD_qFP2HFVLCKm_6zQ1mWiHOLfHL8Zuwd2PkvxHcvdVf4QP8z7zpy26JuInX3DMg90-JjptVF1vSVUOfDt9mBZ7G3Ad1_zOyAv6AT9lCa6Y9zQIi6vSCW84KO_bjrZaIu4_Et-fWezwtrkhd44WE0uoWnj3Ns6vTQk6_7iBx6EuxEx_XQDROojLhBWtsAdPpQOe2RYpx78ewJXHoX3r_P2TKSPnda3vyUS3MpsgGmvzBL9zOl-ypB6TNw5bPo9ATMMIr9uNOIrVK9PnAhFaFJ0cbJBw?u=6147550084
+#EXTINF:-1 group-title="荷兰",BNR Nieuwsradio
+https://bnr-cache-cdp.triple-it.nl/studio/index.m3u8
+#EXTINF:-1 group-title="波兰",TVP Info
+https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
+#EXTINF:-1 group-title="波兰",TVN24 (Poland)
+http://91.226.96.110:5555/tvn24/index.m3u8
+#EXTINF:-1 group-title="波兰",TVP Sport
+http://91.226.96.110:5555/tvpsport/index.m3u8
+#EXTINF:-1 group-title="波兰",TVN Fabula
+http://91.226.96.110:5555/tvnfabula/index.m3u8
+#EXTINF:-1 group-title="瑞典",Expressen TV
+https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
+#EXTINF:-1 group-title="瑞典",Di TV
+https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8
+#EXTINF:-1 group-title="瑞典",TV4 Sportkanalen
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
+#EXTINF:-1 group-title="瑞典",TV4 Hockey
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
+#EXTINF:-1 group-title="瑞典",V Film Premiere
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
+#EXTINF:-1 group-title="瑞典",V Film Hits
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
+#EXTINF:-1 group-title="瑞典",V Sport Golf
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
+#EXTINF:-1 group-title="挪威",NRK1
+http://185.19.191.171:8090/NRK1/index.m3u8
+#EXTINF:-1 group-title="挪威",NRK2
+http://edge02.cdn.omxx.net/live/no/no/unit/nrk_2_hd/index.m3u8
+#EXTINF:-1 group-title="捷克",CT24
+https://dash2.antik.sk/live/ct24_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="捷克",CNN Prima News
+http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8
+#EXTINF:-1 group-title="捷克",CT Sport
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+#EXTINF:-1 group-title="捷克",Sport1 (Czech Republic)
+http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
+#EXTINF:-1 group-title="捷克",Travel Channel (Czech Republic)
+http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="捷克",Travelxp Czechia
+http://88.212.7.14/live/travel_xp/index.m3u8
+#EXTINF:-1 group-title="捷克",Prima Zoom
+http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="捷克",Film+ (Czech Republic)
+http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
+#EXTINF:-1 group-title="捷克",Kino Barrandov
+http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8
+#EXTINF:-1 group-title="捷克",FILMBOX+ Hits Czechia
+http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="捷克",Golf Channel (Czech)
+https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
+#EXTINF:-1 group-title="捷克",Eurosport 1 Czechia
+http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
+#EXTINF:-1 group-title="匈牙利",M1 (Hungary) HD
+http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="匈牙利",Hir TV
+https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
+#EXTINF:-1 group-title="匈牙利",M4 Sport
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1 group-title="匈牙利",Sport 1 (Hungary)
+http://88.212.7.14/live/sport1_hun/index.m3u8
+#EXTINF:-1 group-title="匈牙利",Arena4
+http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 group-title="匈牙利",Travel Channel (Hungary)
+http://88.212.7.14/live/travel_hun/index.m3u8
+#EXTINF:-1 group-title="匈牙利",Film+ (Hungary)
+http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
+#EXTINF:-1 group-title="匈牙利",Mozi+
+http://88.212.7.14/live/mozi_plusz/index.m3u8
+#EXTINF:-1 group-title="匈牙利",Film4
+http://88.212.7.14/live/film4_hun/index.m3u8
+#EXTINF:-1 group-title="斯洛伐克",:24
+http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
+#EXTINF:-1 group-title="斯洛伐克",Jednotka
+http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8
+#EXTINF:-1 group-title="土耳其",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="土耳其",CNN Turk
+http://85.117.61.84/cnnturk/index.m3u8
+#EXTINF:-1 group-title="土耳其",NTV (Turkiye)
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+#EXTINF:-1 group-title="土耳其",A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1 group-title="希腊",Skai TV
+https://skai-live-back.siliconweb.com/media/cambria4/index.m3u8
+#EXTINF:-1 group-title="俄罗斯",Mir 24
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 group-title="俄罗斯",Dom kino
+https://streaming.thestream.cyou/live/44.m3u8
+#EXTINF:-1 group-title="俄罗斯",Kino TV
+https://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1 group-title="俄罗斯",Eurosport 1 Russia (1080p)
+https://s7.iptv-24.net/1439/playlist.m3u8

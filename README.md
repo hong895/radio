@@ -12,7 +12,7 @@
 
 ## 电视
 
-- [main.m3u](https://raw.githubusercontent.com/hong895/radio/main/main.m3u) — 精选主流台（17 国，284 个台，按国家分组）
+- [main.m3u](https://raw.githubusercontent.com/hong895/radio/main/main.m3u) — 精选主流台（27 国，330 个台，按国家分组）
 - [all.m3u](https://raw.githubusercontent.com/hong895/radio/main/all.m3u) — 全部电视合集（3073 个台）
 - [taiwan.m3u](https://raw.githubusercontent.com/hong895/radio/main/taiwan.m3u) — 台湾
 - [hongkong.m3u](https://raw.githubusercontent.com/hong895/radio/main/hongkong.m3u) — 香港
