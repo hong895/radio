@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U x-tvg-url="https://epgtalk.com/US_lite.xml.gz,https://epgtalk.com/UK_lite.xml.gz,https://epgtalk.com/US_local_guide.xml.gz"
 #EXTINF:-1,CCTV1
 http://173.208.212.130:8181/720p/cctv1.m3u8
 #EXTINF:-1,CCTV2
@@ -81,11 +81,11 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
 #EXTINF:-1,兵器科技
 http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-#EXTINF:-1,CGTN
+#EXTINF:-1 tvg-id="I2053.29114.schedulesdirect.org",CGTN
 https://0472.org/hls/cgtn.m3u8
 #EXTINF:-1,CGTN1
 https://live-stream.cgtn.com/event-live/CGTN_1_1PVvR6ZBAZ2/index.m3u8
-#EXTINF:-1,CGTN英语
+#EXTINF:-1 tvg-id="I2053.29114.schedulesdirect.org",CGTN英语
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1,CGTN纪录
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8

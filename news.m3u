@@ -1,5 +1,5 @@
-#EXTM3U
-#EXTINF:-1,CBC News
+#EXTM3U x-tvg-url="https://epgtalk.com/US_lite.xml.gz,https://epgtalk.com/UK_lite.xml.gz,https://epgtalk.com/US_local_guide.xml.gz,https://epgtalk.com/FreeTV_guide.xml.gz"
+#EXTINF:-1 tvg-id="I502.10094.schedulesdirect.org",CBC News
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276
 #EXTINF:-1,CityNews Edmonton
 https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
@@ -13,41 +13,41 @@ https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m
 https://tvsen6.aynaott.com/cp24/index.m3u8
 #EXTINF:-1,Global News
 https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8
-#EXTINF:-1,ABC News Live
+#EXTINF:-1 tvg-id="113380.PlutoTV",ABC News Live
 https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
-#EXTINF:-1,Newsmax
+#EXTINF:-1 tvg-id="I1115.97163.gracenote.com",Newsmax
 http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-#EXTINF:-1,NBC 4 New York News
+#EXTINF:-1 tvg-id="124034.SamsungTVPlus",NBC 4 New York News
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993024/hls/master.m3u8?ads.xumo_channelId=99993024a&ads.asnw=169843&ads.afid=314830728&ads.sfid=17113081&ads.csid=lgchannels_us_nbcnny_ssai_cro&ads._fw_is_lat=[LMT]&ads._fw_us_privacy=[US_PRIVACY]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_vcid2=512116:[IFA]&ads._fw_app_bundle=[APP_BUNDLE]&ads._fw_app_store_url=[APP_STOREURL]&ads._fw_content_category=IAB12&ads._fw_content_genre=News,N,DN,Weather,Local,LocalNews,News-Local&ads._fw_content_language=en&ads._fw_content_rating=tv-g&ads._fw_deviceMake=[DEVICE_MAKE]&ads._fw_device_model=[DEVICE_MODEL]&ads._fw_deviceType=3-Connected_TV&ads.appVersion=[APP_VERSION]&ads.appName=lgchannels&ads.xumo_contentId=3816&ads.xumo_contentName=NBCNNY&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY&ads.channelId=99993024&ads._fw_ifa_type=dpid&ads.givn=[NONCE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
-#EXTINF:-1,NBC News NOW
+#EXTINF:-1 tvg-id="114174.PlutoTV",NBC News NOW
 https://d4whmvwm0rdvi.cloudfront.net/10007/99992212/hls/master.m3u8?ads.xumo_channelId=99992212&ads.asnw=169843&ads.afid=137704898&ads.sfid=16373024&ads.csid=lgchannels_us_nbcnewsnow_ssai_cro&ads._fw_is_lat=[LMT]&ads._fw_us_privacy=[US_PRIVACY]&ads._fw_coppa=0&ads._fw_did=[IFA]&ads._fw_vcid2=512116:[IFA]&ads._fw_app_bundle=[APP_BUNDLE]&ads._fw_app_store_url=[APP_STOREURL]&ads._fw_content_category=IAB12&ads._fw_content_genre=News&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=[DEVICE_MAKE]&ads._fw_device_model=[DEVICE_MODEL]&ads._fw_deviceType=3-Connected_TV&ads.appVersion=[APP_VERSION]&ads.appName=lgchannels&ads.xumo_contentId=1828&ads.xumo_contentName=NBCNewsNOW&ads.xumo_providerId=1828&ads.xumo_providerName=NBCNewsNOW&ads.channelId=99992212&ads._fw_ifa_type=dpid&ads.givn=[NONCE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
-#EXTINF:-1,News 12 New York
+#EXTINF:-1 tvg-id="116946.PlutoTV",News 12 New York
 https://wurlnews12ny.global.transmit.live/hls/68c48577268ca4398b084116/v1/alticeusanewsinc_news12newyork_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1721&wurl_name=News12NewYork&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
-#EXTINF:-1,Scripps News
+#EXTINF:-1 tvg-id="I38.7.121331.gracenote.com",Scripps News
 https://wurlewscripps.global.transmit.live/hls/68faa73efbc5325e16c2ba0a/v1/scripps_newsy_3/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1149&wurl_name=ScrippsNews&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
 #EXTINF:-1,WJLA ABC7 Washington DC News
 https://amg16170-amg16170c1-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg16170-amg16170c1-amgplt0023/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=SinclairBroadcast
 #EXTINF:-1,CBN News
 https://fastly.live.brightcove.com/6380396819112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgwMzk2ODE5MTEyIn0.GDYp4IWtzwPkupEWeeOavnioVknO-Ev3UGlHvM1rE6I/playlist-hls.m3u8
-#EXTINF:-1,CBS News Baltimore
+#EXTINF:-1 tvg-id="123127.SamsungTVPlus",CBS News Baltimore
 https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8
-#EXTINF:-1,CBS News Sacramento
+#EXTINF:-1 tvg-id="I13.1.21214.gracenote.com",CBS News Sacramento
 https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
-#EXTINF:-1,CNN
+#EXTINF:-1 tvg-id="I202.58646.schedulesdirect.org",CNN
 https://tvsen6.aynaott.com/cnn/index.m3u8
-#EXTINF:-1,CNN International
+#EXTINF:-1 tvg-id="I358.10146.schedulesdirect.org",CNN International
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1,CNN International North America
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
-#EXTINF:-1,CNN Headlines
+#EXTINF:-1 tvg-id="139167.Plex",CNN Headlines
 https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8
 #EXTINF:-1,Fox News Radio
 https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 #EXTINF:-1,Fox Sports News
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-#EXTINF:-1,Fox News Channel
+#EXTINF:-1 tvg-id="I360.16374.schedulesdirect.org",Fox News Channel
 https://tvsen6.aynaott.com/foxnews/index.m3u8
-#EXTINF:-1,Free Speech TV
+#EXTINF:-1 tvg-id="I348.16220.schedulesdirect.org",Free Speech TV
 https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41c4-be57-c4d1a2b83cad-hls4/live.m3u8
 #EXTINF:-1,HLN
 http://23.237.104.106:8080/USA_HLN/index.m3u8
@@ -55,13 +55,13 @@ http://23.237.104.106:8080/USA_HLN/index.m3u8
 https://localnow-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1,News12+ Long Island
 https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8
-#EXTINF:-1,News Nation
+#EXTINF:-1 tvg-id="I307.91097.schedulesdirect.org",News Nation
 https://cc-52950m0v2qv0p.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-52950m0v2qv0p/nntv/national/index.m3u8
 #EXTINF:-1,News of the World USA
 https://live.nowtelly.com/now_usa/live_usa/playlist.m3u8
-#EXTINF:-1,Newsmax 2
+#EXTINF:-1 tvg-id="121162.SamsungTVPlus",Newsmax 2
 https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8
-#EXTINF:-1,Newsmax TV
+#EXTINF:-1 tvg-id="I349.87925.schedulesdirect.org",Newsmax TV
 https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 #EXTINF:-1,Newsy
 https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
@@ -87,7 +87,7 @@ http://cdn6.123.rr.kg/163189/wxxw
 http://cdn6.123.rr.kg/163189/wxxwt
 #EXTINF:-1,澳门资讯
 https://globallive.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
-#EXTINF:-1,CGTN
+#EXTINF:-1 tvg-id="I2053.29114.schedulesdirect.org",CGTN
 https://0472.org/hls/cgtn.m3u8
 #EXTINF:-1,CCTV+ 2
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
@@ -95,7 +95,7 @@ https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1,CGTN Global Biz
 https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
-#EXTINF:-1,CGTN英语
+#EXTINF:-1 tvg-id="I2053.29114.schedulesdirect.org",CGTN英语
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1,CGTN1
 https://live-stream.cgtn.com/event-live/CGTN_1_1PVvR6ZBAZ2/index.m3u8
@@ -137,13 +137,13 @@ http://caonima.898757.xyz/l/ZqSmEeFd45q43HsTUinjOPf4UxEj49_9_LXPmyKfhBrUZfslvLYb
 http://caonima.898757.xyz/l/Eu5WGFTvnBk22U3LJvrtmp_i3AYnhMNM0azjijp_GhuefOhoSydVjyEs9ZlzjPAn/index.m3u8
 #EXTINF:-1,台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-#EXTINF:-1,Bloomberg TV
+#EXTINF:-1 tvg-id="114652.PlutoTV",Bloomberg TV
 http://caonima.898757.xyz/l/QWF30PKU8Hft5ZK5GQKM6QNKHHVxn51_mwmpotiRwS2icIR8DqVqzysrHKswSpmD/index.m3u8
 #EXTINF:-1,CNBC Asia 财经台
 http://caonima.898757.xyz/l/Vau19tpeQrHoSXnum0DjIcfP1mu-zQcDhwHXZOSxjPqAv1zCrnI1jr6BORhxaJJE/index.m3u8
-#EXTINF:-1,FRANCE24 英文台
+#EXTINF:-1 tvg-id="I1030.60961.schedulesdirect.org",FRANCE24 英文台
 http://caonima.898757.xyz/l/S6ez_xejMQfS9j--SQsElWLnBimyVS_AvVGpnI3p6_GTEyxzRfbUDfgNI6py6M78/index.m3u8
-#EXTINF:-1,NHK WORLD-JAPAN
+#EXTINF:-1 tvg-id="I322.59155.schedulesdirect.org",NHK WORLD-JAPAN
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1,亚洲新闻台
 http://caonima.898757.xyz/l/JK8tzvVIyyLdQtZUC3R5ah5u5_T88cPtmce7r4n4PsYrb7Luku_qJumx4ThAk4Ik/index.m3u8
@@ -155,15 +155,15 @@ https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 #EXTINF:-1,Bilyonaryo News Channel
 https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg19223-amg19223c11-amgplt0352/cb7c3e1a7b7b6f86cbcf6a6cd1f541a2d10f37855d39d16067a05c9523c51550d0bfa2c9be1fbd3c7e282ea33e40340d0136d41cc07c11df871af00e6a291c64e9f8d76b80f94a56ec8d1f5549a37b163efb1e49897e0632f4e81948aa0ef5414c53c9197e5a37bab80bd62f16da860a8e612895acd8712106223be22141f5fc07f8aaf12a108b37fea80c2ec06d06bedd1cd6d514a585c426c111df2aa40b9c97858ad71892e5c035f815eb7b5f087633c8c23dc5cc5ee088983c3dd1727e401b18b7f295af033d80104511a9a993bc37ae47cadc72d26405906af7272bb38411c82a89a32b83a5b2d1433356cea67a52576b613de8815112ae6ffad88997132eda9e1009130bb98fba2919b0843a99989c40988a03cfd9480e31c1de76939cbc84e7b184704144a02095b53258476f0803c908ecca2d9320ed70a7c0167a1c6e7498da5cf48ed650352260b5c00f8c2c4ef9d78288da4e16cb635b75db20e112454ddc246079d228fbb13578c6705ad07b6cb50960c00ad79018d88b97a50a32bedb8765fa6ce4ba4392c007bb7e35560cfca37411100c50dfec6f0135369210c1829eb9373a01eaf6dff78f05685377462067e181ee5fa8fca47845299429620a1131078608d31bba21591022cc64b5a5397c8a08246f8a8a305f53609388818988d8cf4ed727872f9cc7f2e3ef05b182c0d717a3f8fd80f84322f6a27790/84/640x360_1442883/index.m3u8
-#EXTINF:-1,TRT World
+#EXTINF:-1 tvg-id="I1283.105269.schedulesdirect.org",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1,Africanews
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/africanews-en-avc1_360000=3-mp4a_143200_eng=2.m3u8
 #EXTINF:-1,DW English
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/cb7f3e1a7b7b6f86cbcf6a6cd1f541a2d10f37855d31853265a2059021cb1e0c85e8fb95e843e74aebae62812b53310d0c78ce07de6c199ebe22f70f61770707fafda222b9c14d57e7c870493ab2727154ee524c8b70435fd8ea5a27b67d8d304532f81962530588bf22f4324dc3800f957e378aa8cd7942053e22e3414db9f905f6ef9608168333b8a17a1dd76c1cb8dc5dc8dc02be90a904cc1ada23ee1598e7f18fdb00e1d7c732eb0ead62590c6c2cdbc42892cc5fe6db9b6a749f272e115304b7a5c2b3166ed5430e0aaaa69fe763fd119ddf26d7521cd16ff0e0073ef0098927e5846da8a4b5de302e53c6e56811ec2478c2f09f1420b46781c2a3bd213ff1f2652c851d3a40200a18e90c4608db961baa9669e8957a14398fa24d9a93b58beeb9b797fd4f2da6d997274b426f054dd313f2da25d219d577a6cb48617f7d71ed9365cc89d75b704d7cc6d106eb465bb5d280869f233ac9203469a858901b247cdc38694be02fd2932823df765fcb6473aa0d75c869d48c01d9eb9be90f30b09ee047fc64e0fc4ae4f310ba6433574de2aa620a056172d2e76a087f289660b58792a1440806ede5c4b196036c4968653966e8ebc843e9ea91712243bb174c055500079a01a40cfe10590c2bb378da9c017b8b036341cba83d545669d6f8b98e89d3c027e426832f9c8aebe3ef0591e77c8294d0d7c8915542ffda8d5997/190/1920x1080_5060000/index.m3u8
-#EXTINF:-1,BBC News
+#EXTINF:-1 tvg-id="I115.19037.schedulesdirect.org",BBC News
 https://wurlrainbowmedia.global.transmit.live/hls/68c49fa109574e8405506cb6/v1/amcnetworks_bbcnews_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1655&wurl_name=BBCNews&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
-#EXTINF:-1,Bloomberg TV+
+#EXTINF:-1 tvg-id="146958.SamsungTVPlus",Bloomberg TV+
 https://def7942b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfQmxvb21iZXJnVFZQbHVzU2FmZUNBX0hMUw/playlist.m3u8
 #EXTINF:-1,ABC News (Australia)
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
@@ -171,7 +171,7 @@ https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a44
 http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8
 #EXTINF:-1,Asian News
 https://stream.ottlive.co.in/asiannews/index.m3u8
-#EXTINF:-1,BBC News North America
+#EXTINF:-1 tvg-id="I346.101449.schedulesdirect.org",BBC News North America
 http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 #EXTINF:-1,BEK News
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
@@ -207,7 +207,7 @@ https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u
 https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
 #EXTINF:-1,CNN International Latin America
 http://168.228.44.241:9997/play/a073/index.m3u8
-#EXTINF:-1,CNBC UK
+#EXTINF:-1 tvg-id="I376.16230.schedulesdirect.org",CNBC UK
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1,CNBC TV18 Prime HD
 https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
@@ -219,11 +219,11 @@ https://freem3u.xyz/api/live/play.m3u8?vid=112
 https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
 #EXTINF:-1,CVR English
 https://cdn.pishow.tv/ott/live/425/master.m3u8
-#EXTINF:-1,GB News
+#EXTINF:-1 tvg-id="I506.118853.schedulesdirect.org",GB News
 https://amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv/playlist/amg01076-lightningintern-gbnewsau-samsungau/playlist.m3u8
 #EXTINF:-1,Gem TV
 https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
-#EXTINF:-1,GoodNews TV
+#EXTINF:-1 tvg-id="I521.118533.schedulesdirect.org",GoodNews TV
 https://bpgdlwwar3ze-hls-live.wmncdn.net/goodnews/live.stream/playlist.m3u8
 #EXTINF:-1,GTC News
 https://gtc.ottlive.co.in/gtcnews/index.m3u8
@@ -283,13 +283,13 @@ https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8
 https://euronews-live-eng-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6503-restreaming/bitok/eyJzdGlkIjoiNzEwZGE5OGUtNWJmZS00ZGQ4LTkxMzItNjRmNzNhNjYzMjg5IiwibWt0IjoidWsiLCJjaCI6NjUwMywicHRmIjoyfQ==/live/eds/euronews-en/26031/euronews-en.m3u8?ads.app_bundle=&ads.app_name=LG%20Channel%20Plus&ads.app_store_url=&ads.app_version=&ads.brand_name=&ads.content_livestream=1&ads.device_lmt=&ads.device_model=&ads.did=&ads.fck=&ads.gdpr_consent=&ads.givn=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.market=uk&ads.platform=lg_channelplus&ads.pod_type=playerpage_midroll&ads.rating=12&ads.rtv_channel_name=euronews-live-eng_uk&ads.rtv_content_id=6503&ads.rtv_language=en&ads.viewsize=&channel_id=6503&disable_subtitles=true&publishing_platform_id=2&tenant_identifier=rtv
 #EXTINF:-1,BBC News International
 https://tgbot-sub.sharewithyou.dpdns.org/live/4toYOTDUOqGg3b0ov9Eb4J2khWQRxsxiarqKHJQ-L9EG25mIeBYy9_VwZ_6RjFa5miNdHXzpBr7BorJxw9NVusJ1kB0PX3U4eh4NUoEy7UQkZAftZtkxH7Kjtg721E6lFpT291LkUMgIuZiH3iwrMSpBEGpKmyJXs3nzWU3SDtBxQnfCd4KAzZbLWhW1HGIObUZ_yL-2Zhmo8WNhbDuVvYSH7nS5ntrDebXGRVDRte06r1PetDjBh6AzkHDhnkMIVEmw-3zipOA0a-QBH9ISJt0GPWOhmw1CjDvXlK5Ta59ujv-oKgEErhGE2z4JAIfBFDpSJa7nJmOyYOfKgBHGKiSgyWWdMl7Q8SEkOiNF0kn_t0FxPDhgbJYC8UE1i-lVNRUU-8i7FEWaYYczTlIeDxl89zoKUpazuZb4g_dqL997-w56lqTBjQ.m3u8?u=6147550084
-#EXTINF:-1,Bloomberg TV 4K
+#EXTINF:-1 tvg-id="114652.PlutoTV",Bloomberg TV 4K
 https://tgbot-sub.sharewithyou.dpdns.org/live/XtrSP04Pk9x_LDZgaa5QvoWL8xiQTePNF3RNq3CoP916LF2Dz0wuR9k0mchUJNwV4ODtkMh7cVYAr-sZ2Rnnqd251mlhJDN8sxEc3uOzDxWlS1y4755IJCd_HQEV8nb0gXDw0Z_qtvTUvl_jclm0zvqYPqkxmMEK--135-v-jS_aiO0nUCBTCr8_0WccNuNnss-Bbo7AQy5LzWOJJzwIN0mhJrMuOlZ2AM8inyolFSufKTo9ZcFFo2pNREUdJwFk_9P7uBMMz8btgeFwEyoaXhMnb9rcerdEYacu-n8FsbG3UBER11M04D3wFWo1RzsrxmHfWqGFdgrfJMyMNikbdixQaK4NFtAi5_EowhSo2_YQH9W0tO3_5Ego7rBdTUG2_Se3IvSBaQXlhLwp7eq5xMGIXBQBorH4yiv0.m3u8?u=6147550084
-#EXTINF:-1,CBS News 24/7
+#EXTINF:-1 tvg-id="104846.PlutoTV",CBS News 24/7
 https://tgbot-sub.sharewithyou.dpdns.org/live/aVEjrxzH6O5M6lVWllDJglXAsaEHBLPlm-FjO0iHhBJ7twWdynn6BoMvTJgTnRRDsMGBQ8YLVb8JZjIIz3xghrtg370JBTuKoOcnVtEilKqwdDdII7OiUKP9b3qoNpvgGQZbWFsVtTouUelLZ8P_KSrV3lRH_Sb15uKuM8J8AWaKaV8wgVy2JW-p0kfU6ij6t46IB7mpYKV2ZBHgTTIO0I5K2cWFprPDAJdsF-gtCPU3X5cYzq5g61Ij2bZctHjOmTHqTF2yl6G1JXjG7VJk98wgjn5UplgpcKaTfGSHZujkyuxVNJeMa5LldLI5uFWDqW1H8mI52ROJV8VwD4C4UG4Wf0ER-ha16PxTAYzAVgM65_Xl3kLjiwC5nMJq5SMxaRFdLKeMaLnkfbz0yGBls4-FFDl6uZsizb74Eiz-f_7cHkE0U-A3MTnflytoO6SqxwY92fPlSLB6Ge1vEXlPhBbS3j-ZBA1i8SfmqVQJgC-bWaxZjEtEFBWsxCwMGEHKqTj-8r6__XbGByN5Y1SHRSu3Joc8fPibk-hCkMgKuO7by5s-PlprUzyt7lXkYB0HEPP0awg4cuXTolZAVDRGXFGEr4Yo2xZEn96w-V0Gpl5e9CodnWdloBzWJWMwlQgxH4mYTof8uvu3kEKBKqFm2ja_mUQcl5mgzl9ldijmKX-0Kmlk_x6ivfPPwLsluxtnPcoEkL_FpjXGOPVCFOtpzucZRputyScNzVS3UOp0bxlvU7xvR_5hN-Rb2GbYt-g5myWsYDdrFrQNRizjyGt_D7rIAHey7zICjW6NSVcyi2wvbicjklcZxIGcG7GjNWgTppn91mMiUAr3tQ7jPYRqLVg-SWyVGZUI8IlFr_keKR4DanU6WWQMDaM9DZ14SN86gpo48R6lREJ2iQj1BLPR9c0ci1mNraPK4jT3wqUlesf6jn2Ne5dNL4TJXoDeBNBe9mV8O93EFTNkABrGsGyLW-dwFX2jQ-UFrLhIv14U3M9Hl22TgKThRnk.m3u8?u=6147550084
-#EXTINF:-1,Fox Business
+#EXTINF:-1 tvg-id="I359.58649.schedulesdirect.org",Fox Business
 https://tgbot-sub.sharewithyou.dpdns.org/live/tCxpBG8coK8eZ9wN0smj_HgWvrz-KGKn0cbpaHs1R7RI6Gh3HfONeU-DGsvsHF-28ChSIJSMu6kMG2DXqOs6zHZ40xIZcAR3sguE17N-HWDVs73c5e6C_2dqEP26wAhBYY12q2DF6iisvwI4IoRc4fq1ZOKywJZgi3kz3BIJUKzBmj3mTNvz-MVFOPiHx1_WxJg0ZAEjO5c8VxbpAc7wSBO6Ve6if9E0--rHoowxANWIxg6duLF0Wcw7-9VHrwLuKjPvFIwKpQ1rhu-m_Zc_BeD2Hgn7?u=6147550084
-#EXTINF:-1,LiveNOW from FOX
+#EXTINF:-1 tvg-id="119219.SamsungTVPlus",LiveNOW from FOX
 https://tgbot-sub.sharewithyou.dpdns.org/live/rRdrUZpUQ8f4xHLi0SrVOIzRzQuU2RLQVrcYfL0MKUOy_K4n0p8U-9ylYHlsyfb1WdGu-wfGdmv5KMsL6j7w_UcrfFz7p01bU7asOjorMftqjpczX_GryPEjcWBN4zbhUPeufIZGrEHl5xFqpePRRxrMJ3M-8Cj5NPIVqwF4Vtb8MHkIkGzGrBhtP2irDIrOUHdAuJVPsZuN2FXBPvuH12JSJFdPZnOGZ6WY_eUx_grbdSXlnsZJpBR3dIdtMPTB-7JN-V4xbs-LY61w3U48jTv670AZIyiwdD6_goLosTKWOUySmy-v_eYradMOD5Vl7kDHhLW4MMIL233Z50SLZaeHQgEFAasiThqR5HM9zT0Yuw-DOI3GH0Z7N5O6aJ3MRSPo3uF8N9o4IayglP91mTgLnUc.m3u8?u=6147550084
 #EXTINF:-1,MS NOW
 https://tgbot-sub.sharewithyou.dpdns.org/live/nwQqPuKzQ6n9VS1VT_SqXFpqvhy3-VdY1op-T63p7g77IW2wn0Ih5rgb2_RvqshS5SKv-m9PoyvMkYvc6KwzNLMx0xuQLJlAtmp6pZQcNYYuPZMoDrUvl0kZZKoJMb5qN9XUZeFzycFWpdWlFJsGynACTheLZgiNY2gBFTkUhr2gbjLlYiHmSAkPN-sKO5l16f91I2-jkVtTkLpAVrvYCl4VwZus9UrTKUXAw_2cDPlSZZdaeLal8R_d3aDEenjDqAJBJ0OXmPgRnX_yxzio?u=6147550084
@@ -299,15 +299,15 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/9p1A__M8-2YRHanB71SWqofH6a67tDjVJN
 https://tgbot-sub.sharewithyou.dpdns.org/live/L8YxsHR8xIcJo6rajVi7lLhr44W5PTHwufOznbLZzxfqoHJMwKfw7RjcxsER3hmcQZo_YRL0tfndrqdxAa6N17p-txNEXmPkSRGuVmmlEB2D9U_GFwGTviZqoG8X04iwmaJ2j_HLmLXBgdity1v1r2_NOD_uP8UJ27Q1tBm4jBxNGt1xdPm_nhUJQPugFKB46T9m0gurpkpfFDECiO0pnPz8SBdBVSm4woNe7XOfazY4mZWspK6S2Z8IV7onEbMK64tYqBTPosrsoon4H5zfGuDJFd_o6k6F0-_obXTLCKI.m3u8?u=6147550084
 #EXTINF:-1,USA Today
 https://tgbot-sub.sharewithyou.dpdns.org/live/3t11jmDXZKdP9xU9eu4pQjIUk3ZloRsl8qA9Q3G2ge6U31Bxr34118izQBp2LiDYkIYZmfrBshr_5iSaH8TjD3f4LieB0Gik9P2dVqqOxrSsKgTBuAPtoUogYpHDMOszBLiGVtg6ZyvOppR0afhTk0v7HozAAnjApzwSgIJbErc4XIxk1xZKsiVQQoWU8qmctLE7dm4awm1bCs9xW4xfgoWDKIEVncwG_5U-gJC7oYb9HAOfB0yOduPV15S2YkyHNTY1UG1jRGqSFbEffhGH4kFWmErEvT_LoIdsUyT8sj2WL_209H2wxPYEFv1M1JskvrWRNruJQTTdutd4BP0JvPx_YuFd5YlqYAURbVN_lAO7OZ-p6L1aAbc2Pdn6FRc9K8gwHBWpIpqXgoD_EoOua95eQ36OH-Iv8I-3C9RIBeOfGDN4kWdCErhiBw03-Kk-4eoL50_EQKhqrQ-1kt9nXUlVU4AbNmqaeZhjE94nUtStyp8T6WRdL1e9zvUjruNKYmOy-0tr42-2y2JGX-6Ou7hrZ3vrWBxfUI2qxB5zvz3JGo5NzD5LRwzL6HqDRi3NR6yvTC-ZXBs_yIJfw2mZ-gbjeXIFONzv7zttgPU7jA8ajRFSwZxZbZ1EauFGM61S0R4N6csq_GFpSPAlDbtA-THGqxmC1Ny5HlIlKARFjsjPKoccRrZpEGKo7vi4iejzAY8UUZlPbfgtS6gNGOenYut0a3B1f2x6IFD3nP_PHtJ2GxoN67E9R0SgJa1_aa3Vf9yX5Gr8t6MRBy2MjT9JRoF2rLECOdLlf58m1AuBJmAtMrGfsPrfE-OJj51wsLMj2DygCJcK4Q8rspmdSLYWYtI2sD_nYJS_P1dipF2_MjXguPfJ_lEJO5U0K6Dc_n3XPhiLt7iHUtk9s9yEHNuSRVSYHGkAEjWRtCFyYOc0Sno7BML8K5gnY2_KncinFt-gWAinmyln_mYQNo28-76O0Q6QaGpxn9RlEcAM1i0qZl-ZiD2fN03txLZLy9wnbfgz6hhMoylASi06prx_9C1ytCJt2tUcMie6orOE8KMdzjx3y9HFOgiOJ2Xl20FgIpP8hVUqTK1A9Crz4qH8OwzJvqiGxIvqiEPHiWtk_aN0JL4FTjsTCm4ONyF2rukv_1sNIwTps-M1Trzv-0q8x689IZQzyb_BTGAkM5VPLyLzXkSkqCflIODpESTy1IP-omoZ53P0hMLOZMP2PZ7eKF0IkbY78J40wDBEStG9pcFtWBKbukahpQ0xK0cNZp3KPNGJpvcT6Ent1h9gJVrqCWVmbr5fqWL2_ZyXuyTroz8sFxWfl_NIGQpz4Rb8ijmAncOOF6tRJ_GN7FnEqu1lcXGCrXj7uRg13gHpC7zIRRh77nGHK37Zu2AcbbkThi5dTdJzKLgxiGGcuUChgWPzvPl9iVy43JyDXQdSFdANThVixvWJH3pUJ2getrANvAb23X6Ea46hboUX0WoKjIZrRRvz6h4m0q0aMr6OdDwOAKfLI7gpgkquZaLfNLCPInWiEEv8uxYdgdz0PJqsukCjadKTPdMSbgJavwVexx5B3m6rKK4JRu0FsZbHEvD3aGZxMyL6yCoQc01qTJhNKEHCxTUgrwA-LoCkHZHu04LOWFKzg--YPlitiX2jnO3w27hGFXqICZXndqVHIEE0uGpPmUww6kXuwgSkTnEj6vDki2EURz3tT90hpjA7iqby2iSZC6n-yUrpI2XiO1KRB_kocP6-0o8M4HjUIIt7XxeR2GMnsfpvRO4VnAXjN8OTlZCd7JhcFc0Pbq73oPVvLFs08AjflZ8hg4audgWszYpP8xtrvcOCkeAdC-XDdFJFfy8jjtg3WAXLjC8qI5N15xdf7yzpAto7CjeOsX0ZD6okRZF7Hx9uMHRTy59mjWhMXfpn2EmPlfMKJ7bQJ0CQ0d5kq_YUh4yaRAwrP-C0FfJv6ZzkWJOFIk723uM8fpxUrtVfLzZFsKXeTh-JvnUF7_x-jL8Tq1GPe7HIH1Ifp4Me_WjHT4LS4Q6wYFJRlKwR-XzH7WKX77Z4AUViEizyjo2azoz4SmQw8JYfwNzOvw5QNaDnTQ.m3u8?u=6147550084
-#EXTINF:-1,Yahoo Finance
+#EXTINF:-1 tvg-id="147894.SamsungTVPlus",Yahoo Finance
 https://tgbot-sub.sharewithyou.dpdns.org/live/6Sokf8sXjPoTVxVcxm5d3JdUXO4l1jL-osSRXnKhKKl2aJnmXni1rrv4aSQZj8kJHZA8eDD399Xqxrnu09zrPzoLryurcbv4MLzGPy0eN35KCECYyHmoF82QA13okUM3ZJ45w3FwSvxpPLgS3k7lRQ5SYLEUKue5zYXn4fPR7kb5qoo6X3UbU2kYdcpgpuBwsxsrzTORzBywdt2Ha_iLDhl6Rjt45lbFsovV5l3JDGt2CMvDS2Dfsrcid1Ogpqd4I-iZmDNQ9akmplMtFTHUBBXxLt9rlCGupqgcTnQWYlfHsTRDKLRGtsBvn2-hh73R_VPgcs-dw_vk7rCNz2TkXxtJ482Ot9gh-GSRKtNSYcZgIY01Eutpm8xPWm7raiIbjuY7JblMroog7jogXg_02rawDRslLQ.m3u8?u=6147550084
 #EXTINF:-1,CBC News Network CA
 https://tgbot-sub.sharewithyou.dpdns.org/live/7ranrNZxPaqGqvFtoC1taaFhYvTg7E3GQYVbpMaeskkYs26Iyygi2E5uq45Ds9F1qnwYVier46NbDCoPMNFiRHjZRAUgOdiCWO5pt99DVW2kWlz_q9zihPCm07VLS4WYpBaRxqcQc2TiHlRyR-TZolC6sQD2JUjjjRLKkCfV6AnJ1H6t6GCd-WBJG3acBXD6D23NfHKOm064Z412VdB4v1ZS5zpmU05TcIZOUriuBU2GjzRarbmigrBD0YY77qSdRLCGUadat9qKRg6xikgmhi0gc-rEPV7CVd6OFzoAHO4NKVnQpFm7021G_bzDhouQjJcI-fsrEHE4S4WOmqQp_UmboeWfn9Mha03F2HTS.m3u8?u=6147550084
 #EXTINF:-1,CTV News Channel CA
 https://tgbot-sub.sharewithyou.dpdns.org/live/vT8Tl7VLr6EDj2i5EqhY4XOYC80Z7xhWz3lxF4dI-jiO5OdM0FewPIMoBrIdFoWMpH1qVStrg37i-RrZt7nVM4HOxFY65Y4hSFZwdEVUGqmY4R4xcsQNXCy7H0s9UyD8hlI5OhbTpEGU1GjOuBUnNClgStaOdOqV0U69o5iv8uG6e01kI1QINmyipgv1keq89rNXFGdwPkDZSBa23Lt53ZgZEZw38h9BzuoiQNwG4cXJmTAKpM5yh6FLkYXVAGXLkcy5MiQrwXTvzDb9kXJ-i0UbxGS6TRBWatoCJF-ULESmeOTaCEQhCHvfW1VNMo9v.ts?u=6147550084
-#EXTINF:-1,BBC News UK
+#EXTINF:-1 tvg-id="I115.19037.schedulesdirect.org",BBC News UK
 https://tgbot-sub.sharewithyou.dpdns.org/live/wTEUd8CQMZERhDiMnL7ePRdUWLHwpsYv9Qpkp5hwE4g5KYR2TvNCM78m27Wshm_3TzWF7EWLTejJYVgyZn3ib8dLsr9cuHjC-GuiFmtCI1oRG00OZk4ZynUbD4JKvFWoOj4-Q_XO1chTfq2nMS6Po78tHBLZwqviIqaQUFGS97i_NJX4h3Ti6t3aCYK-L6jyJ48GHwElDGwPu_i7BzRDeM265VVd9TfE37AzlYChTwn4rtaOc1mDPbNNwHDS2Q2Q96FpoDPnBgh_VGdOw42nGpcRbrjvslU1zTdY8MuV4Fd1r-sP_Abjo69Qn8wmx_0l9WgJBvszRIFFc7myfocbg1rWwGIuvJ5jQIt6MRZfABGYW2iaEeVJ1S8.m3u8?u=6147550084
-#EXTINF:-1,GB News UK
+#EXTINF:-1 tvg-id="I506.118853.schedulesdirect.org",GB News UK
 https://tgbot-sub.sharewithyou.dpdns.org/live/aHx5KJUh9FMrsuXK0Y2GG3WaKRIfcRyK30WLdT0qvivtpa1AaHe7RybC_TJWN4JeJ9Xv9R4QMINA7Cf4hCL8lIUn5HY7oo_b_m8SZVc5ktr4TeGT0J70n8gMIppKTMDYxfAPPFyih_cPrvQweEkTgIQYusTREg0Xt3fNXdLAHfPJTEM5jf9NdDtB3EU2PkBfWVxJWvAKSm55Nz0Aa5tncR4Vf30_uLwA2XNQ_IvgwLg887Jqbwlm-bs9GcCHgeJ6JItejgXvcI6z51Baf_-Lg6wEc97NhR2A_6QstJzR2Sxl22VAkVSPxZsxW_NYapoVlweyseg0HddaeHHwRmAJB0h_62eGBWOpel_gDSUlMer-Ll2ALH6xyjwog3IWbhrsRcmWlLae2xwXiBCn54YEw6tKt_slWmtXOr2vEEuQX9cBFZHL3AMVjR9Cm-_yidPKLEBAE-vhYBF8UCObnNBE4gLj-MnX61KOT_MvUasMBxU9aPMRjcUW0Yhw1A1qhq9YhkWCaunpmWyTzu_dSs_SWviGBo8l30l6v-LNx5Vrtv4M8sFxAyIVLpbmaXOqqORjQVFntuUJht87JEeR1uejlWwTlmwIgwzFummB2YW4lcM4Z69HPKQVMJa1_u-zdwOaMcbr9oZhBxDNJ1xRqKEF409atowu3KhJHF4iRL-EvbhgSC5E3Wn0Z1Y5GqHH3pw05t3qLK8GqbdK8V3x9sUJgWLDeHPyoyWwtQwAYbF8v1KQH9qPwHPUuq7-pYRyMHLKzlZnLrlBPzhyiExkQ0ILOBzhZftKauKf90wGA0P2WbnmpYMQLUfkMhrbVuIpCgNOrenkI90b6eQb0jU150wznKDbHOa5tgduhHSBcutZs_fVEADiVtH5eW5XrJL3xzVOfTF3UH6pKcV9_GH9OdbpyGjmoYeo8qN9MrXy89B3blFtAqXofx2B5nFcYS8kHCaXppeLg0Vo-R2pRipj9S_FTxTf1ObS0ziA4Ahwlb4l3l4RshNFArQY8AaWWcvmdJ-qKcGSuFNquvxSnz8E4XZAgz_ubBGBsYa4AtvC0ienh8rVh1ITFZvapyM8GbO-ERiBMptxZLftOB1iRHD13IIewz2dZzHB_WLhvTAeJpmaQjvxdYKGHPICVHTyA7FstYTPH2HGDG_XDVwIEcWduowXyuNCMhd3SHPd3r1qswxk0x47Kf_T8H_0NG-Fph5ybU7O52zbfIFjLJSoj7cdwtwaI7Nxth_qwTPBQ0wT4mt9Vsa3Upv4psF8vIE1_D5EGWi2_bN49KgrUCH_z2ReoNeMpwdk21SIxVxlT-XpWb5m5kio9AYLFCfQiMO_To7-1mo5-wLdcR1RpPuVmhzgCdiib-U_3FjEqRxVYEFOWBiZ6tpcFNHx7Ii2iyr8nUpiMLa2k0J3uuS9uzIw3SgGgDJpqll4w-Q10wXRYYZfqT9bFtLz5xamG_BOFYSeVrQsTa8B0qPKibiFakg-59T1-8VGvSmxWwp_BiE6cVcRlqVwWKhfd-v3cVwF_p2E_ArMFBmN_7tp_VoEkbzogVBX10XiOWsyisIU_4lPgw4rba1krTH0IqRItfVlLCAy4C6nPdZgFxEwjVQXceMwHhz5IFJSzSs_L4YWipZPKkVHud_96atAgj1cLl6yFQq_LNFVoawgx-rAuHiSNNDjXGOCDxr9c63qyzOeZAATg9dT8cQ6fenCjytDTYnNtUHExJl-0G6rEr8eQs5-8bj63AK_UNv0JUa4oCVf39QCGAqcdzBQBhm865jWl840uHPz2WIrsn72yRwOGNhVifnTRgNHpKVe7Fe0ccHUOUVaoAXLK2DCrTjmKgJFlnTfOQQLMASjlN2FfvFvKIlE5QBdC6_E-27GKbrxcvkT0NN9aJue0we8QsUM1VV-NOi2Lo2lBcNCSihQlmoUpmofl1KNsKRDn1Q2i3PuTijIXhpFGdPR5E0pfdnukTsct4ugNVBxDZ0Tow7ieL2d307PGdDUelncIeKCARpvaXZIQdqv9wPDDnzBwWwHxUOiHV_1-9dajs3WpPc5zl1rvnLUhionm_iV8Nim7yYpE5ww29M722ue6ZbfsBek5X8BO4D3-Z-7.m3u8?u=6147550084
 #EXTINF:-1,TRT World TR
 https://tgbot-sub.sharewithyou.dpdns.org/live/ElM1D8Tp69VSndsMCOOMXvg0QAzksgwCDChmPphUjaEJGZkTdd5wqLwaYG02idv-AVYv4q_3IC6a0a9WaI5yNVC17x4qPdqYvlQ5eFiwQHZ_dbmIAG48kBN8ZuBEiyqwRSR7XZlqt0rGJxwc5N1RJCBryIQc_7dI2a7jPhFBwOO3II12945MuSN-CzgFb_YFcVtsZyyi56UDEMpRKcUE0IktS70u6Imon47wL2ddXzFr0W8p37mM-tcdZlu2vlhzwIOlmiwRFgy4qhjZpfQJlW_Q4Kg4.m3u8?u=6147550084
@@ -341,11 +341,11 @@ https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
 https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
 #EXTINF:-1,[英语]ユーロニュース (ニュース／报道)
 https://cdn-apne1.tsv2.amagi.tv/linear/amg00882-euronewssa-euronewsengjp-rakutenjp/playlist.m3u8
-#EXTINF:-1,[英语]Reuters 60 (ニュース／报道)
+#EXTINF:-1 tvg-id="131221.Plex",[英语]Reuters 60 (ニュース／报道)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
 #EXTINF:-1,NDTV24X7
 https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
-#EXTINF:-1,TheGrio
+#EXTINF:-1 tvg-id="I342.132272.schedulesdirect.org",TheGrio
 http://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1,India Today EN
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
