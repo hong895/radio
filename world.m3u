@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/litiande03/epg/refs/heads/master/pl.xml.gz,https://epg.112114.xyz/pp.xml,https://epg.kanya.io/us/guide.xml.gz,https://broadcastatlas.com/guide.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/litiande03/epg/refs/heads/master/pl.xml.gz,https://epg.112114.xyz/pp.xml,https://epg.kanya.io/us/guide.xml.gz,https://broadcastatlas.com/guide.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://epgtalk.com/US_lite.xml.gz,https://epgtalk.com/UK_lite.xml.gz,https://epgtalk.com/US_local_guide.xml.gz"
 #EXTINF:-1 group-title="中国",Ando TV (1080p)
 http://play.kankanlive.com/live/1711956137852982.m3u8
 #EXTINF:-1 tvg-id="AnhuiTV.cn@SD" group-title="中国",Anhui TV (1080p)
@@ -2315,7 +2315,7 @@ https://hls.botflix.tv/bnn/index.m3u8
 https://hls.botflix.tv/radioo/index.m3u8
 #EXTINF:-1 group-title="美国",Botflix TV (1080p)
 https://hls.botflix.tv/tv/index.m3u8
-#EXTINF:-1 group-title="美国",Bounce
+#EXTINF:-1 tvg-id="I82.73067.schedulesdirect.org" group-title="美国",Bounce
 http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
 #EXTINF:-1 tvg-id="BounceXL.us@SD" group-title="美国",Bounce XL (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tablo/playlist.m3u8
@@ -2505,7 +2505,7 @@ http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="ComedyDynamics.us@SD" group-title="美国",Comedy Dynamics (1080p)
 https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8
-#EXTINF:-1 group-title="美国",Comedy.TV
+#EXTINF:-1 tvg-id="I382.82470.schedulesdirect.org" group-title="美国",Comedy.TV
 https://a-cdn.klowdtv.com/live2/comedytv_720p/playlist.m3u8
 #EXTINF:-1 group-title="美国",Comercio TV (1080p)
 http://45.70.201.81:8000/play/a014/index.m3u8
@@ -2897,7 +2897,7 @@ https://amg00090-blueantcanada-amg00090c4-samsung-au-819.playouts.now.amagi.tv/p
 https://all3media-homes-under-the-hammer-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="美国",Horizons Wild (1080p)
 http://190.60.41.52:25000/play/a05m/index.m3u8
-#EXTINF:-1 group-title="美国",HSN2
+#EXTINF:-1 tvg-id="I310.10270.schedulesdirect.org" group-title="美国",HSN2
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
 #EXTINF:-1 group-title="美国",HTV (720p)
 http://45.171.64.30:6060/play/a012/index.m3u8
@@ -2919,7 +2919,7 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
 https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="InsideCrime.us@UK" group-title="美国",Inside Crime (1080p)
 https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="美国",INSP
+#EXTINF:-1 tvg-id="I364.11066.schedulesdirect.org" group-title="美国",INSP
 https://a-cdn.klowdtv.com/live2/insp_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="300#99951481" group-title="美国",InTouch+ (1080p) [Geo-blocked]
 https://amg01540-amg01540c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8
@@ -3159,7 +3159,7 @@ https://mst3k-roku.amagi.tv/playlist.m3u8
 https://mtchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MTV.us@East" group-title="美国",MTV (United States) (1080p)
 http://23.237.104.106:8080/USA_MTV/index.m3u8
-#EXTINF:-1 group-title="美国",MTV Live
+#EXTINF:-1 tvg-id="I572.49141.schedulesdirect.org" group-title="美国",MTV Live
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 group-title="美国",MyDestination.TV (720p)
 https://a-cdn.klowdtv.com/live2/mydestinationtv_720p/playlist.m3u8
@@ -3271,7 +3271,7 @@ http://41.205.93.154/NICKTOONS/index.m3u8
 https://playworksdigital-ninjakidztv-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="美国",NMBTV (720p)
 https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8
-#EXTINF:-1 group-title="美国",Nosey
+#EXTINF:-1 tvg-id="I50.5.113685.gracenote.com" group-title="美国",Nosey
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00514-noseybaxterllc-noseyintlnz-samsungnz/playlist.m3u8
 #EXTINF:-1 group-title="美国",NOST (720p)
 https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
@@ -3477,7 +3477,7 @@ https://cineverse.g-mana.live/media/ac7cff3c-5bc3-4745-ac4d-56aadb586d00/profile
 https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
 #EXTINF:-1 group-title="美国",REV'N Action (720p) [Geo-blocked]
 https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
-#EXTINF:-1 group-title="美国",Revolt
+#EXTINF:-1 tvg-id="I384.83098.schedulesdirect.org" group-title="美国",Revolt
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTINF:-1 group-title="美国",Riah TV (720p)
 https://tv.riahstudio.com/live.m3u8
@@ -3951,7 +3951,7 @@ https://tv2.fastcast4u.com:3943/stream/play.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8
 #EXTINF:-1 tvg-id="YahooFinance.us@SD" group-title="美国",Yahoo! Finance (1080p)
 https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
-#EXTINF:-1 group-title="美国",Yes Network
+#EXTINF:-1 tvg-id="I1702.46275.gracenote.com" group-title="美国",Yes Network
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 #EXTINF:-1 group-title="美国",Young Hollywood [Geo-blocked]
 https://amg00143-younghollywoodfast-amg00143c1-cineverse-us-946.playouts.now.amagi.tv/playlist/amg00143-younghollywoodfast-younghollywood-cineverseus/playlist.m3u8
@@ -4201,13 +4201,13 @@ https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 group-title="英国",ENT Family (720p)
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="英国",Eurosport 1 UK
+#EXTINF:-1 tvg-id="I462.66603.schedulesdirect.org" group-title="英国",Eurosport 1 UK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="英国",Eurosport 2 UK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="英国",Eurovision Sport (1080p)
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
-#EXTINF:-1 group-title="英国",FailArmy UK
+#EXTINF:-1 tvg-id="I481.115130.schedulesdirect.org" group-title="英国",FailArmy UK
 https://failarmy-international-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@UnitedStates" group-title="英国",FIFA+ (720p)
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
@@ -4265,7 +4265,7 @@ http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 #EXTINF:-1 group-title="英国",Kanal Jadid
 https://kjhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="英国",Latest TV
+#EXTINF:-1 tvg-id="I1033.88526.schedulesdirect.org" group-title="英国",Latest TV
 https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8
 #EXTINF:-1 group-title="英国",LoveWorld UK
 https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:lwukweb.smil/playlist.m3u8
@@ -4355,13 +4355,13 @@ https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
 #EXTINF:-1 group-title="英国",TalkTV (1080p)
 https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
-#EXTINF:-1 group-title="英国",Tastemade UK
+#EXTINF:-1 tvg-id="I235.107076.schedulesdirect.org" group-title="英国",Tastemade UK
 https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="英国",Teletubbies (720p)
 https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="TheGrahamNortonShow.uk@SD" group-title="英国",The Graham Norton Show (1080p)
 https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="英国",The Pet Collective UK
+#EXTINF:-1 tvg-id="I1228.115131.schedulesdirect.org" group-title="英国",The Pet Collective UK
 https://the-pet-collective-international-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="英国",Timeline
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8
@@ -4511,7 +4511,7 @@ https://amg00788-cbc-amg00788c4-xumo-us-3045.playouts.now.amagi.tv/master.m3u8
 https://videostream.jpbgdigital.com/CFJCTV.m3u8
 #EXTINF:-1 group-title="加拿大",Canal Savoir
 https://hls.savoir.media/live/stream.m3u8
-#EXTINF:-1 group-title="加拿大",Fight Network
+#EXTINF:-1 tvg-id="I388.81448.schedulesdirect.org" group-title="加拿大",Fight Network
 https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="GustoTV.ca@SD" group-title="加拿大",Gusto TV
 https://amg01077-gusto-gustous-firetv.amagi.tv/playlist.m3u8
@@ -4519,7 +4519,7 @@ https://amg01077-gusto-gustous-firetv.amagi.tv/playlist.m3u8
 https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8
 #EXTINF:-1 group-title="加拿大",Holidayscapes
 https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8
-#EXTINF:-1 group-title="加拿大",Love Nature备用
+#EXTINF:-1 tvg-id="I810.52745.schedulesdirect.org" group-title="加拿大",Love Nature备用
 https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="加拿大",Noovo Cinéma
 https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8
