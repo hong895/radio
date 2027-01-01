@@ -61,8 +61,6 @@ http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" group-title="中国",CCTV-World Geography SD (1080p)
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV10" group-title="中国",CCTV10 CN
-https://tgbot-sub.sharewithyou.dpdns.org/live/UvaETx3hMgDwQSMZuG1lFsQtR9YYTn2ildp2PxOl734cMmSMJrFPl1GSgYQPnC5Hfm9mQXbdiqmaNjRVSlI6oFlh552hsEhPHEgN-Qc5oXBGK5jOGou_F6Rw3UvZnaZ5Lf-XIiPRmbuT5rPLMZvKlgGqa1juy6UyEKwUWaVPxL6aO_ZUfRevWM4WiEaeD45D7w1QF-tGyVMCOtr6gcxQGVGTMLAyZMAp_Pj3GUihFmQOPOJ1KXO_WxHWOjSCSh81FJMD?u=6147550084
 #EXTINF:-1 tvg-id="CCTV14" group-title="中国",CCTV14
 http://173.208.212.130:8181/720p/cctv14.m3u8
 #EXTINF:-1 tvg-id="CCTV16" group-title="中国",CCTV16
@@ -81,8 +79,6 @@ http://gmxw.7766.org:808/hls/93/index.m3u8
 http://173.208.212.130:8181/720p/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV9" group-title="中国",CCTV9
 http://8.138.7.223/tv/cctvnews.php?id=cctv9
-#EXTINF:-1 tvg-id="CCTV9" group-title="中国",CCTV9 CN
-https://tgbot-sub.sharewithyou.dpdns.org/live/HLzdgfK2BtNL6rajRtexpFRoDKkP42cWXg5jFTzWnGO1BmUrqtbp4EcR_kH70nodwtsKwQSe3w24O_JAdSsQII3HFciuMl0T6KtapxDv01wXgZI9is6XWoTqlrsydxuPAMMnz4Ze2HOA8GAal0Z4xoGQF0wgYjQrIO2trs0ATCoEceQC-RxYZ1UW9cCvxbC-Qrblvw8TCamhlaMdlVYVd3I9xG2dRRvJr143vrBrYJzyx3tKnMGe3kTpPI8dw9dJ8Z4?u=6147550084
 #EXTINF:-1 tvg-id="CCTV-世界地理" group-title="中国",CCTV世界地理
 http://173.208.212.130:8181/720p/sjdl.m3u8
 #EXTINF:-1 tvg-id="CCTV-卫生健康" group-title="中国",CCTV卫生健康
